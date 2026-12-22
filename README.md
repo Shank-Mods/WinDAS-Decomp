@@ -1,11 +1,8 @@
 # WinDAS decompilation
 
-An unofficial, readable C++ reconstruction of Sony **WinDAS** (2002), the Windows service tool for adjusting Sony CRT
-monitors and Sony-chassis rebadges over a serial link. It is made for interoperability and for keeping these monitors
-serviceable.
+An unofficial, readable C++ reconstruction of Sony **WinDAS** (2002), the Windows service tool for adjusting Sony CRT monitors and Sony-chassis rebadges over a serial link. Decompilation was performed using AI.
 
-**This project is not affiliated with or endorsed by Sony.** WinDAS and its names belong to their owners. Sony's
-program, data files, dialogs and icons are not included: the build takes what it needs from your own copy.
+Sony's program, data files, dialogs and icons are not included: the build takes what it needs from your own copy.
 
 ## What is here
 
@@ -27,7 +24,7 @@ the resources, and the link date. Comments and most names are reconstructions. G
 
 The portable rebuild leaves out the dongle check. It has only been tested against a simulated monitor.
 
-> **Warning:** writing wrong values can leave a monitor badly misadjusted. Back up its settings first. Use at your own risk.
+**Warning:** writing wrong values can leave a monitor badly misadjusted. Back up its settings first. Use at your own risk.
 
 ## Building
 
