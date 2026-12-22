@@ -1,0 +1,64 @@
+// Read @ 0040453d  block .text  size 442
+
+/* NAMES.md: CMdlSelCya::Read  [sure] */
+
+void CMdlSelCya::Read(int param_1,short param_2)
+
+{
+  uint uVar1;
+  undefined1 auStack_252 [26];
+  CFile local_238 [16];
+  short local_228;
+  CString local_224 [4];
+  char *local_220;
+  CHAR local_21c [256];
+  char local_11c [256];
+  short local_1c;
+  undefined4 local_18;
+  undefined1 *local_14;
+  void *pvStack_10;
+  undefined1 *puStack_c;
+  int local_8;
+  
+  local_8 = 0xffffffff;
+  puStack_c = &LAB_0044a1e3;
+  pvStack_10 = ExceptionList;
+  local_14 = auStack_252 + -0xe;
+  ExceptionList = &pvStack_10;
+  CString::CString(local_224);
+  local_8 = 0;
+  CNibbleCodec::CNibbleCodec(&local_18);
+  local_8._0_1_ = 1;
+  GetModuleFileNameA((HMODULE)0x0,local_21c,0xff);
+  local_220 = strrchr(local_21c,0x5c);
+  local_228 = (short)local_220 - (short)local_21c;
+  strncpy(local_11c,local_21c,(int)local_228);
+  local_11c[local_228] = '\0';
+  local_8._0_1_ = 2;
+  strcat(local_11c,s__mdlsel_cya_00459490);
+  CFile::CFile(local_238,local_11c,0);
+  local_8 = CONCAT31(local_8._1_3_,3);
+  local_1c = 0;
+  do {
+    if (param_2 <= local_1c) {
+LAB_004046aa:
+      CFile::Close(local_238);
+      local_8._0_1_ = 2;
+      CFile::~CFile(local_238);
+      local_8 = (uint)local_8._1_3_ << 8;
+      CNibbleCodec::~CNibbleCodec(&local_18);
+      local_8 = 0xffffffff;
+      CString::~CString(local_224);
+      FUN_00404787();
+      return;
+    }
+    uVar1 = CFile::Read(local_238,(void *)(param_1 + local_1c * 0xc),0xc);
+    if (uVar1 < 0xc) {
+      NibbleSwapDecode((char *)(param_1 + 2 + local_1c * 0xc),9);
+      goto LAB_004046aa;
+    }
+    NibbleSwapDecode((char *)(param_1 + 2 + local_1c * 0xc),9);
+    local_1c = local_1c + 1;
+  } while( true );
+}
+

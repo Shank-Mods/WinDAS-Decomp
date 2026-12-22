@@ -1,0 +1,61 @@
+function   FUN_004049b0
+entry      004049b0   body 1208 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined FUN_004049b0(int param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x3fc (1020)
+saved regs esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x3fc | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x404   local size 0x404   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              int                        4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x400  ebp-0x3fc     4  undefined4               local_400
+  -0x3fc  ebp-0x3f8     4  undefined4               local_3fc
+  -0x3d0  ebp-0x3cc     4  undefined4               local_3d0
+  -0x3cc  ebp-0x3c8     2  undefined2               local_3cc
+  -0x340  ebp-0x33c     4  undefined4               local_340
+  -0x33c  ebp-0x338     4  undefined4               local_33c
+  -0x270  ebp-0x26c     4  undefined4               local_270
+  -0x26c  ebp-0x268     2  undefined2               local_26c
+  -0x1e8  ebp-0x1e4     2  undefined2               local_1e8
+  -0x10a  ebp-0x106     2  undefined2               local_10a
+   -0xe0   ebp-0xdc     4  undefined4               local_e0
+   -0xdc   ebp-0xd8     4  undefined4               local_dc
+   -0xd8   ebp-0xd4     4  undefined4               local_d8
+   -0xd4   ebp-0xd0     4  undefined4               local_d4
+   -0xd0   ebp-0xcc     4  undefined4               local_d0
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x3fc  ebp-0x3f8     4  undefined4               local_3fc
+  -0x3f8  ebp-0x3f4    20  undefined2[10]           auStack_3f8
+  -0x3e4  ebp-0x3e0    20  undefined2[10]           auStack_3e4
+  -0x3d0  ebp-0x3cc     4  undefined4 *             local_3d0
+  -0x3cc  ebp-0x3c8   140  undefined4[35]           local_3cc
+  -0x340  ebp-0x33c     4  int                      local_340
+  -0x33c  ebp-0x338     4  undefined4               local_33c
+  -0x338  ebp-0x334   100  undefined2[50]           auStack_338
+  -0x2d4  ebp-0x2d0   100  char[100]                acStack_2d4
+  -0x270  ebp-0x26c     4  int                      local_270
+  -0x26c  ebp-0x268   132  undefined4[33]           local_26c
+  -0x1e8  ebp-0x1e4     4  undefined4               local_1e8
+  -0x1aa  ebp-0x1a6    60  short[30]                asStack_1aa
+  -0x16e  ebp-0x16a    30  undefined1[30]           auStack_16e
+  -0x150  ebp-0x14c    60  undefined2[30]           auStack_150
+  -0x114  ebp-0x110    10  undefined2[5]            auStack_114
+  -0x10a  ebp-0x106     2  undefined2               local_10a
+  -0x108  ebp-0x104    20  undefined2[10]           auStack_108
+   -0xf4   ebp-0xf0    20  undefined2[10]           auStack_f4
+   -0xe0   ebp-0xdc     4  undefined4               local_e0
+   -0xdc   ebp-0xd8     4  undefined4               local_dc
+   -0xd8   ebp-0xd4     4  undefined4               local_d8
+   -0xd4   ebp-0xd0     4  undefined4               local_d4
+   -0xd0   ebp-0xcc     4  undefined4               local_d0
+   -0xcc   ebp-0xc8   200  undefined2[100]          auStack_cc

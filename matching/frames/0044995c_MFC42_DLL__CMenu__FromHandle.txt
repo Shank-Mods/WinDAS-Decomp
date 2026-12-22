@@ -1,0 +1,20 @@
+function   MFC42.DLL::CMenu::FromHandle
+entry      0044995c   body 6 bytes   THUNK
+ghidra cc  __stdcall   purge 4   ret imm: -
+signature  CMenu * FromHandle(HMENU__ * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind thunk
+eh         none
+sub esp    -
+saved regs -  (push order)
+prologue   
+
+[ghidra stack frame]
+frame size 0x8   local size 0x4   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              HMENU__ *                  4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+     0x4                4  HMENU__ *                param_1  (param)

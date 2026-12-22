@@ -1,0 +1,22 @@
+function   COleServerDocEx::OnNewDocument
+entry      004453cd   body 32 bytes
+ghidra cc  __thiscall   purge 0   ret imm: 0
+signature  int OnNewDocument(COleServerDocEx * this)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    -   push ecx x1 (4-byte local slots)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH ECX
+
+[ghidra stack frame]
+frame size 0xc   local size 0xc   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 COleServerDocEx *          4  ECX:4 (auto)
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)

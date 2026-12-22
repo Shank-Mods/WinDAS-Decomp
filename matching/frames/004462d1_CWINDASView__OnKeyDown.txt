@@ -1,0 +1,26 @@
+function   CWINDASView::OnKeyDown
+entry      004462d1   body 77 bytes
+ghidra cc  __thiscall   purge 12   ret imm: 12
+signature  undefined OnKeyDown(CWINDASView * this, int param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x8 (8)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x8
+
+[ghidra stack frame]
+frame size 0x14   local size 0x10   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CWINDASView *              4  ECX:4 (auto)
+  1  param_1              int                        4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+    -0xc    ebp-0x8     4  undefined4               local_c
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  int                      param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  int                      param_1  (param)

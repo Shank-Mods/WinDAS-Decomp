@@ -1,0 +1,11 @@
+; 32-bit KERNEL32 import entries used by the stubs and test_stubs.exe (for dlltool -k: names without @N).
+LIBRARY KERNEL32.dll
+EXPORTS
+CreateFileA@28
+WriteFile@20
+CloseHandle@4
+GetEnvironmentVariableA@12
+LoadLibraryA@4
+GetProcAddress@8
+GetCommandLineA@0
+ExitProcess@4

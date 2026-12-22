@@ -1,0 +1,19 @@
+function   MFC42.DLL::CFileDialog::GetFileName
+entry      00449884   body 6 bytes   THUNK
+ghidra cc  __thiscall   purge 0   ret imm: -
+signature  CString GetFileName(CFileDialog * this)
+
+[prologue]  (from the instructions at the entry point)
+frame kind thunk
+eh         none
+sub esp    -
+saved regs -  (push order)
+prologue   
+
+[ghidra stack frame]
+frame size 0x4   local size 0x4   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CFileDialog *              4  ECX:4 (auto)
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)

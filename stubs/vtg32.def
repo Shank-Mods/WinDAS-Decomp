@@ -1,0 +1,9 @@
+; Stub VTG32.DLL: the 5 exports windas.exe imports from VTG32.DLL (by name).
+; Ordinals copied from the real VTG32.DLL for completeness (windas.exe does not use them). __stdcall.
+LIBRARY VTG32.DLL
+EXPORTS
+    VTGFile_col    @14
+    VTGFile_tim    @20
+    VTGFile_pic    @24
+    VTG_OpenCard   @109
+    VTG_CloseCard  @110

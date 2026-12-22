@@ -1,0 +1,25 @@
+function   MFC42.DLL::CWnd::MessageBoxA
+entry      00449956   body 6 bytes   THUNK
+ghidra cc  __thiscall   purge 12   ret imm: -
+signature  int MessageBoxA(CWnd * this, char * param_1, char * param_2, uint param_3)
+
+[prologue]  (from the instructions at the entry point)
+frame kind thunk
+eh         none
+sub esp    -
+saved regs -  (push order)
+prologue   
+
+[ghidra stack frame]
+frame size 0x10   local size 0x4   param size 0xc   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CWnd *                     4  ECX:4 (auto)
+  1  param_1              char *                     4  Stack[0x4]:4
+  2  param_2              char *                     4  Stack[0x8]:4
+  3  param_3              uint                       4  Stack[0xc]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+     0x4                4  char *                   param_1  (param)
+     0x8                4  char *                   param_2  (param)
+     0xc                4  uint                     param_3  (param)

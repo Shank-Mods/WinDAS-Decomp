@@ -1,0 +1,64 @@
+function   FUN_0041b224
+entry      0041b224   body 988 bytes
+ghidra cc  __thiscall   purge 4   ret imm: 4
+signature  undefined FUN_0041b224(void * this, short param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044c252   data 00454ec8 (FuncInfo)
+sub esp    0x7c (124)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44c252 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x7c
+
+[ghidra stack frame]
+frame size 0x92   local size 0x90   param size 0x2   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 void *                     4  ECX:4 (auto)
+  1  param_1              short                      2  Stack[0x4]:2
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x8c   ebp-0x88     4  undefined4               local_8c
+   -0x88   ebp-0x84     4  undefined4               local_88
+   -0x84   ebp-0x80     4  undefined4               local_84
+   -0x80   ebp-0x7c     1  undefined                local_80
+   -0x7c   ebp-0x78     4  undefined4               local_7c
+   -0x78   ebp-0x74     4  undefined4               local_78
+   -0x74   ebp-0x70     2  undefined2               local_74
+   -0x70   ebp-0x6c     1  undefined                local_70
+   -0x5c   ebp-0x58     2  undefined2               local_5c
+   -0x58   ebp-0x54     1  undefined                local_58
+   -0x54   ebp-0x50     2  undefined2               local_54
+   -0x50   ebp-0x4c     2  undefined2               local_50
+   -0x4c   ebp-0x48     1  undefined                local_4c
+   -0x44   ebp-0x40     2  undefined2               local_44
+   -0x40   ebp-0x3c     4  undefined4               local_40
+   -0x3c   ebp-0x38     4  undefined4               local_3c
+   -0x18   ebp-0x14     1  undefined                local_18
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     2  short                    param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     2  short                    param_1  (param)
+  -0x20040  ebp-0x2003c  130960  uint[32740]              auStackY_20040
+   -0x9c   ebp-0x98     4  uint                     uVar5
+   -0x98   ebp-0x94     4  uint                     uVar6
+   -0x84   ebp-0x80     4  int                      local_84
+   -0x80   ebp-0x7c     4  char[4]                  local_80
+   -0x7c   ebp-0x78     4  int                      local_7c
+   -0x78   ebp-0x74     1  undefined1               local_78
+   -0x77   ebp-0x73     3  undefined3               uStack_77
+   -0x74   ebp-0x70     2  short                    local_74
+   -0x70   ebp-0x6c    20  char[20]                 local_70
+   -0x5c   ebp-0x58     2  short                    local_5c
+   -0x58   ebp-0x54     4  CString[4]               local_58
+   -0x54   ebp-0x50     2  short                    local_54
+   -0x50   ebp-0x4c     2  short                    local_50
+   -0x4c   ebp-0x48     8  char[8]                  local_4c
+   -0x44   ebp-0x40     2  short                    local_44
+   -0x40   ebp-0x3c    40  uint[10]                 local_40
+   -0x18   ebp-0x14     8  char[8]                  local_18
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

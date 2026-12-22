@@ -1,0 +1,23 @@
+; Stub TransDll.dll: the 17 exports windas.exe imports from TRANSDLL.DLL (all by ordinal).
+; Ordinals copied from the real TransDll.dll export table (pefile). All functions are __stdcall;
+; the undecorated names below match the real DLL (MSVC link and MinGW --enable-stdcall-fixup map
+; them to the decorated _Name@N symbols).
+LIBRARY TransDll.dll
+EXPORTS
+    VG2_SetExeProgram    @4
+    VG2_SetProgram       @5
+    VG_Close             @58
+    VG_ExeBufRAM         @74
+    VG_Open              @101
+    VG_SelectDevice      @103
+    VG_SetPtnCharacter   @115
+    VG_SetPtnColorBar    @117
+    VG_SetPtnCrossHatch  @118
+    VG_SetPtnDot         @119
+    VG_SetPtnGrayScale   @121
+    VG_SetPtnSelect      @125
+    VG_SetPtnSignOn      @127
+    VG_SetPtnWindow      @128
+    VG_SetUserCharacter  @129
+    VG_SelectTransWay    @209
+    VG_SelectSeriConfig  @210

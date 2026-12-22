@@ -1,0 +1,480 @@
+{
+  "$schema": "https://raw.githubusercontent.com/encounter/objdiff/main/config.schema.json",
+  "build_base": false,
+  "build_target": false,
+  "watch_patterns": [
+    "src_match/**/*.cpp",
+    "src_match/**/*.h",
+    "build/obj/*.obj"
+  ],
+  "units": [
+    {
+      "name": "AstroSg",
+      "target_path": "targets/delink_tu/obj/AstroSg.obj",
+      "base_path": "build/obj/AstroSg.obj",
+      "metadata": {
+        "source_path": "src_match/AstroSg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Chassis",
+      "target_path": "targets/delink_tu/obj/Chassis.obj",
+      "base_path": "build/obj/Chassis.obj",
+      "metadata": {
+        "source_path": "src_match/Chassis.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ChsData",
+      "target_path": "targets/delink_tu/obj/ChsData.obj",
+      "base_path": "build/obj/ChsData.obj",
+      "metadata": {
+        "source_path": "src_match/ChsData.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Codec",
+      "target_path": "targets/delink_tu/obj/Codec.obj",
+      "base_path": "build/obj/Codec.obj",
+      "metadata": {
+        "source_path": "src_match/Codec.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Comm",
+      "target_path": "targets/delink_tu/obj/Comm.obj",
+      "base_path": "build/obj/Comm.obj",
+      "metadata": {
+        "source_path": "src_match/Comm.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ComType",
+      "target_path": "targets/delink_tu/obj/ComType.obj",
+      "base_path": "build/obj/ComType.obj",
+      "metadata": {
+        "source_path": "src_match/ComType.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ConfigDlg",
+      "target_path": "targets/delink_tu/obj/ConfigDlg.obj",
+      "base_path": "build/obj/ConfigDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ConfigDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ControlSgDlg",
+      "target_path": "targets/delink_tu/obj/ControlSgDlg.obj",
+      "base_path": "build/obj/ControlSgDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ControlSgDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ContSgPatternDlg",
+      "target_path": "targets/delink_tu/obj/ContSgPatternDlg.obj",
+      "base_path": "build/obj/ContSgPatternDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ContSgPatternDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Customer",
+      "target_path": "targets/delink_tu/obj/Customer.obj",
+      "base_path": "build/obj/Customer.obj",
+      "metadata": {
+        "source_path": "src_match/Customer.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "DcnvPointDlg",
+      "target_path": "targets/delink_tu/obj/DcnvPointDlg.obj",
+      "base_path": "build/obj/DcnvPointDlg.obj",
+      "metadata": {
+        "source_path": "src_match/DcnvPointDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "DownloadTimingDlg",
+      "target_path": "targets/delink_tu/obj/DownloadTimingDlg.obj",
+      "base_path": "build/obj/DownloadTimingDlg.obj",
+      "metadata": {
+        "source_path": "src_match/DownloadTimingDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Ecs",
+      "target_path": "targets/delink_tu/obj/Ecs.obj",
+      "base_path": "build/obj/Ecs.obj",
+      "metadata": {
+        "source_path": "src_match/Ecs.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "EcsDevice",
+      "target_path": "targets/delink_tu/obj/EcsDevice.obj",
+      "base_path": "build/obj/EcsDevice.obj",
+      "metadata": {
+        "source_path": "src_match/EcsDevice.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "EcsFormat",
+      "target_path": "targets/delink_tu/obj/EcsFormat.obj",
+      "base_path": "build/obj/EcsFormat.obj",
+      "metadata": {
+        "source_path": "src_match/EcsFormat.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "EtiDlg",
+      "target_path": "targets/delink_tu/obj/EtiDlg.obj",
+      "base_path": "build/obj/EtiDlg.obj",
+      "metadata": {
+        "source_path": "src_match/EtiDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ExpertDlg",
+      "target_path": "targets/delink_tu/obj/ExpertDlg.obj",
+      "base_path": "build/obj/ExpertDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ExpertDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "FactPresetDlg",
+      "target_path": "targets/delink_tu/obj/FactPresetDlg.obj",
+      "base_path": "build/obj/FactPresetDlg.obj",
+      "metadata": {
+        "source_path": "src_match/FactPresetDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "FactPresetDlg2",
+      "target_path": "targets/delink_tu/obj/FactPresetDlg2.obj",
+      "base_path": "build/obj/FactPresetDlg2.obj",
+      "metadata": {
+        "source_path": "src_match/FactPresetDlg2.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "FailureDlg",
+      "target_path": "targets/delink_tu/obj/FailureDlg.obj",
+      "base_path": "build/obj/FailureDlg.obj",
+      "metadata": {
+        "source_path": "src_match/FailureDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "font",
+      "target_path": "targets/delink_tu/obj/font.obj",
+      "base_path": "build/obj/font.obj",
+      "metadata": {
+        "source_path": "src_match/font.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Help",
+      "target_path": "targets/delink_tu/obj/Help.obj",
+      "base_path": "build/obj/Help.obj",
+      "metadata": {
+        "source_path": "src_match/Help.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "LoadDataDlg",
+      "target_path": "targets/delink_tu/obj/LoadDataDlg.obj",
+      "base_path": "build/obj/LoadDataDlg.obj",
+      "metadata": {
+        "source_path": "src_match/LoadDataDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "MainFrm",
+      "target_path": "targets/delink_tu/obj/MainFrm.obj",
+      "base_path": "build/obj/MainFrm.obj",
+      "metadata": {
+        "source_path": "src_match/MainFrm.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ManualSgDlg",
+      "target_path": "targets/delink_tu/obj/ManualSgDlg.obj",
+      "base_path": "build/obj/ManualSgDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ManualSgDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "MdlData",
+      "target_path": "targets/delink_tu/obj/MdlData.obj",
+      "base_path": "build/obj/MdlData.obj",
+      "metadata": {
+        "source_path": "src_match/MdlData.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "MenteDlg",
+      "target_path": "targets/delink_tu/obj/MenteDlg.obj",
+      "base_path": "build/obj/MenteDlg.obj",
+      "metadata": {
+        "source_path": "src_match/MenteDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Message",
+      "target_path": "targets/delink_tu/obj/Message.obj",
+      "base_path": "build/obj/Message.obj",
+      "metadata": {
+        "source_path": "src_match/Message.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "MiconVer",
+      "target_path": "targets/delink_tu/obj/MiconVer.obj",
+      "base_path": "build/obj/MiconVer.obj",
+      "metadata": {
+        "source_path": "src_match/MiconVer.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ModelSelDlg",
+      "target_path": "targets/delink_tu/obj/ModelSelDlg.obj",
+      "base_path": "build/obj/ModelSelDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ModelSelDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ModelSelDb",
+      "target_path": "targets/delink_tu/obj/ModelSelDb.obj",
+      "base_path": "build/obj/ModelSelDb.obj",
+      "metadata": {
+        "source_path": "src_match/ModelSelDb.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ModelSelDisp",
+      "target_path": "targets/delink_tu/obj/ModelSelDisp.obj",
+      "base_path": "build/obj/ModelSelDisp.obj",
+      "metadata": {
+        "source_path": "src_match/ModelSelDisp.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "MpuDlg",
+      "target_path": "targets/delink_tu/obj/MpuDlg.obj",
+      "base_path": "build/obj/MpuDlg.obj",
+      "metadata": {
+        "source_path": "src_match/MpuDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "msflexgrid",
+      "target_path": "targets/delink_tu/obj/msflexgrid.obj",
+      "base_path": "build/obj/msflexgrid.obj",
+      "metadata": {
+        "source_path": "src_match/msflexgrid.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "PassKey",
+      "target_path": "targets/delink_tu/obj/PassKey.obj",
+      "base_path": "build/obj/PassKey.obj",
+      "metadata": {
+        "source_path": "src_match/PassKey.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "PasswordDlg",
+      "target_path": "targets/delink_tu/obj/PasswordDlg.obj",
+      "base_path": "build/obj/PasswordDlg.obj",
+      "metadata": {
+        "source_path": "src_match/PasswordDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "picture",
+      "target_path": "targets/delink_tu/obj/picture.obj",
+      "base_path": "build/obj/picture.obj",
+      "metadata": {
+        "source_path": "src_match/picture.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ProcSelDlg",
+      "target_path": "targets/delink_tu/obj/ProcSelDlg.obj",
+      "base_path": "build/obj/ProcSelDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ProcSelDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ProcStepDlg",
+      "target_path": "targets/delink_tu/obj/ProcStepDlg.obj",
+      "base_path": "build/obj/ProcStepDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ProcStepDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "QdSg",
+      "target_path": "targets/delink_tu/obj/QdSg.obj",
+      "base_path": "build/obj/QdSg.obj",
+      "metadata": {
+        "source_path": "src_match/QdSg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Release",
+      "target_path": "targets/delink_tu/obj/Release.obj",
+      "base_path": "build/obj/Release.obj",
+      "metadata": {
+        "source_path": "src_match/Release.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "SaveDataDlg",
+      "target_path": "targets/delink_tu/obj/SaveDataDlg.obj",
+      "base_path": "build/obj/SaveDataDlg.obj",
+      "metadata": {
+        "source_path": "src_match/SaveDataDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "Service",
+      "target_path": "targets/delink_tu/obj/Service.obj",
+      "base_path": "build/obj/Service.obj",
+      "metadata": {
+        "source_path": "src_match/Service.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "SgCtrl",
+      "target_path": "targets/delink_tu/obj/SgCtrl.obj",
+      "base_path": "build/obj/SgCtrl.obj",
+      "metadata": {
+        "source_path": "src_match/SgCtrl.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "SgMode",
+      "target_path": "targets/delink_tu/obj/SgMode.obj",
+      "base_path": "build/obj/SgMode.obj",
+      "metadata": {
+        "source_path": "src_match/SgMode.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "StdData",
+      "target_path": "targets/delink_tu/obj/StdData.obj",
+      "base_path": "build/obj/StdData.obj",
+      "metadata": {
+        "source_path": "src_match/StdData.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "UmtInitDlg",
+      "target_path": "targets/delink_tu/obj/UmtInitDlg.obj",
+      "base_path": "build/obj/UmtInitDlg.obj",
+      "metadata": {
+        "source_path": "src_match/UmtInitDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "VgVtg",
+      "target_path": "targets/delink_tu/obj/VgVtg.obj",
+      "base_path": "build/obj/VgVtg.obj",
+      "metadata": {
+        "source_path": "src_match/VgVtg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "ViewerDlg",
+      "target_path": "targets/delink_tu/obj/ViewerDlg.obj",
+      "base_path": "build/obj/ViewerDlg.obj",
+      "metadata": {
+        "source_path": "src_match/ViewerDlg.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "WINDAS",
+      "target_path": "targets/delink_tu/obj/WINDAS.obj",
+      "base_path": "build/obj/WINDAS.obj",
+      "metadata": {
+        "source_path": "src_match/WINDAS.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "WINDASDoc",
+      "target_path": "targets/delink_tu/obj/WINDASDoc.obj",
+      "base_path": "build/obj/WINDASDoc.obj",
+      "metadata": {
+        "source_path": "src_match/WINDASDoc.cpp",
+        "complete": false
+      }
+    },
+    {
+      "name": "WINDASView",
+      "target_path": "targets/delink_tu/obj/WINDASView.obj",
+      "base_path": "build/obj/WINDASView.obj",
+      "metadata": {
+        "source_path": "src_match/WINDASView.cpp",
+        "complete": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+function   FUN_0040d816
+entry      0040d816   body 110 bytes
+ghidra cc  __thiscall   purge 4   ret imm: 4
+signature  undefined2 FUN_0040d816(void * this, uint param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x50 (80)
+saved regs esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x50 | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x5c   local size 0x58   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 void *                     4  ECX:4 (auto)
+  1  param_1              uint                       4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x54   ebp-0x50     4  undefined4               local_54
+   -0x50   ebp-0x4c     1  undefined                local_50
+   -0x30   ebp-0x2c     4  undefined4               local_30
+   -0x2c   ebp-0x28     4  undefined4               local_2c
+   -0x28   ebp-0x24     4  undefined4               local_28
+   -0x24   ebp-0x20     1  undefined                local_24
+    -0xc    ebp-0x8     2  undefined2               local_c
+     0x4    ebp+0x8     4  uint                     param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  uint                     param_1  (param)
+   -0x50   ebp-0x4c    32  undefined4[8]            local_50
+   -0x30   ebp-0x2c     4  int                      local_30
+   -0x2c   ebp-0x28     4  int                      local_2c
+   -0x28   ebp-0x24     4  int                      local_28
+   -0x24   ebp-0x20    24  undefined4[6]            local_24
+    -0xc    ebp-0x8     2  undefined2               local_c

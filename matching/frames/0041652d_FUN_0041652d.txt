@@ -1,0 +1,34 @@
+function   FUN_0041652d
+entry      0041652d   body 1470 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined4 FUN_0041652d(CDialog * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044bdfb   data 00454958 (FuncInfo)
+sub esp    0x18 (24)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44bdfb | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x18
+
+[ghidra stack frame]
+frame size 0x2c   local size 0x2c   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              CDialog *                  4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x28   ebp-0x24     4  undefined4               local_28
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x20   ebp-0x1c     1  undefined                local_20
+   -0x1c   ebp-0x18     1  undefined                local_1c
+   -0x14   ebp-0x10     1  undefined                local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x234  ebp-0x230   512  undefined4[128]          auStackY_234
+   -0x28   ebp-0x24     4  undefined *              puVar3
+   -0x28   ebp-0x24     4  CString *                pCVar4
+   -0x24   ebp-0x20     4  undefined4               uVar5
+   -0x10    ebp-0xc     4  void *                   pvVar6
+    -0x6    ebp-0x2     2  CString[2]               aCStack_6

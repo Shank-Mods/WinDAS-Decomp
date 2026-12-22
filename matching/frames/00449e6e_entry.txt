@@ -1,0 +1,46 @@
+function   entry
+entry      00449e6e   body 338 bytes
+ghidra cc  __stdcall   purge 0   ret imm: 0
+signature  undefined entry(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         seh   handler 00449fd8   data 004528a0 (scopetable)
+sub esp    0x68 (104)
+saved regs ebx esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x4528a0 | PUSH 0x449fd8 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x68 | PUSH EBX | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x80   local size 0x80   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x7c   ebp-0x78     4  undefined4               local_7c
+   -0x78   ebp-0x74     4  undefined4               local_78
+   -0x74   ebp-0x70     1  undefined                local_74
+   -0x70   ebp-0x6c     4  undefined4               local_70
+   -0x6c   ebp-0x68     4  undefined4               local_6c
+   -0x68   ebp-0x64     1  undefined                local_68
+   -0x64   ebp-0x60     1  undefined                local_64
+   -0x60   ebp-0x5c     1  undefined                local_60
+   -0x34   ebp-0x30     4  undefined4               local_34
+   -0x30   ebp-0x2c     2  undefined2               local_30
+   -0x1c   ebp-0x18     4  undefined4               local_1c
+   -0x18   ebp-0x14     4  undefined4               local_18
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+   -0x94   ebp-0x90     4  HINSTANCE__ *            pHVar5
+   -0x7a   ebp-0x76     6  undefined1[6]            auStack_7a
+   -0x74   ebp-0x70     4  char * *                 local_74
+   -0x70   ebp-0x6c     4  _startupinfo             local_70
+   -0x6c   ebp-0x68     4  int                      local_6c
+   -0x68   ebp-0x64     4  char * *                 local_68
+   -0x64   ebp-0x60     4  int                      local_64
+   -0x60   ebp-0x5c    68  _STARTUPINFOA            local_60
+   -0x1c   ebp-0x18     4  undefined1 *             local_1c
+   -0x14   ebp-0x10     4  void *                   pvStack_14
+   -0x10    ebp-0xc     4  undefined *              puStack_10
+    -0xc    ebp-0x8     4  undefined *              puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

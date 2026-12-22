@@ -1,0 +1,28 @@
+function   FUN_0040fdbb
+entry      0040fdbb   body 234 bytes
+ghidra cc  __stdcall   purge 0   ret imm: 0
+signature  undefined FUN_0040fdbb(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044afe0   data 00453eb0 (FuncInfo)
+sub esp    0x8 (8)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44afe0 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x8
+
+[ghidra stack frame]
+frame size 0x1c   local size 0x1c   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x18   ebp-0x14     4  undefined4               local_18
+   -0x14   ebp-0x10     1  undefined                local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+   -0x14   ebp-0x10     4  CString[4]               local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

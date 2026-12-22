@@ -1,0 +1,59 @@
+function   DownloadPresetTimings
+entry      0040b074   body 1330 bytes
+ghidra cc  __stdcall   purge 0   ret imm: 0
+signature  undefined4 DownloadPresetTimings(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044ac79   data 00453988 (FuncInfo)
+sub esp    0x70 (112)
+saved regs esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44ac79 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x70 | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x84   local size 0x84   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x80   ebp-0x7c     4  undefined4               local_80
+   -0x7c   ebp-0x78     4  undefined4               local_7c
+   -0x78   ebp-0x74     1  undefined                local_78
+   -0x58   ebp-0x54     1  undefined                local_58
+   -0x48   ebp-0x44     4  undefined4               local_48
+   -0x42   ebp-0x3e     1  undefined1               local_42
+   -0x38   ebp-0x34     4  undefined4               local_38
+   -0x34   ebp-0x30     4  undefined4               local_34
+   -0x30   ebp-0x2c     4  undefined4               local_30
+   -0x2c   ebp-0x28     4  undefined4               local_2c
+   -0x28   ebp-0x24     4  undefined4               local_28
+   -0x24   ebp-0x20     2  undefined2               local_24
+   -0x20   ebp-0x1c     1  undefined                local_20
+   -0x1c   ebp-0x18     2  undefined2               local_1c
+   -0x1a   ebp-0x16     2  undefined2               local_1a
+   -0x18   ebp-0x14     2  undefined2               local_18
+   -0x16   ebp-0x12     2  undefined2               local_16
+   -0x14   ebp-0x10     2  undefined2               local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+   -0xa0   ebp-0x9c     4  undefined4               in_stack_ffffff60
+   -0x80   ebp-0x7c     4  char *                   pcVar6
+   -0x80   ebp-0x7c     4  int                      extraout_var
+   -0x7c   ebp-0x78     4  undefined4               uVar7
+   -0x70   ebp-0x6c    24  undefined4[6]            auStack_70
+   -0x58   ebp-0x54    16  undefined4[4]            local_58
+   -0x48   ebp-0x44     4  int                      local_48
+   -0x42   ebp-0x3e     1  undefined1               local_42
+   -0x38   ebp-0x34     4  int                      local_38
+   -0x34   ebp-0x30     4  WPARAM                   local_34
+   -0x30   ebp-0x2c     4  int                      local_30
+   -0x2c   ebp-0x28     4  int                      local_2c
+   -0x28   ebp-0x24     4  int                      local_28
+   -0x20   ebp-0x1c     4  CString[4]               local_20
+   -0x1c   ebp-0x18     8  short[4]                 local_1c
+   -0x14   ebp-0x10     2  undefined2               local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

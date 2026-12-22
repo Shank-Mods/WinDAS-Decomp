@@ -1,0 +1,43 @@
+function   FUN_0040ad20
+entry      0040ad20   body 56 bytes
+ghidra cc  __thiscall   purge 28   ret imm: 28
+signature  undefined FUN_0040ad20(void * this, undefined4 param_1, char * param_2, ulong param_3, tagRECT * param_4, CWnd * param_5, uint param_6)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    -   push ecx x1 (4-byte local slots)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH ECX
+
+[ghidra stack frame]
+frame size 0x24   local size 0xc   param size 0x18   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 void *                     4  ECX:4 (auto)
+  1  param_1              undefined4                 4  Stack[0x4]:4
+  2  param_2              char *                     4  Stack[0x8]:4
+  3  param_3              ulong                      4  Stack[0xc]:4
+  4  param_4              tagRECT *                  4  Stack[0x10]:4
+  5  param_5              CWnd *                     4  Stack[0x14]:4
+  6  param_6              uint                       4  Stack[0x18]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  undefined4               param_1  (param)
+     0x8    ebp+0xc     4  char *                   param_2  (param)
+     0xc   ebp+0x10     4  ulong                    param_3  (param)
+    0x10   ebp+0x14     4  tagRECT *                param_4  (param)
+    0x14   ebp+0x18     4  CWnd *                   param_5  (param)
+    0x18   ebp+0x1c     4  uint                     param_6  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  undefined4               param_1  (param)
+     0x8    ebp+0xc     4  char *                   param_2  (param)
+     0xc   ebp+0x10     4  ulong                    param_3  (param)
+    0x10   ebp+0x14     4  tagRECT *                param_4  (param)
+    0x14   ebp+0x18     4  CWnd *                   param_5  (param)
+    0x18   ebp+0x1c     4  uint                     param_6  (param)
+   -0x14   ebp-0x10     4  CFile *                  pCVar2
+   -0x10    ebp-0xc     4  int                      iVar3
+    -0xc    ebp-0x8     4  ushort *                 puVar4

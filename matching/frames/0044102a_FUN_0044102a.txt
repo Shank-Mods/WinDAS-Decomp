@@ -1,0 +1,34 @@
+function   FUN_0044102a
+entry      0044102a   body 911 bytes
+ghidra cc  __stdcall   purge 0   ret imm: 0
+signature  undefined FUN_0044102a(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x1a4 (420)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x1a4
+
+[ghidra stack frame]
+frame size 0x1b4   local size 0x1b4   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x1b0  ebp-0x1ac     8  undefined8               local_1b0
+  -0x1a8  ebp-0x1a4     4  undefined4               local_1a8
+  -0x1a4  ebp-0x1a0     4  undefined4               local_1a4
+  -0x1a0  ebp-0x19c     4  undefined4               local_1a0
+  -0x19c  ebp-0x198     4  undefined4               local_19c
+  -0x198  ebp-0x194     4  undefined4               local_198
+  -0x194  ebp-0x190     4  undefined4               local_194
+  -0x190  ebp-0x18c     2  undefined2               local_190
+  -0x18c  ebp-0x188     4  undefined4               local_18c
+  -0x188  ebp-0x184     4  undefined4               local_188
+  -0x184  ebp-0x180     1  undefined                local_184
+   -0x84   ebp-0x80     1  undefined                local_84
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x184  ebp-0x180   256  CHAR[256]                local_184
+   -0x84   ebp-0x80   128  char[128]                local_84

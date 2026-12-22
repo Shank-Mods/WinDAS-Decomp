@@ -1,0 +1,33 @@
+function   CWINDASView::OnKeyF6ContSg
+entry      0044658d   body 194 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined OnKeyF6ContSg(CWnd * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044e5a7   data 00457848 (FuncInfo)
+sub esp    0x948 (2376)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44e5a7 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x948
+
+[ghidra stack frame]
+frame size 0x95c   local size 0x95c   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              CWnd *                     4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x958  ebp-0x954     4  undefined4               local_958
+  -0x954  ebp-0x950     1  undefined                local_954
+  -0x7f4  ebp-0x7f0     1  undefined                local_7f4
+   -0x14   ebp-0x10     1  undefined                local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x954  ebp-0x950   352  CControlSgDlg[352]       local_954
+  -0x7f4  ebp-0x7f0  2016  CContSgPatternDlg[2016]  local_7f4
+   -0x14   ebp-0x10     4  undefined4               local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  int                      local_8

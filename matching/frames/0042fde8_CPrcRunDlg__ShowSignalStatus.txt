@@ -1,0 +1,82 @@
+function   CPrcRunDlg::ShowSignalStatus
+entry      0042fde8   body 1274 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined ShowSignalStatus(int param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044d631   data 004565a8 (FuncInfo)
+sub esp    0x94 (148)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44d631 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x94
+
+[ghidra stack frame]
+frame size 0xb0   local size 0xb0   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              int                        4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0xac   ebp-0xa8     8  undefined8               local_ac
+   -0xa4   ebp-0xa0     4  undefined4               local_a4
+   -0xa0   ebp-0x9c     4  undefined4               local_a0
+   -0x9c   ebp-0x98     4  undefined4               local_9c
+   -0x98   ebp-0x94     4  undefined4               local_98
+   -0x94   ebp-0x90     4  undefined4               local_94
+   -0x90   ebp-0x8c     4  undefined4               local_90
+   -0x8c   ebp-0x88     4  undefined4               local_8c
+   -0x88   ebp-0x84     4  undefined4               local_88
+   -0x84   ebp-0x80     4  undefined4               local_84
+   -0x80   ebp-0x7c     4  undefined4               local_80
+   -0x7c   ebp-0x78     4  undefined4               local_7c
+   -0x78   ebp-0x74     4  undefined4               local_78
+   -0x74   ebp-0x70     4  undefined4               local_74
+   -0x70   ebp-0x6c     4  undefined4               local_70
+   -0x6c   ebp-0x68     4  undefined4               local_6c
+   -0x68   ebp-0x64     4  undefined4               local_68
+   -0x64   ebp-0x60     4  undefined4               local_64
+   -0x60   ebp-0x5c     4  undefined4               local_60
+   -0x5c   ebp-0x58     4  undefined4               local_5c
+   -0x58   ebp-0x54     1  undefined                local_58
+   -0x54   ebp-0x50     1  undefined                local_54
+   -0x50   ebp-0x4c     1  undefined                local_50
+   -0x4c   ebp-0x48     1  undefined                local_4c
+   -0x48   ebp-0x44     1  undefined                local_48
+   -0x44   ebp-0x40     1  undefined                local_44
+   -0x40   ebp-0x3c     4  undefined4               local_40
+   -0x3c   ebp-0x38     2  undefined2               local_3c
+   -0x38   ebp-0x34     1  undefined                local_38
+   -0x34   ebp-0x30     4  undefined4               local_34
+   -0x30   ebp-0x2c     2  undefined2               local_30
+   -0x2c   ebp-0x28     1  undefined                local_2c
+   -0x28   ebp-0x24     1  undefined                local_28
+   -0x24   ebp-0x20     1  undefined                local_24
+   -0x20   ebp-0x1c     4  undefined4               local_20
+   -0x1c   ebp-0x18     1  undefined                local_1c
+   -0x18   ebp-0x14     1  undefined                local_18
+   -0x14   ebp-0x10     2  undefined2               local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+   -0x58   ebp-0x54     4  CString[4]               local_58
+   -0x54   ebp-0x50     4  CString[4]               local_54
+   -0x50   ebp-0x4c     4  CString[4]               local_50
+   -0x4c   ebp-0x48     4  CString[4]               local_4c
+   -0x48   ebp-0x44     4  CString[4]               local_48
+   -0x44   ebp-0x40     4  CString[4]               local_44
+   -0x40   ebp-0x3c     4  uint                     local_40
+   -0x3c   ebp-0x38     2  short                    local_3c
+   -0x38   ebp-0x34     4  CString[4]               local_38
+   -0x34   ebp-0x30     4  int                      local_34
+   -0x30   ebp-0x2c     2  ushort                   local_30
+   -0x2c   ebp-0x28     4  CString[4]               local_2c
+   -0x28   ebp-0x24     4  CString[4]               local_28
+   -0x24   ebp-0x20     4  CString[4]               local_24
+   -0x20   ebp-0x1c     4  float                    local_20
+   -0x1c   ebp-0x18     4  CString[4]               local_1c
+   -0x18   ebp-0x14     4  CString[4]               local_18
+   -0x14   ebp-0x10     2  short                    local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  int                      local_8

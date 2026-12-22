@@ -1,0 +1,27 @@
+function   MFC42.DLL::CSingleDocTemplate::CSingleDocTemplate
+entry      00449aac   body 6 bytes   THUNK
+ghidra cc  __thiscall   purge 16   ret imm: -
+signature  undefined CSingleDocTemplate(CSingleDocTemplate * this, uint param_1, CRuntimeClass * param_2, CRuntimeClass * param_3, CRuntimeClass * param_4)
+
+[prologue]  (from the instructions at the entry point)
+frame kind thunk
+eh         none
+sub esp    -
+saved regs -  (push order)
+prologue   
+
+[ghidra stack frame]
+frame size 0x14   local size 0x4   param size 0x10   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CSingleDocTemplate *       4  ECX:4 (auto)
+  1  param_1              uint                       4  Stack[0x4]:4
+  2  param_2              CRuntimeClass *            4  Stack[0x8]:4
+  3  param_3              CRuntimeClass *            4  Stack[0xc]:4
+  4  param_4              CRuntimeClass *            4  Stack[0x10]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+     0x4                4  uint                     param_1  (param)
+     0x8                4  CRuntimeClass *          param_2  (param)
+     0xc                4  CRuntimeClass *          param_3  (param)
+    0x10                4  CRuntimeClass *          param_4  (param)

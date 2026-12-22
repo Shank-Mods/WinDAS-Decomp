@@ -1,0 +1,1122 @@
+addr,name,size,class,tu,rebuilt_portable,match_status,notes
+0x00401000,AstroSg_SetTimingAndPattern,342,,AstroSg.cpp,yes,matched,name likely
+0x00401156,AstroSg_SetTiming,2171,,AstroSg.cpp,yes,matched,name likely
+0x004019d1,AstroSg_PtnCrosshatch,649,,AstroSg.cpp,yes,matched,name likely
+0x00401c5a,AstroSg_PtnWhite,649,,AstroSg.cpp,yes,matched,name likely
+0x00401ee3,AstroSg_PtnGrayscale,736,,AstroSg.cpp,yes,matched,name likely
+0x004021c3,AstroSg_PtnBlack,524,,AstroSg.cpp,yes,matched,name likely
+0x004023cf,AstroSg_PtnGray30Ire,687,,AstroSg.cpp,yes,matched,name likely
+0x0040267e,AstroSg_PtnWindow13,762,,AstroSg.cpp,yes,matched,name guess
+0x00402978,AstroSg_Ptn6PctWhite,687,,AstroSg.cpp,yes,matched,name likely
+0x00402c27,AstroSg_PtnChecker,649,,AstroSg.cpp,yes,matched,name likely
+0x00402eb0,AstroSg_Ptn4x3Hatch,649,,AstroSg.cpp,yes,matched,name likely
+0x00403139,AstroSg_Ptn5x4Hatch,649,,AstroSg.cpp,yes,matched,name likely
+0x004033c2,AstroSg_PtnSmallHatch,649,,AstroSg.cpp,yes,matched,name likely
+0x0040364b,AstroSg_PtnUser1,631,,AstroSg.cpp,yes,matched,name likely
+0x004038c2,AstroSg_PtnColorBar,701,,AstroSg.cpp,yes,matched,name guess
+0x00403b7f,AstroSg_SelectProgram,322,,AstroSg.cpp,yes,matched,name guess
+0x00403cc1,AstroSg_PtnMeme,1640,,AstroSg.cpp,yes,matched,name likely
+0x00404330,CMdlSelCya::CMdlSelCya,23,CMdlSelCya,Chassis.cpp,yes,matched,name likely
+0x00404347,CMdlSelCya::~CMdlSelCya,20,CMdlSelCya,Chassis.cpp,yes,matched,name likely
+0x0040435b,CMdlSelCya::GetCount,482,CMdlSelCya,Chassis.cpp,yes,matched,
+0x0040453d,CMdlSelCya::Read,605,CMdlSelCya,Chassis.cpp,yes,matched,
+0x0040479a,CMdlSelCya::Write,364,CMdlSelCya,Chassis.cpp,yes,matched,
+0x00404910,FUN_00404910,46,,Chassis.cpp,yes,matched,
+0x00404940,FUN_00404940,16,,Chassis.cpp,no,matched,
+0x00404950,CChsData::CChsData,43,CChsData,ChsData.cpp,yes,matched,name likely
+0x0040497b,CChsData::~CChsData,36,CChsData,ChsData.cpp,yes,matched,
+0x0040499f,CChsData::GetData,17,CChsData,ChsData.cpp,yes,matched,
+0x004049b0,CChsData::Clear,1208,CChsData,ChsData.cpp,yes,matched,name guess
+0x00404e68,CChsData::Load,183,CChsData,ChsData.cpp,yes,matched,name likely
+0x00404f1f,CChsData::Read,44,CChsData,ChsData.cpp,yes,matched,
+0x00404f4b,CChsData::Save,178,CChsData,ChsData.cpp,yes,matched,name likely
+0x00404ffd,CChsData::Write,41,CChsData,ChsData.cpp,yes,matched,
+0x00405026,CChsData::WaitSgSettle,104,CChsData,ChsData.cpp,yes,matched,name likely
+0x00405090,FUN_00405090,46,,ChsData.cpp,yes,matched,
+0x004050c0,CNibbleCodec::CNibbleCodec,23,CNibbleCodec,Codec.cpp,yes,matched,name guess
+0x004050d7,CNibbleCodec::~CNibbleCodec,20,CNibbleCodec,Codec.cpp,yes,matched,name guess
+0x004050eb,NibbleSwapEncode,225,,Codec.cpp,yes,matched,
+0x004051cc,NibbleSwapDecode,225,,Codec.cpp,yes,matched,
+0x004052b0,FUN_004052b0,46,,Codec.cpp,yes,matched,
+0x004052e0,CSerialPort::CSerialPort,23,CSerialPort,Comm.cpp,yes,matched,name likely
+0x004052f7,CSerialPort::CSerialPort,145,CSerialPort,Comm.cpp,yes,matched,name likely
+0x00405388,CSerialPort::Close,33,CSerialPort,Comm.cpp,yes,matched,name likely
+0x004053a9,CSerialPort::Configure,175,CSerialPort,Comm.cpp,yes,matched,
+0x00405458,CSerialPort::ReadByte,65,CSerialPort,Comm.cpp,yes,matched,name likely
+0x00405499,CSerialPort::WriteByte,65,CSerialPort,Comm.cpp,yes,matched,
+0x004054da,CSerialPort::Purge,34,CSerialPort,Comm.cpp,yes,matched,name likely
+0x00405500,FUN_00405500,46,,Comm.cpp,yes,matched,
+0x00405530,CMdlSelCmm::CMdlSelCmm,23,CMdlSelCmm,ComType.cpp,yes,matched,name likely
+0x00405547,CMdlSelCmm::~CMdlSelCmm,20,CMdlSelCmm,ComType.cpp,yes,matched,name likely
+0x0040555b,CMdlSelCmm::GetCount,482,CMdlSelCmm,ComType.cpp,yes,matched,
+0x0040573d,CMdlSelCmm::Read,605,CMdlSelCmm,ComType.cpp,yes,matched,
+0x0040599a,CMdlSelCmm::Write,364,CMdlSelCmm,ComType.cpp,yes,matched,
+0x00405b10,FUN_00405b10,46,,ComType.cpp,yes,matched,
+0x00405b40,_StaticInit_g_sgNames,15,,ConfigDlg.cpp,yes,matched,
+0x00405b4f,_StaticCtor_g_sgNames,230,,ConfigDlg.cpp,yes,matched,
+0x00405c35,_StaticAtexit_g_sgNames,18,,ConfigDlg.cpp,yes,matched,
+0x00405c47,_StaticDtor_g_sgNames,24,,ConfigDlg.cpp,yes,matched,
+0x00405c5f,_StaticInit_g_sgPortNames,15,,ConfigDlg.cpp,yes,matched,
+0x00405c6e,_StaticCtor_g_sgPortNames,155,,ConfigDlg.cpp,yes,matched,
+0x00405d09,_StaticAtexit_g_sgPortNames,18,,ConfigDlg.cpp,yes,matched,
+0x00405d1b,_StaticDtor_g_sgPortNames,24,,ConfigDlg.cpp,yes,matched,
+0x00405d33,_StaticInit_g_sgIsaNames,15,,ConfigDlg.cpp,yes,matched,
+0x00405d42,_StaticCtor_g_sgIsaNames,155,,ConfigDlg.cpp,yes,matched,
+0x00405ddd,_StaticAtexit_g_sgIsaNames,18,,ConfigDlg.cpp,yes,matched,
+0x00405def,_StaticDtor_g_sgIsaNames,24,,ConfigDlg.cpp,yes,matched,
+0x00405e07,_StaticInit_g_ecsPortNames,15,,ConfigDlg.cpp,yes,matched,
+0x00405e16,_StaticCtor_g_ecsPortNames,155,,ConfigDlg.cpp,yes,matched,
+0x00405eb1,_StaticAtexit_g_ecsPortNames,18,,ConfigDlg.cpp,yes,matched,
+0x00405ec3,_StaticDtor_g_ecsPortNames,24,,ConfigDlg.cpp,yes,matched,
+0x00405edb,CConfigDlg::CConfigDlg,540,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x004060f7,CConfigDlg::~CConfigDlg,417,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406298,CConfigDlg::DoDataExchange,117,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x0040630d,CConfigDlg::_GetBaseMessageMap,10,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406317,CConfigDlg::GetMessageMap,16,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406327,CConfigDlg::OnInitDialog,1507,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x0040690a,CConfigDlg::OnSelchangeEcsPort,80,CConfigDlg,ConfigDlg.cpp,yes,matched,name likely
+0x0040695a,CConfigDlg::OnSelchangeSgName,346,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406ab4,CConfigDlg::OnSelchangeSgPort,80,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406b04,CConfigDlg::OnSelchangeSgIsaNo,30,CConfigDlg,ConfigDlg.cpp,yes,matched,name likely
+0x00406b22,CConfigDlg::OnOK,370,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406c94,CConfigDlg::OnCancel,55,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406ccb,CConfigDlg::OnCtlColor,41,CConfigDlg,ConfigDlg.cpp,yes,matched,
+0x00406d00,FUN_00406d00,43,,ConfigDlg.cpp,yes,matched,
+0x00406d30,CObject::Serialize,13,CObject,ConfigDlg.cpp,no,matched,mfc-inline
+0x00406d40,FUN_00406d40,19,,ConfigDlg.cpp,no,matched,
+0x00406d60,FUN_00406d60,19,,ConfigDlg.cpp,no,matched,
+0x00406d80,CObject::AssertValid,11,CObject,ConfigDlg.cpp,no,matched,mfc-inline; name likely
+0x00406d90,CObject::Dump,13,CObject,ConfigDlg.cpp,no,matched,mfc-inline; name likely
+0x00406da0,operator,24,,ConfigDlg.cpp,no,matched,
+0x00406dc0,CString::Compare,31,CString,ConfigDlg.cpp,no,matched,mfc-inline
+0x00406de0,_tcscmp,22,,ConfigDlg.cpp,no,matched,
+0x00406e00,FUN_00406e00,25,,ConfigDlg.cpp,no,matched,
+0x00406e20,AfxGetApp,13,,ConfigDlg.cpp,no,matched,
+0x00406e30,CWnd::DoDataExchange,13,CWnd,ConfigDlg.cpp,no,matched,mfc-inline; name likely
+0x00406e40,CWnd::BeginModalState,26,CWnd,ConfigDlg.cpp,no,matched,mfc-inline; name likely
+0x00406e60,CWnd::EndModalState,26,CWnd,ConfigDlg.cpp,no,matched,mfc-inline; name likely
+0x00406e80,CComboBox::CComboBox,31,CComboBox,ConfigDlg.cpp,no,matched,mfc-inline
+0x00406ea0,FUN_00406ea0,43,,ConfigDlg.cpp,no,matched,
+0x00406ed0,CComboBox::GetCurSel,33,CComboBox,ConfigDlg.cpp,no,matched,mfc-inline
+0x00406f00,CComboBox::InsertString,39,CComboBox,ConfigDlg.cpp,no,matched,mfc-inline
+0x00406f30,CComboBox::ResetContent,33,CComboBox,ConfigDlg.cpp,no,matched,mfc-inline
+0x00406f60,CControlSgDlg::CControlSgDlg,577,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x004071a1,CControlSgDlg::~CControlSgDlg,417,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407342,CControlSgDlg::DoDataExchange,114,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x004073b4,CControlSgDlg::_GetBaseMessageMap,10,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x004073be,CControlSgDlg::GetMessageMap,16,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x004073ce,CControlSgDlg::OnInitDialog,383,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x0040754d,CControlSgDlg::OnDblclkTiming,344,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x004076a5,CControlSgDlg::OnPatternCrosshatch,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407723,CControlSgDlg::OnPatternMeme,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x004077a1,CControlSgDlg::OnPatternGrayscale,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x0040781f,CControlSgDlg::OnPatternWhite,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x0040789d,CControlSgDlg::OnPatternUser1,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x0040791b,CControlSgDlg::OnPatternChecker,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407999,CControlSgDlg::OnPattern4x3Hatch,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407a17,CControlSgDlg::OnPattern5x4Hatch,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407a95,CControlSgDlg::OnPatternSmallHatch,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407b13,CControlSgDlg::OnPatternGray30Ire,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407b91,CControlSgDlg::OnPatternBlack,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407c0f,CControlSgDlg::OnPattern6PctWhite,126,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407c8d,CControlSgDlg::OnColorRgb,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407d0d,CControlSgDlg::OnColorR,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407d8d,CControlSgDlg::OnColorG,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407e0d,CControlSgDlg::OnColorB,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407e8d,CControlSgDlg::OnColorRB,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407f0d,CControlSgDlg::OnColorRG,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00407f8d,CControlSgDlg::OnColorBG,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x0040800d,CControlSgDlg::OnNormal,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x0040808d,CControlSgDlg::OnInvert,128,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x0040810d,CControlSgDlg::ShowTimingName,147,CControlSgDlg,ControlSgDlg.cpp,yes,matched,name guess
+0x004081a0,CControlSgDlg::OnCtlColor,183,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00408257,CControlSgDlg::OnOK,124,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x004082d3,CControlSgDlg::PreTranslateMessage,651,CControlSgDlg,ControlSgDlg.cpp,yes,matched,
+0x00408560,FUN_00408560,43,,ControlSgDlg.cpp,yes,matched,
+0x00408590,CGdiObject::GetSafeHandle,40,CGdiObject,ControlSgDlg.cpp,no,matched,mfc-inline
+0x004085c0,CWnd::GetFocus,17,CWnd,ControlSgDlg.cpp,no,matched,mfc-inline
+0x004085e0,CStatic::CStatic,31,CStatic,ControlSgDlg.cpp,no,matched,mfc-inline
+0x00408600,FUN_00408600,43,,ControlSgDlg.cpp,no,matched,
+0x00408630,CButton::CButton,31,CButton,ControlSgDlg.cpp,no,matched,mfc-inline
+0x00408650,FUN_00408650,43,,ControlSgDlg.cpp,no,matched,
+0x00408680,CButton::SetCheck,37,CButton,ControlSgDlg.cpp,no,matched,mfc-inline
+0x004086b0,CListBox::CListBox,31,CListBox,ControlSgDlg.cpp,no,matched,mfc-inline
+0x004086d0,FUN_004086d0,43,,ControlSgDlg.cpp,no,matched,
+0x00408700,CListBox::GetCurSel,33,CListBox,ControlSgDlg.cpp,no,matched,mfc-inline
+0x00408730,CListBox::SetCurSel,37,CListBox,ControlSgDlg.cpp,no,matched,mfc-inline
+0x00408760,CListBox::InsertString,39,CListBox,ControlSgDlg.cpp,no,matched,name guess
+0x00408790,CListBox::ResetContent,33,CListBox,ControlSgDlg.cpp,no,matched,mfc-inline
+0x004087c0,CContSgPatternDlg::CContSgPatternDlg,617,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00408a29,CContSgPatternDlg::DoDataExchange,732,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00408d05,CContSgPatternDlg::_GetBaseMessageMap,10,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00408d0f,CContSgPatternDlg::GetMessageMap,16,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00408d1f,CContSgPatternDlg::OnInitDialog,2668,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x0040978b,CContSgPatternDlg::OnPatn1,50,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x004097bd,CContSgPatternDlg::OnPatn10,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x004097f0,CContSgPatternDlg::OnPatn11,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409823,CContSgPatternDlg::OnPatn12,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409856,CContSgPatternDlg::OnPatn13,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409889,CContSgPatternDlg::OnPatn14,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x004098bc,CContSgPatternDlg::OnPatn15,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x004098ef,CContSgPatternDlg::OnPatn16,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409922,CContSgPatternDlg::OnPatn17,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409955,CContSgPatternDlg::OnPatn18,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409988,CContSgPatternDlg::OnPatn19,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x004099bb,CContSgPatternDlg::OnPatn2,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x004099ee,CContSgPatternDlg::OnPatn20,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409a21,CContSgPatternDlg::OnPatn21,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409a54,CContSgPatternDlg::OnPatn22,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409a87,CContSgPatternDlg::OnPatn23,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409aba,CContSgPatternDlg::OnPatn24,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409aed,CContSgPatternDlg::OnPatn25,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409b20,CContSgPatternDlg::OnPatn26,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409b53,CContSgPatternDlg::OnPatn27,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409b86,CContSgPatternDlg::OnPatn28,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409bb9,CContSgPatternDlg::OnPatn29,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409bec,CContSgPatternDlg::OnPatn3,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409c1f,CContSgPatternDlg::OnPatn30,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409c52,CContSgPatternDlg::OnPatn4,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409c85,CContSgPatternDlg::OnPatn5,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409cb8,CContSgPatternDlg::OnPatn6,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409ceb,CContSgPatternDlg::OnPatn7,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409d1e,CContSgPatternDlg::OnPatn8,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409d51,CContSgPatternDlg::OnPatn9,51,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x00409d90,FUN_00409d90,43,,ContSgPatternDlg.cpp,yes,matched,
+0x00409dc0,CContSgPatternDlg::~CContSgPatternDlg,597,CContSgPatternDlg,ContSgPatternDlg.cpp,yes,matched,
+0x0040a020,CMdlSelCus::CMdlSelCus,23,CMdlSelCus,Customer.cpp,yes,matched,name likely
+0x0040a037,CMdlSelCus::~CMdlSelCus,20,CMdlSelCus,Customer.cpp,yes,matched,name likely
+0x0040a04b,CMdlSelCus::GetCount,482,CMdlSelCus,Customer.cpp,yes,matched,
+0x0040a22d,CMdlSelCus::Read,605,CMdlSelCus,Customer.cpp,yes,matched,
+0x0040a48a,CMdlSelCus::Write,364,CMdlSelCus,Customer.cpp,yes,matched,
+0x0040a600,FUN_0040a600,46,,Customer.cpp,yes,matched,
+0x0040a630,CDcnvPointDlg::CDcnvPointDlg,164,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040a6d4,CDcnvPointDlg::DoDataExchange,117,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040a749,CDcnvPointDlg::_GetBaseMessageMap,10,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040a753,CDcnvPointDlg::GetMessageMap,16,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040a763,CDcnvPointDlg::OnInitDialog,101,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040a7c8,CDcnvPointDlg::DrawGrid,678,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,name likely
+0x0040aa6e,CDcnvPointDlg::MarkPoint,300,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,name likely
+0x0040ab9a,CDcnvPointDlg::OnSave,182,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,name likely
+0x0040ac50,CDcnvPointDlg::_GetBaseEventSinkMap,10,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040ac5a,CDcnvPointDlg::GetEventSinkMap,16,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040ac6a,CDcnvPointDlg::OnClickGrid,91,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040acd0,FUN_0040acd0,43,,DcnvPointDlg.cpp,yes,matched,
+0x0040ad00,CMSFlexGrid::CMSFlexGrid,31,CMSFlexGrid,DcnvPointDlg.cpp,yes,matched,wrapper
+0x0040ad20,CMSFlexGrid::Create,56,CMSFlexGrid,DcnvPointDlg.cpp,yes,matched,wrapper
+0x0040ad60,CMSFlexGrid::GetClsid,16,CMSFlexGrid,DcnvPointDlg.cpp,yes,matched,wrapper
+0x0040ad70,CDcnvPointDlg::~CDcnvPointDlg,129,CDcnvPointDlg,DcnvPointDlg.cpp,yes,matched,
+0x0040ae00,CMSFlexGrid::~CMSFlexGrid,19,CMSFlexGrid,DcnvPointDlg.cpp,yes,matched,wrapper
+0x0040ae20,FUN_0040ae20,43,,DcnvPointDlg.cpp,yes,matched,
+0x0040ae50,CWnd::SendMessage,38,CWnd,DcnvPointDlg.cpp,no,matched,mfc-inline
+0x0040ae80,CDownloadTimingDlg::CDownloadTimingDlg,152,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040af18,CDownloadTimingDlg::DoDataExchange,117,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040af8d,CDownloadTimingDlg::_GetBaseMessageMap,10,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040af97,CDownloadTimingDlg::GetMessageMap,16,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040afa7,CDownloadTimingDlg::OnInitDialog,205,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040b074,DownloadPresetTimings,1330,,DownloadTimingDlg.cpp,yes,matched,name guess
+0x0040b5a6,CDownloadTimingDlg::OnGo,19,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040b5b9,CDownloadTimingDlg::OnDisplayData,74,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040b603,CDownloadTimingDlg::OnOK,19,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040b616,GetMpuDataForCurrentStdEntry,209,,DownloadTimingDlg.cpp,yes,matched,name guess
+0x0040b6f0,FUN_0040b6f0,43,,DownloadTimingDlg.cpp,yes,matched,
+0x0040b720,CDownloadTimingDlg::~CDownloadTimingDlg,129,CDownloadTimingDlg,DownloadTimingDlg.cpp,yes,matched,
+0x0040b7b0,CProgressCtrl::CProgressCtrl,31,CProgressCtrl,DownloadTimingDlg.cpp,no,matched,mfc-inline
+0x0040b7d0,FUN_0040b7d0,43,,DownloadTimingDlg.cpp,no,matched,
+0x0040b800,CProgressCtrl::SetRange,56,CProgressCtrl,DownloadTimingDlg.cpp,no,matched,mfc-inline
+0x0040b840,CProgressCtrl::SetPos,37,CProgressCtrl,DownloadTimingDlg.cpp,no,matched,mfc-inline; name likely
+0x0040b870,CEcsMonitor::CEcsMonitor,37,CEcsMonitor,Ecs.cpp,yes,matched,name likely
+0x0040b895,CEcsMonitor::CEcsMonitor,31,CEcsMonitor,Ecs.cpp,yes,matched,
+0x0040b8b4,CEcsMonitor::~CEcsMonitor,28,CEcsMonitor,Ecs.cpp,yes,matched,name likely
+0x0040b8d0,CEcsMonitor::ReadReg,435,CEcsMonitor,Ecs.cpp,yes,matched,name likely
+0x0040ba83,CEcsMonitor::WriteReg,438,CEcsMonitor,Ecs.cpp,yes,matched,name likely
+0x0040bc39,CEcsMonitor::ReadRegDirectH,321,CEcsMonitor,Ecs.cpp,yes,matched,name ?
+0x0040bd7a,CEcsMonitor::GetRegPtr,25,CEcsMonitor,Ecs.cpp,yes,matched,name guess
+0x0040bd93,CEcsMonitor::SetFileName,94,CEcsMonitor,Ecs.cpp,yes,matched,name guess
+0x0040bdf1,CEcsMonitor::LoadFile,106,CEcsMonitor,Ecs.cpp,yes,matched,name likely
+0x0040be5b,CEcsMonitor::GetRegCount,19,CEcsMonitor,Ecs.cpp,yes,matched,name guess
+0x0040be70,FUN_0040be70,46,,Ecs.cpp,yes,matched,
+0x0040bea0,CEcsBus::CEcsBus,270,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040bfae,CEcsBus::CEcsBus,252,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040c0aa,CEcsBus::~CEcsBus,163,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040c14d,CEcsBus::ClearCache,115,CEcsBus,EcsDevice.cpp,yes,matched,name guess
+0x0040c1c0,CEcsBus::WriteRegRaw,1143,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040c637,CEcsBus::ReadRegRaw,1111,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040ca8e,CEcsBus::ReadRegDirect,763,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040cd89,CEcsBus::SetReg,44,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cdb5,CEcsBus::GetReg,47,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cde4,CEcsBus::GetRegPtr,30,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040ce02,CEcsBus::SetGroup,44,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040ce2e,CEcsBus::GetGroup,47,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040ce5d,CEcsBus::SetBlock,53,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040ce92,CEcsBus::GetBlockRec,58,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cecc,CEcsBus::GetBlock,30,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040ceea,CEcsBus::SetAux,44,CEcsBus,EcsDevice.cpp,yes,matched,name guess
+0x0040cf16,CEcsBus::GetAux,47,CEcsBus,EcsDevice.cpp,yes,matched,name guess
+0x0040cf45,CEcsBus::GetAuxPtr,30,CEcsBus,EcsDevice.cpp,yes,matched,name guess
+0x0040cf63,CEcsBus::SetRegCount,25,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cf7c,CEcsBus::GetRegCount,20,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cf90,CEcsBus::SetGroupCount,25,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cfa9,CEcsBus::GetGroupCount,20,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cfbd,CEcsBus::SetBlockCount,25,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cfd6,CEcsBus::GetBlockCount,20,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040cfea,CEcsBus::SetAuxCount,25,CEcsBus,EcsDevice.cpp,yes,matched,name guess
+0x0040d003,CEcsBus::GetAuxCount,20,CEcsBus,EcsDevice.cpp,yes,matched,name guess
+0x0040d017,CEcsBus::BuildBlockIndex,103,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d07e,CEcsBus::GetBlockStart,26,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d098,CEcsBus::LoadTables,516,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d29c,CEcsBus::SaveTables,521,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d4a5,CEcsBus::SetFileName,84,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040d4f9,CEcsBus::SaveFile,281,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040d612,CEcsBus::LoadFile,187,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d6cd,CEcsBus::ClampToRange,197,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d792,CEcsBus::GetRegName,73,CEcsBus,EcsDevice.cpp,yes,matched,name likely
+0x0040d7db,CEcsBus::GetRegPtrByCode,59,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d816,CEcsBus::GetRegMax,110,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d884,CEcsBus::GetRegMin,110,CEcsBus,EcsDevice.cpp,yes,matched,
+0x0040d900,FUN_0040d900,46,,EcsDevice.cpp,yes,matched,
+0x0040d930,_StaticInit_g_ecsLogFile,15,,EcsFormat.cpp,yes,matched,
+0x0040d93f,_StaticCtor_g_ecsLogFile,15,,EcsFormat.cpp,yes,matched,
+0x0040d94e,_StaticAtexit_g_ecsLogFile,18,,EcsFormat.cpp,yes,matched,
+0x0040d960,_StaticDtor_g_ecsLogFile,15,,EcsFormat.cpp,yes,matched,
+0x0040d96f,CEcsPort::CEcsPort,151,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040da06,CEcsPort::CEcsPort,66,CEcsPort,EcsFormat.cpp,yes,matched,name likely
+0x0040da48,CEcsPort::~CEcsPort,106,CEcsPort,EcsFormat.cpp,yes,matched,name likely
+0x0040dab2,CEcsPort::Transact,1486,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e080,EcsCheckReply1,336,,EcsFormat.cpp,yes,matched,
+0x0040e1d0,EcsCheckReply2,501,,EcsFormat.cpp,yes,matched,
+0x0040e3c5,CEcsPort::SendPacket,37,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e3ea,CEcsPort::RecvPacket,323,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e52d,CEcsPort::SendPacketRaw,326,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e673,CEcsPort::ShortPacketGet,174,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e721,CEcsPort::ReportError,31,CEcsPort,EcsFormat.cpp,yes,matched,name guess
+0x0040e740,CEcsPort::LoadCommands,243,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e833,CEcsPort::SaveCommands,245,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e928,EcsFormat_EmptyStub,34,,EcsFormat.cpp,yes,matched,name guess
+0x0040e94a,CEcsPort::SetCommand,44,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e976,CEcsPort::GetCommand,47,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e9a5,CEcsPort::SetCommandCount,25,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e9be,CEcsPort::GetCommandCount,20,CEcsPort,EcsFormat.cpp,yes,matched,
+0x0040e9d2,EcsIsLogging,16,,EcsFormat.cpp,yes,matched,
+0x0040e9e2,EcsSetLogging,21,,EcsFormat.cpp,yes,matched,name likely
+0x0040e9f7,EcsOpenLog,150,,EcsFormat.cpp,yes,matched,
+0x0040ea8d,EcsCloseLog,31,,EcsFormat.cpp,yes,matched,name likely
+0x0040eaac,EcsSetType,21,,EcsFormat.cpp,yes,matched,
+0x0040eac1,EcsGetType,16,,EcsFormat.cpp,yes,matched,
+0x0040eae0,FUN_0040eae0,46,,EcsFormat.cpp,yes,matched,
+0x0040eb10,CEtiDlg::CEtiDlg,95,CEtiDlg,EtiDlg.cpp,yes,matched,
+0x0040eb6f,CEtiDlg::DoDataExchange,46,CEtiDlg,EtiDlg.cpp,yes,matched,
+0x0040eb9d,CEtiDlg::_GetBaseMessageMap,10,CEtiDlg,EtiDlg.cpp,yes,matched,
+0x0040eba7,CEtiDlg::GetMessageMap,16,CEtiDlg,EtiDlg.cpp,yes,matched,
+0x0040ebb7,CEtiDlg::OnInitDialog,71,CEtiDlg,EtiDlg.cpp,yes,matched,
+0x0040ec00,FUN_0040ec00,43,,EtiDlg.cpp,yes,matched,
+0x0040ec30,CEtiDlg::~CEtiDlg,75,CEtiDlg,EtiDlg.cpp,yes,matched,
+0x0040ec80,CExpertDlg::CExpertDlg,278,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040ed96,CExpertDlg::DoDataExchange,282,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040eeb0,CExpertDlg::_GetBaseMessageMap,10,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040eeba,CExpertDlg::GetMessageMap,16,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040eeca,CExpertDlg::OnInitDialog,143,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040ef59,CExpertDlg::OnViewer,115,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040efcc,CExpertDlg::OnDownTiming,115,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040f03f,CExpertDlg::OnReleaseVer,773,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040f344,CExpertDlg::OnTimingEdit,1399,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040f8bb,CExpertDlg::OnOK,101,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040f920,CExpertDlg::_GetBaseEventSinkMap,10,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040f92a,CExpertDlg::GetEventSinkMap,16,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040f93a,CExpertDlg::OnClickGrid,412,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040fad6,CExpertDlg::OnRead,486,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040fcbc,CExpertDlg::OnWrite,255,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040fdbb,CExpertDlg::OnHPlus,234,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040fea5,CExpertDlg::OnHMinus,234,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0040ff8f,CExpertDlg::OnVPlus,234,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x00410079,CExpertDlg::OnVMinus,234,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x00410163,CExpertDlg::OnHPolarity,253,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x00410260,CExpertDlg::OnVPolarity,253,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x0041035d,CExpertDlg::OnSync,403,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x004104f0,CExpertDlg::HideTimingEdit,184,CExpertDlg,ExpertDlg.cpp,yes,matched,name likely
+0x004105a8,CExpertDlg::ShowTimingEdit,184,CExpertDlg,ExpertDlg.cpp,yes,matched,name likely
+0x00410660,CExpertDlg::ShowGrid,27,CExpertDlg,ExpertDlg.cpp,yes,matched,name likely
+0x0041067b,CExpertDlg::OnKeyDownGrid,411,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x00410816,CExpertDlg::OnKeyPressGrid,469,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x004109f0,FUN_004109f0,43,,ExpertDlg.cpp,yes,matched,
+0x00410a20,CExpertDlg::~CExpertDlg,255,CExpertDlg,ExpertDlg.cpp,yes,matched,
+0x00410b20,CString::GetLength,22,CString,ExpertDlg.cpp,no,matched,mfc-inline
+0x00410b40,CString::GetData,19,CString,ExpertDlg.cpp,no,matched,mfc-inline
+0x00410b60,_StaticInit_g_fontFactPreset,15,,FactPresetDlg.cpp,yes,matched,name likely
+0x00410b6f,_StaticCtor_g_fontFactPreset,15,,FactPresetDlg.cpp,yes,matched,name likely
+0x00410b7e,_StaticAtexit_g_fontFactPreset,18,,FactPresetDlg.cpp,yes,matched,name likely
+0x00410b90,_StaticDtor_g_fontFactPreset,15,,FactPresetDlg.cpp,yes,matched,name likely
+0x00410b9f,CFactPresetDlg::CFactPresetDlg,1503,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x0041117e,CFactPresetDlg::~CFactPresetDlg,1310,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x0041169c,CFactPresetDlg::DoDataExchange,1155,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00411b1f,CFactPresetDlg::_GetBaseMessageMap,10,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00411b29,CFactPresetDlg::GetMessageMap,16,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00411b39,CFactPresetDlg::OnInitDialog,1884,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00412295,CFactPresetDlg::OnDblclkTiming,54,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x004122cb,CFactPresetDlg::SelectTiming,1204,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x0041277f,CFactPresetDlg::MoveTimingSelection,144,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x0041280f,CFactPresetDlg::OnHScroll,632,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00412a87,CFactPresetDlg::StepValue,720,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x00412d57,CFactPresetDlg::ApplyEditValue,820,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x0041308b,CFactPresetDlg::ReadAllValues,136,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x00413113,CFactPresetDlg::RefreshValues,711,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x004133da,CFactPresetDlg::ShowSignalInfo,998,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x004137c0,CFactPresetDlg::ShowTimingName,377,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x00413939,SignExtend8,41,,FactPresetDlg.cpp,yes,matched,
+0x00413962,CFactPresetDlg::OnChar,33,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00413983,CFactPresetDlg::OnCtlColor,673,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00413c24,CFactPresetDlg::OnRestore,372,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00413d98,CFactPresetDlg::OnSave,203,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00413e63,CFactPresetDlg::OnOK,228,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00413f47,CFactPresetDlg::NextField,1653,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x004145bc,CFactPresetDlg::PreTranslateMessage,3457,CFactPresetDlg,FactPresetDlg.cpp,yes,matched,
+0x00415340,FUN_00415340,43,,FactPresetDlg.cpp,yes,matched,
+0x00415370,CManualSgDlg::~CManualSgDlg,75,CManualSgDlg,FactPresetDlg.cpp,yes,matched,name likely
+0x004153c0,CFont::CFont,31,CFont,FactPresetDlg.cpp,no,matched,mfc-inline
+0x004153e0,CGdiObject::CGdiObject,41,CGdiObject,FactPresetDlg.cpp,no,matched,
+0x00415410,CObject::CObject,23,CObject,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415430,FUN_00415430,43,,FactPresetDlg.cpp,no,matched,
+0x00415460,CObject::~CObject,20,CObject,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415480,FUN_00415480,43,,FactPresetDlg.cpp,no,matched,
+0x004154b0,CGdiObject::~CGdiObject,81,CGdiObject,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415510,FUN_00415510,43,,FactPresetDlg.cpp,no,matched,
+0x00415540,CFont::~CFont,28,CFont,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415560,CFont::CreateFont,130,CFont,FactPresetDlg.cpp,no,matched,mfc-inline
+0x004155f0,CWnd::SetFont,41,CWnd,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415620,CEdit::CEdit,31,CEdit,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415640,FUN_00415640,43,,FactPresetDlg.cpp,no,matched,
+0x00415670,CScrollBar::CScrollBar,31,CScrollBar,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415690,FUN_00415690,43,,FactPresetDlg.cpp,no,matched,
+0x004156c0,CScrollBar::GetScrollPos,26,CScrollBar,FactPresetDlg.cpp,no,matched,mfc-inline
+0x004156e0,CScrollBar::SetScrollPos,36,CScrollBar,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415710,CScrollBar::SetScrollRange,40,CScrollBar,FactPresetDlg.cpp,no,matched,mfc-inline
+0x00415740,CFactPresetSimpleDlg::CFactPresetSimpleDlg,1399,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x00415cb7,CFactPresetSimpleDlg::~CFactPresetSimpleDlg,1198,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x00416165,CFactPresetSimpleDlg::DoDataExchange,942,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x00416513,CFactPresetSimpleDlg::_GetBaseMessageMap,10,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x0041651d,CFactPresetSimpleDlg::GetMessageMap,16,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x0041652d,CFactPresetSimpleDlg::OnInitDialog,1470,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x00416aeb,CFactPresetSimpleDlg::ReadAllValues,142,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,name likely
+0x00416b79,CFactPresetSimpleDlg::RefreshValues,743,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,name likely
+0x00416e60,SignExtend8,41,,FactPresetDlg2.cpp,yes,matched,
+0x00416e89,CFactPresetSimpleDlg::ApplyEditValue,823,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,name likely
+0x004171c0,CFactPresetSimpleDlg::OnHScroll,604,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x0041741c,CFactPresetSimpleDlg::StepValue,735,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,name likely
+0x004176fb,CFactPresetSimpleDlg::NextField,1223,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,name likely
+0x00417bc2,CFactPresetSimpleDlg::PreTranslateMessage,1432,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x0041815a,CFactPresetSimpleDlg::OnRestore,327,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x004182a1,CFactPresetSimpleDlg::OnSave,176,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x00418351,CFactPresetSimpleDlg::OnCtlColor,688,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x00418601,CFactPresetSimpleDlg::OnOK,143,CFactPresetSimpleDlg,FactPresetDlg2.cpp,yes,matched,
+0x00418690,FUN_00418690,43,,FactPresetDlg2.cpp,yes,matched,
+0x004186c0,CFailureDlg::CFailureDlg,522,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x004188ca,CFailureDlg::~CFailureDlg,399,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418a59,CFailureDlg::DoDataExchange,69,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418a9e,CFailureDlg::_GetBaseMessageMap,10,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418aa8,CFailureDlg::GetMessageMap,16,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418ab8,CFailureDlg::OnInitDialog,341,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418c0d,CFailureDlg::ReadFailures,420,CFailureDlg,FailureDlg.cpp,yes,matched,name likely
+0x00418db1,CFailureDlg::OnRefresh,165,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418e56,CFailureDlg::ClearFailures,104,CFailureDlg,FailureDlg.cpp,yes,matched,name guess
+0x00418ebe,CFailureDlg::OnOK,112,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418f2e,CFailureDlg::OnCtlColor,183,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00418fe5,CFailureDlg::PreTranslateMessage,77,CFailureDlg,FailureDlg.cpp,yes,matched,
+0x00419040,FUN_00419040,43,,FailureDlg.cpp,yes,matched,
+0x00419070,COleFont::GetName,120,COleFont,font.cpp,no,matched,wrapper; name likely
+0x004190e8,FUN_004190e8,33,,font.cpp,no,matched,wrapper
+0x00419109,COleFont::GetSize,48,COleFont,font.cpp,no,matched,wrapper
+0x00419139,COleFont::SetSize,33,COleFont,font.cpp,no,matched,wrapper
+0x0041915a,COleFont::GetBold,32,COleFont,font.cpp,no,matched,wrapper
+0x0041917a,COleFont::SetBold,33,COleFont,font.cpp,no,matched,wrapper
+0x0041919b,COleFont::GetItalic,32,COleFont,font.cpp,no,matched,wrapper
+0x004191bb,COleFont::SetItalic,33,COleFont,font.cpp,no,matched,wrapper
+0x004191dc,COleFont::GetUnderline,32,COleFont,font.cpp,no,matched,wrapper
+0x004191fc,COleFont::SetUnderline,33,COleFont,font.cpp,no,matched,wrapper
+0x0041921d,COleFont::GetStrikethrough,32,COleFont,font.cpp,no,matched,wrapper
+0x0041923d,COleFont::SetStrikethrough,33,COleFont,font.cpp,no,matched,wrapper
+0x0041925e,COleFont::GetWeight,33,COleFont,font.cpp,no,matched,wrapper
+0x0041927f,COleFont::SetWeight,34,COleFont,font.cpp,no,matched,wrapper
+0x004192a1,COleFont::GetCharset,33,COleFont,font.cpp,no,matched,wrapper
+0x004192c2,FUN_004192c2,34,,font.cpp,no,matched,wrapper
+0x004192f0,CHelpTextFile::CHelpTextFile,23,CHelpTextFile,Help.cpp,yes,matched,name likely
+0x00419307,CHelpTextFile::~CHelpTextFile,20,CHelpTextFile,Help.cpp,yes,matched,name likely
+0x0041931b,CHelpTextFile::Read,504,CHelpTextFile,Help.cpp,yes,matched,name likely
+0x00419513,CHelpTextFile::GetCount,713,CHelpTextFile,Help.cpp,yes,matched,name likely
+0x004197e0,FUN_004197e0,46,,Help.cpp,yes,matched,
+0x00419810,CFileException::CFileException,126,CFileException,Help.cpp,no,matched,mfc-inline; name likely
+0x00419890,CException::~CException,28,CException,Help.cpp,no,matched,mfc-inline; name likely
+0x004198b0,FUN_004198b0,43,,Help.cpp,no,matched,
+0x004198e0,FUN_004198e0,43,,Help.cpp,no,matched,
+0x00419910,CFileException::~CFileException,84,CFileException,Help.cpp,no,matched,mfc-inline; name likely
+0x00419970,CLoadDataDlg::CLoadDataDlg,576,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x00419bb0,CLoadDataDlg::~CLoadDataDlg,453,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x00419d75,CLoadDataDlg::DoDataExchange,140,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x00419e01,CLoadDataDlg::_GetBaseMessageMap,10,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x00419e0b,CLoadDataDlg::GetMessageMap,16,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x00419e1b,CLoadDataDlg::OnInitDialog,960,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x0041a1db,CLoadDataDlg::LoadBlockType4,1370,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,name likely
+0x0041a735,CLoadDataDlg::LoadBlockType3,1479,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,name likely
+0x0041acfc,CLoadDataDlg::LoadBlockType2,1320,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,name likely
+0x0041b224,CLoadDataDlg::LoadBlockType1,988,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,name likely
+0x0041b600,CLoadDataDlg::LoadBlock,600,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,name likely
+0x0041b858,CLoadDataDlg::LoadToMonitor,4248,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,name likely
+0x0041c8f0,CLoadDataDlg::OnGo,19,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x0041c903,CLoadDataDlg::OnCancel,19,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x0041c916,CLoadDataDlg::OnDisplayData,74,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x0041c960,CLoadDataDlg::OnCtlColor,141,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x0041c9ed,CLoadDataDlg::OnOK,101,CLoadDataDlg,LoadDataDlg.cpp,yes,matched,
+0x0041ca60,FUN_0041ca60,43,,LoadDataDlg.cpp,yes,matched,
+0x0041ca90,CFileDialog::~CFileDialog,78,CFileDialog,LoadDataDlg.cpp,no,matched,mfc-inline; name likely
+0x0041cae0,CCommonDialog::~CCommonDialog,19,CCommonDialog,LoadDataDlg.cpp,no,matched,mfc-inline; name likely
+0x0041cb00,CMainFrame::CreateObject,103,CMainFrame,MainFrm.cpp,yes,matched,name likely
+0x0041cb67,CMainFrame::_GetBaseClass,10,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041cb71,CMainFrame::GetRuntimeClass,16,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041cb81,CMainFrame::_GetBaseMessageMap,10,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041cb8b,CMainFrame::GetMessageMap,16,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041cb9b,CMainFrame::CMainFrame,381,CMainFrame,MainFrm.cpp,yes,matched,name likely
+0x0041cd18,CMainFrame::~CMainFrame,154,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041cdb2,CMainFrame::OnCreate,200,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041ce7a,CMainFrame::PreCreateWindow,78,CMainFrame,MainFrm.cpp,yes,matched,name likely
+0x0041cec8,CMainFrame::OnModelSel,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041cf30,CMainFrame::OnConfig,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041cf98,CMainFrame::OnFactPreset,421,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d13d,CMainFrame::OnContSg,301,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d26a,CMainFrame::OnFailure,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d2d2,CMainFrame::OnMaintenance,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d33a,CMainFrame::OnProcedure,113,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d3ab,CMainFrame::OnTouchUp,113,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d41c,CMainFrame::OnLoadData,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d484,CMainFrame::OnSaveData,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d4ec,CMainFrame::OnViewer,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d554,CMainFrame::OnMpu,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d5bc,CMainFrame::OnExpert,104,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d624,CMainFrame::OnUpdateExpert,50,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d656,CMainFrame::OnKeyDown,41,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d67f,CMainFrame::OnDcnv,113,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d6f0,CMainFrame::OnUpdateDcnv,421,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d895,CMainFrame::OnUpdateFailure,114,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d907,CMainFrame::OnUpdateFactPreset,55,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d93e,CMainFrame::OnUpdateMaintenance,55,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d975,CMainFrame::OnUmtInit,99,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041d9d8,CMainFrame::OnUpdateUmtInit,77,CMainFrame,MainFrm.cpp,yes,matched,
+0x0041da30,FUN_0041da30,43,,MainFrm.cpp,yes,matched,
+0x0041da60,CUmtInitDlg::~CUmtInitDlg,93,CUmtInitDlg,MainFrm.cpp,yes,matched,
+0x0041dac0,CRect::CRect,51,CRect,MainFrm.cpp,no,matched,mfc-inline
+0x0041db00,CMenu::GetSubMenu,36,CMenu,MainFrm.cpp,no,matched,mfc-inline
+0x0041db30,CMenu::RemoveMenu,34,CMenu,MainFrm.cpp,no,matched,mfc-inline
+0x0041db60,CWnd::GetMenu,30,CWnd,MainFrm.cpp,no,matched,mfc-inline
+0x0041db80,CWnd::OnKeyDown,21,CWnd,MainFrm.cpp,no,matched,
+0x0041dba0,CToolBar::LoadToolBar,30,CToolBar,MainFrm.cpp,no,matched,mfc-inline
+0x0041dbc0,_StaticInit_g_manualSgLabels,15,,ManualSgDlg.cpp,yes,matched,name likely
+0x0041dbcf,_StaticCtor_g_manualSgLabels,1310,,ManualSgDlg.cpp,yes,matched,name likely
+0x0041e0ed,_StaticAtexit_g_manualSgLabels,18,,ManualSgDlg.cpp,yes,matched,name likely
+0x0041e0ff,_StaticDtor_g_manualSgLabels,24,,ManualSgDlg.cpp,yes,matched,name likely
+0x0041e117,_StaticInit_g_manualSgText5,15,,ManualSgDlg.cpp,yes,matched,name guess
+0x0041e126,_StaticCtor_g_manualSgText5,29,,ManualSgDlg.cpp,yes,matched,name guess
+0x0041e143,_StaticAtexit_g_manualSgText5,18,,ManualSgDlg.cpp,yes,matched,name guess
+0x0041e155,_StaticDtor_g_manualSgText5,24,,ManualSgDlg.cpp,yes,matched,name guess
+0x0041e16d,CManualSgDlg::CManualSgDlg,98,CManualSgDlg,ManualSgDlg.cpp,yes,matched,
+0x0041e1cf,CManualSgDlg::DoDataExchange,46,CManualSgDlg,ManualSgDlg.cpp,yes,matched,
+0x0041e1fd,CManualSgDlg::_GetBaseMessageMap,10,CManualSgDlg,ManualSgDlg.cpp,yes,matched,
+0x0041e207,CManualSgDlg::GetMessageMap,16,CManualSgDlg,ManualSgDlg.cpp,yes,matched,
+0x0041e217,CManualSgDlg::OnInitDialog,2086,CManualSgDlg,ManualSgDlg.cpp,yes,matched,
+0x0041ea40,FUN_0041ea40,43,,ManualSgDlg.cpp,yes,matched,
+0x0041ea70,CMdlData::CMdlData,43,CMdlData,MdlData.cpp,yes,matched,name likely
+0x0041ea9b,CMdlData::~CMdlData,36,CMdlData,MdlData.cpp,yes,matched,
+0x0041eabf,CMdlData::GetData,17,CMdlData,MdlData.cpp,yes,matched,
+0x0041ead0,CMdlData::Clear,2607,CMdlData,MdlData.cpp,yes,matched,
+0x0041f4ff,CMdlData::Load,175,CMdlData,MdlData.cpp,yes,matched,
+0x0041f5ae,CMdlData::Read,1368,CMdlData,MdlData.cpp,yes,matched,
+0x0041fb06,CMdlData::Save,178,CMdlData,MdlData.cpp,yes,matched,name likely
+0x0041fbb8,CMdlData::Write,1496,CMdlData,MdlData.cpp,yes,matched,
+0x00420190,CMdlData::SelectTiming,843,CMdlData,MdlData.cpp,yes,matched,name likely
+0x004204e0,FUN_004204e0,46,,MdlData.cpp,yes,matched,
+0x00420510,CMaintenanceDlg::CMaintenanceDlg,576,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x00420750,CMaintenanceDlg::~CMaintenanceDlg,453,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x00420915,CMaintenanceDlg::DoDataExchange,164,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x004209b9,CMaintenanceDlg::_GetBaseMessageMap,10,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x004209c3,CMaintenanceDlg::GetMessageMap,16,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x004209d3,CMaintenanceDlg::OnInitDialog,1633,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x00421034,CMaintenanceDlg::OnDegauss,51,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x00421067,CMaintenanceDlg::OnPower,441,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x00421220,CMaintenanceDlg::OnAging,379,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x0042139b,CMaintenanceDlg::OnCtlColor,128,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x0042141b,CMaintenanceDlg::OnOK,267,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x00421526,CMaintenanceDlg::PreTranslateMessage,77,CMaintenanceDlg,MenteDlg.cpp,yes,matched,
+0x00421580,FUN_00421580,43,,MenteDlg.cpp,yes,matched,
+0x004215b0,_StaticInit_g_msgFileNames,15,,Message.cpp,yes,matched,
+0x004215bf,_StaticCtor_g_msgFileNames,395,,Message.cpp,yes,matched,
+0x0042174a,_StaticAtexit_g_msgFileNames,18,,Message.cpp,yes,matched,
+0x0042175c,_StaticDtor_g_msgFileNames,24,,Message.cpp,yes,matched,
+0x00421774,CMsgFile::CMsgFile,23,CMsgFile,Message.cpp,yes,matched,name guess
+0x0042178b,CMsgFile::~CMsgFile,20,CMsgFile,Message.cpp,yes,matched,name guess
+0x0042179f,CMsgFile::ReadAllLines,560,CMsgFile,Message.cpp,yes,matched,name guess
+0x004219cf,CMsgFile::FindLine,985,CMsgFile,Message.cpp,yes,matched,name guess
+0x00421da8,CMsgFile::GetMessage,1375,CMsgFile,Message.cpp,yes,matched,name likely
+0x00422310,FUN_00422310,46,,Message.cpp,yes,matched,
+0x00422340,AFX_EXCEPTION_LINK::~AFX_EXCEPTION_LINK,16,AFX_EXCEPTION_LINK,Message.cpp,no,matched,
+0x00422350,CMdlSelMai::CMdlSelMai,23,CMdlSelMai,MiconVer.cpp,yes,matched,name likely
+0x00422367,CMdlSelMai::~CMdlSelMai,20,CMdlSelMai,MiconVer.cpp,yes,matched,name likely
+0x0042237b,CMdlSelMai::GetCount,482,CMdlSelMai,MiconVer.cpp,yes,matched,
+0x0042255d,CMdlSelMai::Read,605,CMdlSelMai,MiconVer.cpp,yes,matched,
+0x004227ba,CMdlSelMai::Write,364,CMdlSelMai,MiconVer.cpp,yes,matched,
+0x00422930,FUN_00422930,46,,MiconVer.cpp,yes,matched,
+0x00422960,_StaticInit_g_unusedModelNames,15,,ModelSelDlg.cpp,yes,matched,name likely
+0x0042296f,_StaticCtor_g_unusedModelNames,125,,ModelSelDlg.cpp,yes,matched,name likely
+0x004229ec,_StaticAtexit_g_unusedModelNames,18,,ModelSelDlg.cpp,yes,matched,name likely
+0x004229fe,_StaticDtor_g_unusedModelNames,24,,ModelSelDlg.cpp,yes,matched,name likely
+0x00422a16,_StaticInit_g_modelDisplayTable,15,,ModelSelDlg.cpp,yes,matched,name guess
+0x00422a25,_StaticCtor_g_modelDisplayTable,15,,ModelSelDlg.cpp,yes,matched,name guess
+0x00422a34,_StaticAtexit_g_modelDisplayTable,18,,ModelSelDlg.cpp,yes,matched,name guess
+0x00422a46,_StaticDtor_g_modelDisplayTable,15,,ModelSelDlg.cpp,yes,matched,name guess
+0x00422a55,CModelSelDlg::CModelSelDlg,894,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00422dd3,CModelSelDlg::~CModelSelDlg,581,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00423018,CModelSelDlg::DoDataExchange,96,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00423078,CModelSelDlg::_GetBaseMessageMap,10,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00423082,CModelSelDlg::GetMessageMap,16,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00423092,CModelSelDlg::OnInitDialog,157,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x0042312f,CModelSelDlg::FillGrid,1594,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x00423769,CModelSelDlg::OnCtlColor,141,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x004237f6,CModelSelDlg::OnCancel,19,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00423809,CModelSelDlg::OnOK,19,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x0042381c,CModelSelDlg::LoadLookups,688,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x00423acc,CModelSelDlg::SaveLookups,367,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x00423c3b,CModelSelDlg::_GetBaseEventSinkMap,10,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00423c45,CModelSelDlg::GetEventSinkMap,16,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00423c55,CModelSelDlg::SortByName,630,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x00423ecb,CModelSelDlg::SortByChassis,633,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x00424144,CModelSelDlg::SortByCustomer,633,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x004243bd,CModelSelDlg::OnClickGrid,251,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x004244b8,CModelSelDlg::OnDblClickGrid,340,CModelSelDlg,ModelSelDlg.cpp,yes,matched,name likely
+0x0042460c,CModelSelDlg::PreTranslateMessage,234,CModelSelDlg,ModelSelDlg.cpp,yes,matched,
+0x00424700,FUN_00424700,43,,ModelSelDlg.cpp,yes,matched,
+0x00424730,CModelDb::CModelDb,23,CModelDb,ModelSelDb.cpp,yes,matched,name guess
+0x00424747,CModelDb::~CModelDb,20,CModelDb,ModelSelDb.cpp,yes,matched,name guess
+0x0042475b,ModelDb_GetCount,781,,ModelSelDb.cpp,yes,matched,
+0x00424a68,ModelDb_Read,832,,ModelSelDb.cpp,yes,matched,
+0x00424da8,ModelDb_Write,2747,,ModelSelDb.cpp,yes,matched,
+0x00425870,FUN_00425870,46,,ModelSelDb.cpp,yes,matched,
+0x004258a0,CModelDisplayTable::CModelDisplayTable,23,CModelDisplayTable,ModelSelDisp.cpp,yes,matched,name guess
+0x004258b7,CModelDisplayTable::~CModelDisplayTable,20,CModelDisplayTable,ModelSelDisp.cpp,yes,matched,name guess
+0x004258cb,ModelDb_FreeDisplayTable,32,,ModelSelDisp.cpp,yes,matched,
+0x004258eb,ModelDb_BuildDisplayTable,1610,,ModelSelDisp.cpp,yes,matched,
+0x00425f40,FUN_00425f40,46,,ModelSelDisp.cpp,yes,matched,
+0x00425f70,CMpuDlg::CMpuDlg,540,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x0042618c,CMpuDlg::~CMpuDlg,417,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x0042632d,CMpuDlg::DoDataExchange,117,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x004263a2,CMpuDlg::_GetBaseMessageMap,10,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x004263ac,CMpuDlg::GetMessageMap,16,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x004263bc,CMpuDlg::OnInitDialog,302,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x004264ea,MpuWriteDefaults,3063,,MpuDlg.cpp,yes,matched,name guess
+0x004270e1,CMpuDlg::OnGo,19,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x004270f4,CMpuDlg::OnDisplayData,74,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x0042713e,CMpuDlg::OnCtlColor,141,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x004271cb,CMpuDlg::OnOK,101,CMpuDlg,MpuDlg.cpp,yes,matched,
+0x00427230,MpuWriteBlock,407,,MpuDlg.cpp,yes,matched,name likely
+0x004273c7,MpuWriteBlockType2,1148,,MpuDlg.cpp,yes,matched,name likely
+0x00427843,MpuWriteBlockType3,1324,,MpuDlg.cpp,yes,matched,name likely
+0x00427d6f,MpuWriteBlockType4,1201,,MpuDlg.cpp,yes,matched,name likely
+0x00428220,FUN_00428220,43,,MpuDlg.cpp,yes,matched,
+0x00428250,CMSFlexGrid::CreateObject,100,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper; name likely
+0x004282b4,CMSFlexGrid::_GetBaseClass,10,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004282be,CMSFlexGrid::GetRuntimeClass,16,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004282ce,CMSFlexGrid::GetRows,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004282f6,CMSFlexGrid::SetRows,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428320,CMSFlexGrid::GetCols,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428348,CMSFlexGrid::SetCols,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428372,CMSFlexGrid::GetFixedRows,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042839a,CMSFlexGrid::SetFixedRows,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004283c4,CMSFlexGrid::GetFixedCols,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004283ec,CMSFlexGrid::SetFixedCols,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428416,CMSFlexGrid::GetVersion,41,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042843f,CMSFlexGrid::GetFormatString,127,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004284be,CMSFlexGrid::SetFormatString,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004284e8,CMSFlexGrid::GetTopRow,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428510,CMSFlexGrid::SetTopRow,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042853a,CMSFlexGrid::GetLeftCol,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428562,CMSFlexGrid::SetLeftCol,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042858c,CMSFlexGrid::GetRow,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004285b4,CMSFlexGrid::SetRow,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004285de,CMSFlexGrid::GetCol,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428606,CMSFlexGrid::SetCol,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428630,CMSFlexGrid::GetRowSel,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428658,CMSFlexGrid::SetRowSel,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428682,CMSFlexGrid::GetColSel,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004286aa,CMSFlexGrid::SetColSel,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004286d4,CMSFlexGrid::GetText,127,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428753,CMSFlexGrid::SetText,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042877d,CMSFlexGrid::GetBackColor,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004287a8,CMSFlexGrid::SetBackColor,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004287d5,CMSFlexGrid::GetForeColor,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428800,CMSFlexGrid::SetForeColor,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042882d,CMSFlexGrid::GetBackColorFixed,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428855,CMSFlexGrid::SetBackColorFixed,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042887f,CMSFlexGrid::GetForeColorFixed,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004288a7,CMSFlexGrid::SetForeColorFixed,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004288d1,CMSFlexGrid::GetBackColorSel,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004288f9,CMSFlexGrid::SetBackColorSel,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428923,CMSFlexGrid::GetForeColorSel,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042894b,CMSFlexGrid::SetForeColorSel,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428975,CMSFlexGrid::GetBackColorBkg,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042899d,CMSFlexGrid::SetBackColorBkg,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004289c7,CMSFlexGrid::GetWordWrap,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004289ef,CMSFlexGrid::SetWordWrap,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428a19,CMSFlexGrid::GetFont,72,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428a61,CMSFlexGrid::SetRefFont,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428a8e,CMSFlexGrid::GetFontWidth,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428ab6,CMSFlexGrid::SetFontWidth,47,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428ae5,CMSFlexGrid::GetCellFontName,127,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428b64,CMSFlexGrid::SetCellFontName,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428b8e,CMSFlexGrid::GetCellFontSize,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428bb6,CMSFlexGrid::SetCellFontSize,47,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428be5,CMSFlexGrid::GetCellFontBold,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428c0d,CMSFlexGrid::SetCellFontBold,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428c37,CMSFlexGrid::GetCellFontItalic,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428c5f,CMSFlexGrid::SetCellFontItalic,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428c89,CMSFlexGrid::GetCellFontUnderline,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428cb1,CMSFlexGrid::SetCellFontUnderline,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428cdb,CMSFlexGrid::GetCellFontStrikeThrough,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428d03,CMSFlexGrid::SetCellFontStrikeThrough,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428d2d,CMSFlexGrid::GetCellFontWidth,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428d55,CMSFlexGrid::SetCellFontWidth,47,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428d84,CMSFlexGrid::GetTextStyle,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428dac,CMSFlexGrid::SetTextStyle,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428dd6,CMSFlexGrid::GetTextStyleFixed,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428dfe,CMSFlexGrid::SetTextStyleFixed,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428e28,CMSFlexGrid::GetScrollTrack,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428e50,CMSFlexGrid::SetScrollTrack,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428e7a,CMSFlexGrid::GetFocusRect,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428ea2,CMSFlexGrid::SetFocusRect,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428ecc,CMSFlexGrid::GetHighLight,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428ef4,CMSFlexGrid::SetHighLight,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428f1e,CMSFlexGrid::GetRedraw,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428f46,CMSFlexGrid::SetRedraw,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper; name likely
+0x00428f70,CMSFlexGrid::GetScrollBars,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428f98,CMSFlexGrid::SetScrollBars,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428fc2,CMSFlexGrid::GetMouseRow,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00428fea,CMSFlexGrid::GetMouseCol,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429012,CMSFlexGrid::GetCellLeft,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042903a,CMSFlexGrid::GetCellTop,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429062,CMSFlexGrid::GetCellWidth,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042908a,CMSFlexGrid::GetCellHeight,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004290b2,CMSFlexGrid::GetRowHeightMin,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004290da,CMSFlexGrid::SetRowHeightMin,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429104,CMSFlexGrid::GetFillStyle,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042912f,CMSFlexGrid::SetFillStyle,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042915c,CMSFlexGrid::GetGridLines,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429184,CMSFlexGrid::SetGridLines,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004291ae,CMSFlexGrid::GetGridLinesFixed,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004291d6,CMSFlexGrid::SetGridLinesFixed,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429200,CMSFlexGrid::GetGridColor,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429228,CMSFlexGrid::SetGridColor,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429252,CMSFlexGrid::GetGridColorFixed,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042927a,CMSFlexGrid::SetGridColorFixed,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004292a4,CMSFlexGrid::GetCellBackColor,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004292cc,CMSFlexGrid::SetCellBackColor,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004292f6,CMSFlexGrid::GetCellForeColor,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042931e,CMSFlexGrid::SetCellForeColor,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429348,CMSFlexGrid::GetCellAlignment,41,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429371,CMSFlexGrid::SetCellAlignment,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper; name likely
+0x0042939c,CMSFlexGrid::GetCellTextStyle,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004293c4,CMSFlexGrid::SetCellTextStyle,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004293ee,CMSFlexGrid::GetCellPictureAlignment,41,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429417,CMSFlexGrid::SetCellPictureAlignment,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429442,CMSFlexGrid::GetClip,127,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004294c1,CMSFlexGrid::SetClip,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004294eb,CMSFlexGrid::SetSort,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429516,CMSFlexGrid::GetSelectionMode,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042953e,CMSFlexGrid::SetSelectionMode,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429568,CMSFlexGrid::GetMergeCells,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429590,CMSFlexGrid::SetMergeCells,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004295ba,CMSFlexGrid::GetAllowBigSelection,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004295e2,CMSFlexGrid::SetAllowBigSelection,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042960c,CMSFlexGrid::GetAllowUserResizing,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429634,CMSFlexGrid::SetAllowUserResizing,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042965e,CMSFlexGrid::GetBorderStyle,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429689,CMSFlexGrid::SetBorderStyle,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004296b6,CMSFlexGrid::GetHWnd,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004296e1,CMSFlexGrid::GetEnabled,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042970c,CMSFlexGrid::SetEnabled,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429739,CMSFlexGrid::GetAppearance,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429764,CMSFlexGrid::SetAppearance,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429791,CMSFlexGrid::GetMousePointer,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004297b9,CMSFlexGrid::SetMousePointer,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004297e3,CMSFlexGrid::GetMouseIcon,69,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429828,CMSFlexGrid::SetRefMouseIcon,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429852,CMSFlexGrid::GetPictureType,40,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042987a,CMSFlexGrid::SetPictureType,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004298a4,CMSFlexGrid::GetPicture,69,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004298e9,CMSFlexGrid::GetCellPicture,69,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042992e,CMSFlexGrid::SetRefCellPicture,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429958,CMSFlexGrid::GetTextArray,135,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x004299df,CMSFlexGrid::SetTextArray,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429a0d,CMSFlexGrid::GetColAlignment,50,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429a3f,CMSFlexGrid::SetColAlignment,47,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429a6e,CMSFlexGrid::GetColWidth,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429a9f,CMSFlexGrid::SetColWidth,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper; name likely
+0x00429acd,CMSFlexGrid::GetRowHeight,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429afe,CMSFlexGrid::SetRowHeight,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper; name likely
+0x00429b2c,CMSFlexGrid::GetMergeRow,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429b5d,CMSFlexGrid::SetMergeRow,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429b8b,CMSFlexGrid::GetMergeCol,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429bbc,CMSFlexGrid::SetMergeCol,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429bea,CMSFlexGrid::SetRowPosition,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429c18,CMSFlexGrid::SetColPosition,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429c46,CMSFlexGrid::GetRowData,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429c77,CMSFlexGrid::SetRowData,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429ca5,CMSFlexGrid::GetColData,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429cd6,CMSFlexGrid::SetColData,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429d04,CMSFlexGrid::GetTextMatrix,139,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429d8f,CMSFlexGrid::SetTextMatrix,50,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429dc1,CMSFlexGrid::AddItem,46,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429def,CMSFlexGrid::RemoveItem,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429e19,CMSFlexGrid::Clear,33,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429e3a,CMSFlexGrid::Refresh,36,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429e5e,CMSFlexGrid::GetDataSource,69,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429ea3,CMSFlexGrid::SetDataSource,42,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429ecd,CMSFlexGrid::GetRowIsVisible,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429efe,CMSFlexGrid::GetColIsVisible,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429f2f,CMSFlexGrid::GetRowPos,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429f60,CMSFlexGrid::GetColPos,49,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429f91,CMSFlexGrid::GetGridLineWidth,41,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429fba,CMSFlexGrid::SetGridLineWidth,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x00429fe5,CMSFlexGrid::GetFixedAlignment,50,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042a017,CMSFlexGrid::SetFixedAlignment,47,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042a046,CMSFlexGrid::GetRightToLeft,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042a071,CMSFlexGrid::SetRightToLeft,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042a09e,CMSFlexGrid::GetOLEDropMode,43,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042a0c9,CMSFlexGrid::SetOLEDropMode,45,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042a0f6,CMSFlexGrid::OLEDrag,36,CMSFlexGrid,msflexgrid.cpp,yes,matched,wrapper
+0x0042a120,COleFont::COleFont,30,COleFont,msflexgrid.cpp,yes,matched,wrapper
+0x0042a140,CServiceKey::CServiceKey,23,CServiceKey,PassKey.cpp,yes,matched,wrapper; name guess
+0x0042a157,CServiceKey::~CServiceKey,20,CServiceKey,PassKey.cpp,yes,matched,wrapper; name guess
+0x0042a16b,FindServiceKeyFile,830,,PassKey.cpp,yes,matched,
+0x0042a4b0,FUN_0042a4b0,46,,PassKey.cpp,yes,matched,
+0x0042a4e0,CPasswordDlg::CPasswordDlg,95,CPasswordDlg,PasswordDlg.cpp,yes,matched,
+0x0042a53f,CPasswordDlg::~CPasswordDlg,84,CPasswordDlg,PasswordDlg.cpp,yes,matched,
+0x0042a593,CPasswordDlg::DoDataExchange,46,CPasswordDlg,PasswordDlg.cpp,yes,matched,
+0x0042a5c1,CPasswordDlg::_GetBaseMessageMap,10,CPasswordDlg,PasswordDlg.cpp,yes,matched,
+0x0042a5cb,CPasswordDlg::GetMessageMap,16,CPasswordDlg,PasswordDlg.cpp,yes,matched,
+0x0042a5db,CPasswordDlg::OnOK,142,CPasswordDlg,PasswordDlg.cpp,yes,matched,
+0x0042a669,CPasswordDlg::OnCancel,28,CPasswordDlg,PasswordDlg.cpp,yes,matched,
+0x0042a690,FUN_0042a690,43,,PasswordDlg.cpp,yes,matched,
+0x0042a6c0,operator,24,,PasswordDlg.cpp,no,matched,name likely
+0x0042a6e0,FUN_0042a6e0,32,,picture.cpp,no,matched,wrapper
+0x0042a700,CPicture::GetHPal,32,CPicture,picture.cpp,no,matched,wrapper
+0x0042a720,CPicture::SetHPal,33,CPicture,picture.cpp,no,matched,wrapper
+0x0042a741,CPicture::GetType,33,CPicture,picture.cpp,no,matched,wrapper
+0x0042a762,CPicture::GetWidth,32,CPicture,picture.cpp,no,matched,wrapper
+0x0042a782,FUN_0042a782,32,,picture.cpp,no,matched,wrapper
+0x0042a7b0,_StaticInit_g_fontProcSel,15,,ProcSelDlg.cpp,yes,matched,name likely
+0x0042a7bf,_StaticCtor_g_fontProcSel,15,,ProcSelDlg.cpp,yes,matched,name likely
+0x0042a7ce,_StaticAtexit_g_fontProcSel,18,,ProcSelDlg.cpp,yes,matched,name likely
+0x0042a7e0,_StaticDtor_g_fontProcSel,15,,ProcSelDlg.cpp,yes,matched,name likely
+0x0042a7ef,CProcSelDlg::CProcSelDlg,530,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042aa01,CProcSelDlg::~CProcSelDlg,373,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042ab76,CProcSelDlg::DoDataExchange,46,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042aba4,CProcSelDlg::_GetBaseMessageMap,10,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042abae,CProcSelDlg::GetMessageMap,16,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042abbe,CProcSelDlg::OnInitDialog,3380,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042b8f2,CProcSelDlg::RunSelectedProcedure,6309,CProcSelDlg,ProcSelDlg.cpp,yes,matched,name likely
+0x0042d197,CProcSelDlg::OnOK,37,CProcSelDlg,ProcSelDlg.cpp,yes,matched,name guess
+0x0042d1bc,CProcSelDlg::OnCancel,139,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042d247,CProcSelDlg::OnCtlColor,141,CProcSelDlg,ProcSelDlg.cpp,yes,matched,
+0x0042d2e0,FUN_0042d2e0,43,,ProcSelDlg.cpp,yes,matched,
+0x0042d310,_StaticInit_g_stepFonts,15,,ProcStepDlg.cpp,yes,matched,name likely
+0x0042d31f,_StaticCtor_g_stepFonts,55,,ProcStepDlg.cpp,yes,matched,name likely
+0x0042d356,_StaticAtexit_g_stepFonts,18,,ProcStepDlg.cpp,yes,matched,name likely
+0x0042d368,_StaticDtor_g_stepFonts,55,,ProcStepDlg.cpp,yes,matched,name likely
+0x0042d39f,_StaticInit_g_fontStepBig,15,,ProcStepDlg.cpp,yes,matched,name guess
+0x0042d3ae,_StaticCtor_g_fontStepBig,15,,ProcStepDlg.cpp,yes,matched,name guess
+0x0042d3bd,_StaticAtexit_g_fontStepBig,18,,ProcStepDlg.cpp,yes,matched,name guess
+0x0042d3cf,_StaticDtor_g_fontStepBig,15,,ProcStepDlg.cpp,yes,matched,name guess
+0x0042d3de,_StaticInit_g_prcButtonLabels,15,,ProcStepDlg.cpp,yes,matched,name likely
+0x0042d3ed,InitPrcButtonLabels,365,,ProcStepDlg.cpp,yes,matched,
+0x0042d55a,_StaticAtexit_g_prcButtonLabels,18,,ProcStepDlg.cpp,yes,matched,name likely
+0x0042d56c,_StaticDtor_g_prcButtonLabels,24,,ProcStepDlg.cpp,yes,matched,name likely
+0x0042d584,CStepDlg::CStepDlg,2019,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042dd67,CStepDlg::~CStepDlg,1498,CStepDlg,ProcStepDlg.cpp,yes,matched,name guess
+0x0042e341,CStepDlg::DoDataExchange,140,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042e3cd,CStepDlg::_GetBaseMessageMap,10,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042e3d7,CStepDlg::GetMessageMap,16,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042e3e7,CStepDlg::OnInitDialog,3188,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042f05b,CStepDlg::OnTimer,25,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042f074,CStepDlg::LoadPrc,521,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042f27d,CStepDlg::SetInternalColor,1506,CStepDlg,ProcStepDlg.cpp,yes,matched,name guess
+0x0042f85f,CStepDlg::RunSteps,1417,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x0042fde8,CStepDlg::ShowSignalStatus,1274,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x004302e2,CStepDlg::ExecStep,14452,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00433b56,CStepDlg::ShowMessages,648,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00433dde,CStepDlg::HideReadbackRows,113,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00433e4f,CStepDlg::HideSliderRows,134,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00433ed5,CStepDlg::HideButtons,107,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00433f40,CStepDlg::ShowButtons,936,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x004342e8,CStepDlg::ShowReadback,647,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x0043456f,CStepDlg::ShowProductInfo,166,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00434615,CStepDlg::HideProductInfo,109,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00434682,CStepDlg::SetupSliders,1477,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00434c47,CStepDlg::OnGotoStep,223,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00434d26,CStepDlg::OnButton1,21,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00434d3b,CStepDlg::OnButton2,21,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00434d50,CStepDlg::OnButton3,21,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00434d65,CStepDlg::OnButton4,21,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00434d7a,CStepDlg::OnButton5,21,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00434d8f,FixupButtonJumps,130,,ProcStepDlg.cpp,yes,matched,name likely
+0x00434e11,CStepDlg::OnStepButton,250,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00434f0b,CStepDlg::WriteProductInfo,512,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x0043510b,SignExtend8,41,,ProcStepDlg.cpp,yes,matched,
+0x00435134,CStepDlg::OnOK,19,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00435147,CStepDlg::OnCancel,11,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00435152,CStepDlg::OnCtlColor,502,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00435348,CStepDlg::ResetSgCache,57,CStepDlg,ProcStepDlg.cpp,yes,matched,name guess
+0x00435381,SgSetSignalPatternRgb,1254,,ProcStepDlg.cpp,yes,matched,name likely
+0x00435867,PrcWait,793,,ProcStepDlg.cpp,yes,matched,
+0x00435b80,CStepDlg::OnHScroll,607,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00435ddf,CStepDlg::JobMath,3812,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00436cc3,CStepDlg::ApplySliderStep,1408,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00437243,CStepDlg::ApplySliderEdit,373,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x004373b8,CStepDlg::HandleTabKey,1629,CStepDlg,ProcStepDlg.cpp,yes,matched,name likely
+0x00437a15,CStepDlg::PreTranslateMessage,1168,CStepDlg,ProcStepDlg.cpp,yes,matched,
+0x00437ea5,CStepDlg::JobPolaritySweep,1333,CStepDlg,ProcStepDlg.cpp,yes,matched,name guess
+0x004383da,CStepDlg::JobPolarityShow,964,CStepDlg,ProcStepDlg.cpp,yes,matched,name guess
+0x004387a0,FUN_004387a0,43,,ProcStepDlg.cpp,yes,matched,
+0x004387d0,CRect::CRect,14,CRect,ProcStepDlg.cpp,no,matched,
+0x004387e0,CString::GetAt,24,CString,ProcStepDlg.cpp,no,matched,mfc-inline
+0x00438800,FUN_00438800,25,,ProcStepDlg.cpp,no,matched,
+0x00438820,Token::Token,22,Token,ProcStepDlg.cpp,yes,matched,name likely
+0x00438840,Token::~Token,19,Token,ProcStepDlg.cpp,yes,matched,name likely
+0x00438860,CWnd::MoveWindow,63,CWnd,ProcStepDlg.cpp,no,matched,
+0x004388a0,CWnd::GetWindowRect,30,CWnd,ProcStepDlg.cpp,no,matched,mfc-inline
+0x004388c0,CWnd::GetClientRect,30,CWnd,ProcStepDlg.cpp,no,matched,mfc-inline
+0x004388e0,CWnd::OnTimer,21,CWnd,ProcStepDlg.cpp,no,matched,mfc-inline
+0x00438900,CDialog::Create,35,CDialog,ProcStepDlg.cpp,no,matched,mfc-inline
+0x00438930,QdSg_TestImageStub,66,,QdSg.cpp,yes,matched,name guess
+0x00438972,QdSg_SetTimingAndPattern,558,,QdSg.cpp,yes,matched,name likely
+0x00438ba0,QdSg_SetTiming,1733,,QdSg.cpp,yes,matched,name likely
+0x00439265,QdSg_SetPattern,507,,QdSg.cpp,yes,matched,name likely
+0x00439460,QdSg_SetInvert,121,,QdSg.cpp,yes,matched,name likely
+0x004394d9,QdSg_TimingToPixels,134,,QdSg.cpp,yes,matched,name guess
+0x0043955f,RoundHalfUp,69,,QdSg.cpp,yes,matched,name likely
+0x004395a4,QdSg_FreeIre,490,,QdSg.cpp,yes,matched,name guess
+0x0043978e,QdSg_TestImage2,122,,QdSg.cpp,yes,matched,name guess
+0x00439808,QdSg_Image4x3Linearity,332,,QdSg.cpp,yes,matched,name guess
+0x00439954,QdSg_Image5x4Linearity,388,,QdSg.cpp,yes,matched,name guess
+0x00439ad8,QdSg_Image6PctWhite,119,,QdSg.cpp,yes,matched,name guess
+0x00439b4f,QdSg_Image24x24,500,,QdSg.cpp,yes,matched,name guess
+0x00439d50,CReleaseFile::CReleaseFile,23,CReleaseFile,Release.cpp,yes,matched,name guess
+0x00439d67,CReleaseFile::~CReleaseFile,20,CReleaseFile,Release.cpp,yes,matched,name guess
+0x00439d7b,ReadReleaseRecords,576,,Release.cpp,yes,matched,name likely
+0x00439fbb,GetReleaseCount,530,,Release.cpp,yes,matched,name likely
+0x0043a1cd,WriteReleaseRecords,969,,Release.cpp,yes,matched,name likely
+0x0043a596,GetLastReleaseInfo,236,,Release.cpp,yes,matched,name likely
+0x0043a682,CheckExpertFile,1063,,Release.cpp,yes,matched,name likely
+0x0043aab0,FUN_0043aab0,46,,Release.cpp,yes,matched,
+0x0043aae0,CTime::GetYear,29,CTime,Release.cpp,no,matched,mfc-inline
+0x0043ab00,CTime::GetMonth,27,CTime,Release.cpp,no,matched,mfc-inline
+0x0043ab20,CTime::GetDay,24,CTime,Release.cpp,no,matched,mfc-inline
+0x0043ab40,CTime::GetHour,24,CTime,Release.cpp,no,matched,mfc-inline
+0x0043ab60,CTime::GetMinute,24,CTime,Release.cpp,no,matched,mfc-inline
+0x0043ab80,_StaticInit_g_strDataFile,15,,SaveDataDlg.cpp,yes,matched,name likely
+0x0043ab8f,_StaticCtor_g_strDataFile,25,,SaveDataDlg.cpp,yes,matched,
+0x0043aba8,_StaticAtexit_g_strDataFile,18,,SaveDataDlg.cpp,yes,matched,
+0x0043abba,_StaticDtor_g_strDataFile,25,,SaveDataDlg.cpp,yes,matched,
+0x0043abd3,CSaveDataDlg::CSaveDataDlg,576,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043ae13,CSaveDataDlg::~CSaveDataDlg,453,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043afd8,CSaveDataDlg::DoDataExchange,140,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043b064,CSaveDataDlg::_GetBaseMessageMap,10,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043b06e,CSaveDataDlg::GetMessageMap,16,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043b07e,CSaveDataDlg::OnInitDialog,957,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043b43b,CSaveDataDlg::SaveBlockType4,1146,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,name likely
+0x0043b8b5,CSaveDataDlg::SaveBlockType3,1146,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,name likely
+0x0043bd2f,CSaveDataDlg::SaveBlockType2,1118,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,name likely
+0x0043c18d,CSaveDataDlg::SaveBlockType1,951,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,name likely
+0x0043c544,CSaveDataDlg::SaveBlock,407,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,name likely
+0x0043c6db,CSaveDataDlg::SaveFromMonitor,3930,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,name likely
+0x0043d635,CSaveDataDlg::OnGo,19,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043d648,CSaveDataDlg::OnDisplayData,74,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043d692,CSaveDataDlg::OnCtlColor,141,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043d71f,CSaveDataDlg::OnOK,101,CSaveDataDlg,SaveDataDlg.cpp,yes,matched,
+0x0043d790,FUN_0043d790,43,,SaveDataDlg.cpp,yes,matched,
+0x0043d7c0,_StaticInit_g_strModelName,15,,Service.cpp,yes,matched,
+0x0043d7cf,_StaticCtor_g_strModelName,15,,Service.cpp,yes,matched,
+0x0043d7de,_StaticAtexit_g_strModelName,18,,Service.cpp,yes,matched,
+0x0043d7f0,_StaticDtor_g_strModelName,15,,Service.cpp,yes,matched,
+0x0043d7ff,_StaticInit_g_strMdlFile,15,,Service.cpp,yes,matched,
+0x0043d80e,_StaticCtor_g_strMdlFile,15,,Service.cpp,yes,matched,
+0x0043d81d,_StaticAtexit_g_strMdlFile,18,,Service.cpp,yes,matched,
+0x0043d82f,_StaticDtor_g_strMdlFile,15,,Service.cpp,yes,matched,
+0x0043d83e,_StaticInit_g_strPrcPath,15,,Service.cpp,yes,matched,
+0x0043d84d,_StaticCtor_g_strPrcPath,15,,Service.cpp,yes,matched,
+0x0043d85c,_StaticAtexit_g_strPrcPath,18,,Service.cpp,yes,matched,
+0x0043d86e,_StaticDtor_g_strPrcPath,15,,Service.cpp,yes,matched,
+0x0043d87d,_StaticInit_g_strPrcDir,15,,Service.cpp,yes,matched,
+0x0043d88c,_StaticCtor_g_strPrcDir,15,,Service.cpp,yes,matched,
+0x0043d89b,_StaticAtexit_g_strPrcDir,18,,Service.cpp,yes,matched,
+0x0043d8ad,_StaticDtor_g_strPrcDir,15,,Service.cpp,yes,matched,
+0x0043d8bc,_StaticInit_g_regNameStrings,15,,Service.cpp,yes,matched,name guess
+0x0043d8cb,_StaticCtor_g_regNameStrings,29,,Service.cpp,yes,matched,name guess
+0x0043d8e8,_StaticAtexit_g_regNameStrings,18,,Service.cpp,yes,matched,
+0x0043d8fa,_StaticDtor_g_regNameStrings,24,,Service.cpp,yes,matched,name guess
+0x0043d912,CGlobals::CGlobals,23,CGlobals,Service.cpp,yes,matched,name guess
+0x0043d929,CGlobals::~CGlobals,20,CGlobals,Service.cpp,yes,matched,name guess
+0x0043d93d,CGlobals::SetEcs,31,CGlobals,Service.cpp,yes,matched,name likely
+0x0043d95c,CGlobals::SetChsIndex,31,CGlobals,Service.cpp,yes,matched,name guess
+0x0043d97b,CGlobals::SetStd,37,CGlobals,Service.cpp,yes,matched,name likely
+0x0043d9a0,SetChassisGlobals,103,,Service.cpp,yes,matched,name likely
+0x0043da07,CGlobals::SetMdl,52,CGlobals,Service.cpp,yes,matched,name likely
+0x0043da3b,CGlobals::GetEcs,16,CGlobals,Service.cpp,yes,matched,name likely
+0x0043da4b,CGlobals::GetChsIndex,16,CGlobals,Service.cpp,yes,matched,name guess
+0x0043da5b,CGlobals::GetStd,16,CGlobals,Service.cpp,yes,matched,name likely
+0x0043da6b,CGlobals::GetChs,16,CGlobals,Service.cpp,yes,matched,name likely
+0x0043da7b,CGlobals::GetMdl,16,CGlobals,Service.cpp,yes,matched,name likely
+0x0043da8b,CGlobals::SetState,22,CGlobals,Service.cpp,yes,matched,name guess
+0x0043daa1,CGlobals::GetState,17,CGlobals,Service.cpp,yes,matched,name guess
+0x0043dab2,MonitorEnterService,1061,,Service.cpp,yes,matched,name likely
+0x0043ded7,MonitorExitService,838,,Service.cpp,yes,matched,name guess
+0x0043e21d,MonitorPowerOn,124,,Service.cpp,yes,matched,name likely
+0x0043e299,MonitorPowerOff,127,,Service.cpp,yes,matched,name likely
+0x0043e318,MonitorKeyOnOffA,138,,Service.cpp,yes,matched,name guess
+0x0043e3a2,MonitorKeyOnOffB,138,,Service.cpp,yes,matched,name guess
+0x0043e42c,MonitorUmtOnOffA,138,,Service.cpp,yes,matched,name guess
+0x0043e4b6,MonitorUmtOnOffB,138,,Service.cpp,yes,matched,name guess
+0x0043e540,RunStdSequenceA,347,,Service.cpp,yes,matched,name guess
+0x0043e69b,RunStdSequenceB,350,,Service.cpp,yes,matched,name guess
+0x0043e7f9,ReloadCurrentModel,47,,Service.cpp,yes,matched,name likely
+0x0043e828,SaveLastModelToRegistry,98,,Service.cpp,yes,matched,
+0x0043e88a,LoadPrevModelFromRegistry,209,,Service.cpp,yes,matched,
+0x0043e95b,SgLoadTimingFromModel,423,,Service.cpp,yes,matched,name likely
+0x0043eb10,FUN_0043eb10,46,,Service.cpp,yes,matched,
+0x0043eb40,CSgCtrl::CSgCtrl,23,CSgCtrl,SgCtrl.cpp,yes,matched,name guess
+0x0043eb57,CSgCtrl::~CSgCtrl,20,CSgCtrl,SgCtrl.cpp,yes,matched,name guess
+0x0043eb6b,CSgCtrl::GetSgType,17,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043eb7c,CSgCtrl::SetSgName,21,CSgCtrl,SgCtrl.cpp,yes,matched,name guess
+0x0043eb91,CSgCtrl::SetSgPort,21,CSgCtrl,SgCtrl.cpp,yes,matched,name guess
+0x0043eba6,CSgCtrl::SetSgIsaNo,21,CSgCtrl,SgCtrl.cpp,yes,matched,name guess
+0x0043ebbb,CSgCtrl::SetSgInvert,21,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043ebd0,CSgCtrl::SetSgColor,21,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043ebe5,CSgCtrl::SetSgPattern,21,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043ebfa,CSgCtrl::GetSgTiming,16,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043ec0a,CSgCtrl::GetSgPatternState,16,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043ec1a,CSgCtrl::SgOpen,778,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043ef24,CSgCtrl::SgClose,132,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043efa8,CSgCtrl::SgApply,496,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043f198,CSgCtrl::SgReset,140,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043f224,CSgCtrl::SgSetDefaultTiming,287,CSgCtrl,SgCtrl.cpp,yes,matched,name likely
+0x0043f343,CSgCtrl::SgCheckTimingLimits,739,CSgCtrl,SgCtrl.cpp,yes,matched,name guess
+0x0043f626,CSgCtrl::SetSgLimitMsg,23,CSgCtrl,SgCtrl.cpp,yes,matched,name guess
+0x0043f640,FUN_0043f640,46,,SgCtrl.cpp,yes,matched,
+0x0043f670,CSgModeGuard::CSgModeGuard,23,CSgModeGuard,SgMode.cpp,yes,matched,name guess
+0x0043f687,CSgModeGuard::~CSgModeGuard,20,CSgModeGuard,SgMode.cpp,yes,matched,name guess
+0x0043f69b,MdlEnterSgMode,389,,SgMode.cpp,yes,matched,name likely
+0x0043f820,MdlExitSgMode,355,,SgMode.cpp,yes,matched,name likely
+0x0043f983,_StaticCtor_15Objects,46,,SgMode.cpp,yes,matched,name guess
+0x0043f9c0,FUN_0043f9c0,46,,SgMode.cpp,yes,matched,
+0x0043f9f0,CStdData::CStdData,43,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fa1b,CStdData::~CStdData,36,CStdData,StdData.cpp,yes,matched,
+0x0043fa3f,CStdData::SetBlockCount,28,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fa5b,CStdData::GetBlockCount,23,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fa72,CStdData::GetData,17,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fa83,CStdData::GetBusName,22,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fa99,CStdData::SetBusName,38,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fabf,CStdData::Save,190,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fb7d,CStdData::Write,150,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fc13,CStdData::Load,187,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fcce,CStdData::Read,112,CStdData,StdData.cpp,yes,matched,name likely
+0x0043fd3e,CStdData::Clear,334,CStdData,StdData.cpp,yes,matched,name guess
+0x0043fe90,FUN_0043fe90,46,,StdData.cpp,yes,matched,
+0x0043fec0,CUmtInitDlg::CUmtInitDlg,113,CUmtInitDlg,UmtInitDlg.cpp,yes,matched,
+0x0043ff31,CUmtInitDlg::DoDataExchange,69,CUmtInitDlg,UmtInitDlg.cpp,yes,matched,
+0x0043ff76,CUmtInitDlg::_GetBaseMessageMap,10,CUmtInitDlg,UmtInitDlg.cpp,yes,matched,
+0x0043ff80,CUmtInitDlg::GetMessageMap,16,CUmtInitDlg,UmtInitDlg.cpp,yes,matched,
+0x0043ff90,CUmtInitDlg::OnGo,1208,CUmtInitDlg,UmtInitDlg.cpp,yes,matched,
+0x00440450,FUN_00440450,43,,UmtInitDlg.cpp,yes,matched,
+0x00440480,VtgSg_SetPattern,2986,,VgVtg.cpp,yes,matched,name likely
+0x0044102a,VtgSg_WriteBoxFile,911,,VgVtg.cpp,yes,matched,name guess
+0x004413b9,VtgSg_WriteIreFile,913,,VgVtg.cpp,yes,matched,name guess
+0x0044174a,VtgSg_WriteTimingFile,2322,,VgVtg.cpp,yes,matched,name likely
+0x00442060,CViewerDlg::CViewerDlg,540,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x0044227c,CViewerDlg::~CViewerDlg,417,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x0044241d,CViewerDlg::DoDataExchange,93,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x0044247a,CViewerDlg::_GetBaseMessageMap,10,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x00442484,CViewerDlg::GetMessageMap,16,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x00442494,CViewerDlg::OnInitDialog,752,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x00442784,CViewerDlg::OnDblclkList,154,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x0044281e,CViewerDlg::ViewBlockType3,884,CViewerDlg,ViewerDlg.cpp,yes,matched,name likely
+0x00442b92,CViewerDlg::ViewBlockType1,882,CViewerDlg,ViewerDlg.cpp,yes,matched,name likely
+0x00442f04,CViewerDlg::ViewBlock,440,CViewerDlg,ViewerDlg.cpp,yes,matched,name likely
+0x004430bc,CViewerDlg::ViewFile,2976,CViewerDlg,ViewerDlg.cpp,yes,matched,name likely
+0x00443c5c,CViewerDlg::OnCancel,19,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x00443c6f,CViewerDlg::OnCtlColor,141,CViewerDlg,ViewerDlg.cpp,yes,matched,
+0x00443d00,FUN_00443d00,43,,ViewerDlg.cpp,yes,matched,
+0x00443d30,CWINDASApp::_GetBaseMessageMap,10,CWINDASApp,WINDAS.cpp,yes,matched,
+0x00443d3a,CWINDASApp::GetMessageMap,16,CWINDASApp,WINDAS.cpp,yes,matched,
+0x00443d4a,CWINDASApp::CWINDASApp,33,CWINDASApp,WINDAS.cpp,yes,matched,name likely
+0x00443d6b,_StaticInit_theApp,15,,WINDAS.cpp,yes,matched,
+0x00443d7a,_StaticCtor_theApp,15,,WINDAS.cpp,yes,matched,
+0x00443d89,_StaticAtexit_theApp,18,,WINDAS.cpp,yes,matched,
+0x00443d9b,_StaticDtor_theApp,15,,WINDAS.cpp,yes,matched,
+0x00443daa,CWINDASApp::InitInstance,607,CWINDASApp,WINDAS.cpp,yes,matched,
+0x00444009,CAboutDlg::CAboutDlg,217,CAboutDlg,WINDAS.cpp,yes,matched,
+0x004440e2,CAboutDlg::~CAboutDlg,226,CAboutDlg,WINDAS.cpp,yes,matched,
+0x004441c4,CAboutDlg::DoDataExchange,211,CAboutDlg,WINDAS.cpp,yes,matched,
+0x00444297,CAboutDlg::_GetBaseMessageMap,10,CAboutDlg,WINDAS.cpp,yes,matched,
+0x004442a1,CAboutDlg::GetMessageMap,16,CAboutDlg,WINDAS.cpp,yes,matched,
+0x004442b1,CWINDASApp::OnAppAbout,97,CWINDASApp,WINDAS.cpp,yes,matched,
+0x00444312,CAboutDlg::OnInitDialog,333,CAboutDlg,WINDAS.cpp,yes,matched,
+0x0044445f,CAboutDlg::OnOK,40,CAboutDlg,WINDAS.cpp,yes,matched,name likely
+0x00444487,CAboutDlg::OnDeb,177,CAboutDlg,WINDAS.cpp,yes,matched,
+0x00444538,CAboutDlg::OnLog,102,CAboutDlg,WINDAS.cpp,yes,matched,
+0x0044459e,CAboutDlg::PreTranslateMessage,1579,CAboutDlg,WINDAS.cpp,yes,matched,
+0x00444bd0,FUN_00444bd0,43,,WINDAS.cpp,yes,matched,
+0x00444c00,CWINDASApp::~CWINDASApp,19,CWINDASApp,WINDAS.cpp,yes,matched,
+0x00444c20,FUN_00444c20,43,,WINDAS.cpp,yes,matched,
+0x00444c50,CWnd::UpdateWindow,24,CWnd,WINDAS.cpp,no,matched,mfc-inline
+0x00444c70,CWINDASDoc::CreateObject,100,CWINDASDoc,WINDASDoc.cpp,yes,matched,name likely
+0x00444cd4,CWINDASDoc::_GetBaseClass,10,CWINDASDoc,WINDASDoc.cpp,yes,matched,
+0x00444cde,CWINDASDoc::GetRuntimeClass,16,CWINDASDoc,WINDASDoc.cpp,yes,matched,
+0x00444cee,CWINDASDoc::_GetBaseMessageMap,10,CWINDASDoc,WINDASDoc.cpp,yes,matched,
+0x00444cf8,CWINDASDoc::GetMessageMap,16,CWINDASDoc,WINDASDoc.cpp,yes,matched,
+0x00444d08,CWINDASDoc::CWINDASDoc,1189,CWINDASDoc,WINDASDoc.cpp,yes,matched,name likely
+0x004451ad,CWINDASDoc::~CWINDASDoc,347,CWINDASDoc,WINDASDoc.cpp,yes,matched,
+0x00445308,CWINDASDoc::ReopenEcsPort,197,CWINDASDoc,WINDASDoc.cpp,yes,matched,name likely
+0x004453cd,CWINDASDoc::OnNewDocument,32,CWINDASDoc,WINDASDoc.cpp,yes,matched,name likely
+0x004453ed,CWINDASDoc::Serialize,21,CWINDASDoc,WINDASDoc.cpp,yes,matched,name likely
+0x00445402,CWINDASDoc::OnFileOpen,412,CWINDASDoc,WINDASDoc.cpp,yes,matched,
+0x0044559e,CWINDASDoc::LoadModel,1364,CWINDASDoc,WINDASDoc.cpp,yes,matched,
+0x00445b00,FUN_00445b00,43,,WINDASDoc.cpp,yes,matched,
+0x00445b30,CArchive::IsStoring,25,CArchive,WINDASDoc.cpp,no,matched,mfc-inline
+0x00445b50,CDocument::IsModified,17,CDocument,WINDASDoc.cpp,no,matched,mfc-inline
+0x00445b70,CDocument::SetModifiedFlag,22,CDocument,WINDASDoc.cpp,no,matched,mfc-inline
+0x00445b90,CWINDASView::CreateObject,103,CWINDASView,WINDASView.cpp,yes,matched,name likely
+0x00445bf7,CWINDASView::_GetBaseClass,10,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445c01,CWINDASView::GetRuntimeClass,16,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445c11,CWINDASView::_GetBaseMessageMap,10,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445c1b,CWINDASView::GetMessageMap,16,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445c2b,CWINDASView::CWINDASView,184,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445ce3,CWINDASView::~CWINDASView,159,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445d82,CWINDASView::DoDataExchange,143,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445e11,CWINDASView::PreCreateWindow,25,CWINDASView,WINDASView.cpp,yes,matched,
+0x00445e2a,CWINDASView::OnInitialUpdate,727,CWINDASView,WINDASView.cpp,yes,matched,name likely
+0x00446101,CWINDASView::OnPreparePrinting,25,CWINDASView,WINDASView.cpp,yes,matched,name likely
+0x0044611a,CWINDASView::OnBeginPrinting,13,CWINDASView,WINDASView.cpp,yes,matched,name guess
+0x00446127,CWINDASView::OnEndPrinting,13,CWINDASView,WINDASView.cpp,yes,matched,name guess
+0x00446134,CWINDASView::OnPrint,13,CWINDASView,WINDASView.cpp,yes,matched,name guess
+0x00446141,CWINDASView::GetField1C0,20,CWINDASView,WINDASView.cpp,yes,matched,name guess
+0x00446155,CWINDASView::LoadModel,115,CWINDASView,WINDASView.cpp,yes,matched,name likely
+0x004461c8,CWINDASView::OnUpdate,133,CWINDASView,WINDASView.cpp,yes,matched,name likely
+0x0044624d,CWINDASView::OnCtlColor,108,CWINDASView,WINDASView.cpp,yes,matched,
+0x004462b9,CWINDASView::EmptyVirtual62,13,CWINDASView,WINDASView.cpp,yes,matched,name guess
+0x004462c6,CWINDASView::OnButton1,11,CWINDASView,WINDASView.cpp,yes,matched,name guess
+0x004462d1,CWINDASView::OnKeyDown,77,CWINDASView,WINDASView.cpp,yes,matched,
+0x0044631e,CWINDASView::PreTranslateMessage,311,CWINDASView,WINDASView.cpp,yes,matched,
+0x00446455,CWINDASView::OnKeyF2ModelSel,104,CWINDASView,WINDASView.cpp,yes,matched,
+0x004464bd,CWINDASView::OnKeyF3Config,104,CWINDASView,WINDASView.cpp,yes,matched,
+0x00446525,CWINDASView::OnKeyF5FactPreset,104,CWINDASView,WINDASView.cpp,yes,matched,
+0x0044658d,CWINDASView::OnKeyF6ContSg,194,CWINDASView,WINDASView.cpp,yes,matched,
+0x0044664f,CWINDASView::OnHelpInfo,25,CWINDASView,WINDASView.cpp,yes,matched,
+0x00446670,FUN_00446670,43,,WINDASView.cpp,yes,matched,
+0x004466a0,CFormView::~CFormView,19,CFormView,WINDASView.cpp,no,matched,mfc-inline; name likely
+0x004466c0,CWINDASView::GetDocument,17,CWINDASView,WINDASView.cpp,yes,matched,
+0x004466e0,CWnd::GetParent,30,CWnd,WINDASView.cpp,no,matched,mfc-inline
+0x00446700,CAnimateCtrl::CAnimateCtrl,31,CAnimateCtrl,WINDASView.cpp,no,matched,name guess
+0x00446720,FUN_00446720,43,,WINDASView.cpp,no,matched,
+0x0044674b,HaspSeed,88,,"[lib] HASP API (Aladdin, non-VC6 objects)",no,todo,name likely

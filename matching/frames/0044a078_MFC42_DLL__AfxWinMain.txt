@@ -1,0 +1,26 @@
+function   MFC42.DLL::AfxWinMain
+entry      0044a078   body 6 bytes   THUNK
+ghidra cc  __stdcall   purge 16   ret imm: -
+signature  int AfxWinMain(HINSTANCE__ * param_1, HINSTANCE__ * param_2, char * param_3, int param_4)
+
+[prologue]  (from the instructions at the entry point)
+frame kind thunk
+eh         none
+sub esp    -
+saved regs -  (push order)
+prologue   
+
+[ghidra stack frame]
+frame size 0x14   local size 0x4   param size 0x10   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              HINSTANCE__ *              4  Stack[0x4]:4
+  1  param_2              HINSTANCE__ *              4  Stack[0x8]:4
+  2  param_3              char *                     4  Stack[0xc]:4
+  3  param_4              int                        4  Stack[0x10]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+     0x4                4  HINSTANCE__ *            param_1  (param)
+     0x8                4  HINSTANCE__ *            param_2  (param)
+     0xc                4  char *                   param_3  (param)
+    0x10                4  int                      param_4  (param)

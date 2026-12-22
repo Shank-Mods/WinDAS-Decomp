@@ -1,0 +1,47 @@
+function   FindServiceKeyFile
+entry      0042a16b   body 360 bytes
+ghidra cc  __stdcall   purge 4   ret imm: -
+signature  undefined4 FindServiceKeyFile(char * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044cf54   data 00455fa0 (FuncInfo)
+sub esp    0x280 (640)   push ecx x1 (4-byte local slots)
+saved regs ebx esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44cf54 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | PUSH ECX | SUB ESP,0x280 | PUSH EBX | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x294   local size 0x290   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              char *                     4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x28c  ebp-0x288     4  undefined4               local_28c
+  -0x27c  ebp-0x278     2  undefined2               local_27c
+  -0x25c  ebp-0x258     1  undefined                local_25c
+  -0x15c  ebp-0x158     1  undefined                local_15c
+  -0x140  ebp-0x13c     2  undefined2               local_140
+  -0x13c  ebp-0x138     1  undefined                local_13c
+   -0x18   ebp-0x14     2  undefined2               local_18
+   -0x14   ebp-0x10     4  undefined4               local_14
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  char *                   param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  char *                   param_1  (param)
+  -0x328  ebp-0x324   128  undefined1[128]          auStackY_328
+  -0x274  ebp-0x270    16  CFile[16]                aCStack_274
+  -0x264  ebp-0x260     8  char[8]                  acStack_264
+  -0x25c  ebp-0x258     1  CHAR                     local_25c
+  -0x25b  ebp-0x257   255  char[255]                acStack_25b
+  -0x15c  ebp-0x158    28  CFileFind[28]            local_15c
+  -0x140  ebp-0x13c     2  short                    local_140
+  -0x13c  ebp-0x138     4  undefined4               local_13c
+  -0x138  ebp-0x134   256  char[256]                acStack_138
+   -0x38   ebp-0x34    32  char[32]                 acStack_38
+   -0x18   ebp-0x14     2  ushort                   local_18
+   -0x14   ebp-0x10     4  undefined1 *             local_14
+   -0x10    ebp-0xc     4  void *                   pvStack_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  int                      local_8

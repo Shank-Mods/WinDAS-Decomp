@@ -1,0 +1,84 @@
+function   CPrcRunDlg::ExecStep
+entry      004302e2   body 14328 bytes
+ghidra cc  __stdcall   purge 2147483647   ret imm: 0
+signature  undefined ExecStep(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044d6b3   data 00456628 (FuncInfo)
+sub esp    0x195c (6492)   via __alloca_probe
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44d6b3 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | MOV EAX,0x195c | CALL 0x00449db0
+
+[ghidra stack frame]
+frame size 0x1970   local size 0x1970   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x196c  ebp-0x1968     4  undefined4               local_196c
+  -0x1968  ebp-0x1964     4  undefined4               local_1968
+  -0x1964  ebp-0x1960     4  undefined4               local_1964
+  -0x1960  ebp-0x195c     4  undefined4               local_1960
+  -0x195c  ebp-0x1958     4  undefined4               local_195c
+  -0x1958  ebp-0x1954     4  undefined4               local_1958
+  -0x1954  ebp-0x1950     4  undefined4               local_1954
+  -0x1950  ebp-0x194c     4  undefined4               local_1950
+  -0x194c  ebp-0x1948     1  undefined                local_194c
+  -0x1948  ebp-0x1944     1  undefined                local_1948
+  -0x1944  ebp-0x1940     1  undefined                local_1944
+  -0x1928  ebp-0x1924     2  undefined2               local_1928
+  -0x1918  ebp-0x1914     2  undefined2               local_1918
+  -0x18fc  ebp-0x18f8     1  undefined                local_18fc
+  -0x189c  ebp-0x1898     2  undefined2               local_189c
+  -0xc98  ebp-0xc94     1  undefined                local_c98
+  -0xb78  ebp-0xb74     4  undefined4               local_b78
+  -0xb74  ebp-0xb70     4  undefined4               local_b74
+  -0xb70  ebp-0xb6c     1  undefined                local_b70
+  -0xb6c  ebp-0xb68     4  undefined4               local_b6c
+  -0xb68  ebp-0xb64     2  undefined2               local_b68
+  -0xb64  ebp-0xb60     1  undefined                local_b64
+  -0xac4  ebp-0xac0     1  undefined                local_ac4
+  -0xabc  ebp-0xab8     4  undefined4               local_abc
+  -0xab8  ebp-0xab4     1  undefined                local_ab8
+  -0xab4  ebp-0xab0     2  undefined2               local_ab4
+  -0xab2  ebp-0xaae     2  undefined2               local_ab2
+  -0xa80  ebp-0xa7c     2  undefined2               local_a80
+  -0xa7c  ebp-0xa78     2  undefined2               local_a7c
+  -0xa78  ebp-0xa74     1  undefined                local_a78
+   -0x1c   ebp-0x18     2  undefined2               local_1c
+   -0x18   ebp-0x14     2  undefined2               local_18
+   -0x14   ebp-0x10     4  undefined4               local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x194c  ebp-0x1948     4  CString[4]               local_194c
+  -0x1948  ebp-0x1944     4  CString[4]               local_1948
+  -0x1944  ebp-0x1940     4  CString[4]               local_1944
+  -0x1940  ebp-0x193c    24  short[12]                asStackY_1940
+  -0x1928  ebp-0x1924     2  short                    local_1928
+  -0x1924  ebp-0x1920    12  CWnd[12]                 aCStackY_1924
+  -0x1918  ebp-0x1914     2  short                    local_1918
+  -0x1914  ebp-0x1910    24  short[12]                asStackY_1914
+  -0x18fc  ebp-0x18f8    96  CFactPresetDlg[96]       local_18fc
+  -0x189c  ebp-0x1898     2  undefined2               local_189c
+  -0xc98  ebp-0xc94   288  CFailureDlg[288]         local_c98
+  -0xb78  ebp-0xb74     4  int                      local_b78
+  -0xb74  ebp-0xb70     4  uint                     local_b74
+  -0xb70  ebp-0xb6c     4  undefined4               local_b70
+  -0xb6c  ebp-0xb68     4  CString *                local_b6c
+  -0xb68  ebp-0xb64     2  short                    local_b68
+  -0xb64  ebp-0xb60   160  CManualSgDlg[160]        local_b64
+  -0xac4  ebp-0xac0     8  undefined4[2]            local_ac4
+  -0xabc  ebp-0xab8     4  uint                     local_abc
+  -0xab8  ebp-0xab4     4  CString[4]               local_ab8
+  -0xab4  ebp-0xab0    52  ushort[26]               local_ab4
+  -0xa80  ebp-0xa7c     2  ushort                   local_a80
+  -0xa7c  ebp-0xa78     2  short                    local_a7c
+  -0xa78  ebp-0xa74  2632  CFactPresetSimpleDlg[2632] local_a78
+   -0x30   ebp-0x2c     4  undefined4               uStackY_30
+   -0x18   ebp-0x14     4  uint                     uVar8
+   -0x18   ebp-0x14     2  short                    sVar7
+   -0x14   ebp-0x10     4  uint                     uVar9
+    -0x6    ebp-0x2     2  undefined1[2]            auStack_6

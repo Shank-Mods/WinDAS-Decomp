@@ -1,0 +1,7 @@
+; Stub qdmgen32.dll: the 3 exports windas.exe imports from QDMGEN32.dll (by ordinal).
+; Ordinals from the real qdmgen32.dll export table. __stdcall.
+LIBRARY qdmgen32.dll
+EXPORTS
+    port_open     @102
+    port_close    @103
+    port_command  @110

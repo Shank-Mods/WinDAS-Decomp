@@ -1,0 +1,28 @@
+function   FUN_0040ce92
+entry      0040ce92   body 58 bytes
+ghidra cc  __thiscall   purge 8   ret imm: 8
+signature  undefined4 * FUN_0040ce92(void * this, undefined4 * param_1, int param_2)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    -   push ecx x1 (4-byte local slots)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH ECX
+
+[ghidra stack frame]
+frame size 0x14   local size 0xc   param size 0x8   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 void *                     4  ECX:4 (auto)
+  1  param_1              undefined4 *               4  Stack[0x4]:4
+  2  param_2              int                        4  Stack[0x8]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  undefined4 *             param_1  (param)
+     0x8    ebp+0xc     4  int                      param_2  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  undefined4 *             param_1  (param)
+     0x8    ebp+0xc     4  int                      param_2  (param)

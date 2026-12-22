@@ -1,0 +1,73 @@
+function   CheckExpertFile
+entry      0043a682   body 1063 bytes
+ghidra cc  __stdcall   purge 0   ret imm: 0
+signature  undefined4 CheckExpertFile(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044da2f   data 00456af8 (FuncInfo)
+sub esp    0xd0 (208)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44da2f | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0xd0
+
+[ghidra stack frame]
+frame size 0xe4   local size 0xe4   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0xe0   ebp-0xdc     4  undefined4               local_e0
+   -0xdc   ebp-0xd8     4  undefined4               local_dc
+   -0xd8   ebp-0xd4     4  undefined4               local_d8
+   -0xd4   ebp-0xd0     2  undefined2               local_d4
+   -0xd0   ebp-0xcc     2  undefined2               local_d0
+   -0xcc   ebp-0xc8     2  undefined2               local_cc
+   -0xc8   ebp-0xc4     2  undefined2               local_c8
+   -0xc4   ebp-0xc0     2  undefined2               local_c4
+   -0xc0   ebp-0xbc     2  undefined2               local_c0
+   -0xbc   ebp-0xb8     2  undefined2               local_bc
+   -0xb8   ebp-0xb4     2  undefined2               local_b8
+   -0xb4   ebp-0xb0     2  undefined2               local_b4
+   -0xb0   ebp-0xac     1  undefined                local_b0
+   -0xa0   ebp-0x9c     4  undefined4               local_a0
+   -0x9c   ebp-0x98     4  undefined4               local_9c
+   -0x98   ebp-0x94     4  undefined4               local_98
+   -0x94   ebp-0x90     4  undefined4               local_94
+   -0x90   ebp-0x8c     4  undefined4               local_90
+   -0x8c   ebp-0x88     4  undefined4               local_8c
+   -0x6c   ebp-0x68     1  undefined                local_6c
+   -0x68   ebp-0x64     1  undefined                local_68
+   -0x58   ebp-0x54     1  undefined                local_58
+   -0x50   ebp-0x4c     4  undefined4               local_50
+   -0x44   ebp-0x40     4  undefined4               local_44
+   -0x40   ebp-0x3c     4  undefined4               local_40
+   -0x3c   ebp-0x38     4  undefined4               local_3c
+   -0x38   ebp-0x34     4  undefined4               local_38
+   -0x34   ebp-0x30     4  undefined4               local_34
+   -0x30   ebp-0x2c     4  undefined4               local_30
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+   -0xe8   ebp-0xe4     4  uint                     uVar4
+   -0xe4   ebp-0xe0     4  uint                     uVar5
+   -0xb0   ebp-0xac    16  CFile[16]                local_b0
+   -0xa0   ebp-0x9c     4  int                      local_a0
+   -0x9c   ebp-0x98     4  int                      local_9c
+   -0x98   ebp-0x94     4  int                      local_98
+   -0x94   ebp-0x90     4  int                      local_94
+   -0x90   ebp-0x8c     4  int                      local_90
+   -0x8c   ebp-0x88     4  int                      local_8c
+   -0x6c   ebp-0x68     4  CString[4]               local_6c
+   -0x68   ebp-0x64    16  CFile[16]                local_68
+   -0x58   ebp-0x54     8  CFileException[8]        local_58
+   -0x50   ebp-0x4c     4  int                      local_50
+   -0x44   ebp-0x40     4  int                      local_44
+   -0x40   ebp-0x3c     4  int                      local_40
+   -0x3c   ebp-0x38     4  int                      local_3c
+   -0x38   ebp-0x34     4  int                      local_38
+   -0x34   ebp-0x30     4  int                      local_34
+   -0x30   ebp-0x2c     4  int                      local_30
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  int                      local_8

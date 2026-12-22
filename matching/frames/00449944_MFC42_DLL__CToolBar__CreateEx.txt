@@ -1,0 +1,27 @@
+function   MFC42.DLL::CToolBar::CreateEx
+entry      00449944   body 6 bytes   THUNK
+ghidra cc  __thiscall   purge 2147483647   ret imm: -
+signature  int CreateEx(CToolBar * this, CWnd * param_1, ulong param_2, ulong param_3, CRect param_4, uint param_5)
+
+[prologue]  (from the instructions at the entry point)
+frame kind thunk
+eh         none
+sub esp    -
+saved regs -  (push order)
+prologue   
+
+[ghidra stack frame]
+frame size 0x10   local size 0x4   param size 0xc   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CToolBar *                 4  ECX:4 (auto)
+  1  param_1              CWnd *                     4  Stack[0x4]:4
+  2  param_2              ulong                      4  Stack[0x8]:4
+  3  param_3              ulong                      4  Stack[0xc]:4
+  4  param_4              CRect                      1  <UNASSIGNED>
+  5  param_5              uint                       4  <UNASSIGNED>
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+     0x4                4  CWnd *                   param_1  (param)
+     0x8                4  ulong                    param_2  (param)
+     0xc                4  ulong                    param_3  (param)

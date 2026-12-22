@@ -1,0 +1,29 @@
+function   CWINDASView::OnKeyF5FactPreset
+entry      00446525   body 104 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined OnKeyF5FactPreset(CWnd * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044e57c   data 00457820 (FuncInfo)
+sub esp    0xc68 (3176)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44e57c | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0xc68
+
+[ghidra stack frame]
+frame size 0xc7c   local size 0xc7c   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              CWnd *                     4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0xc78  ebp-0xc74     4  undefined4               local_c78
+  -0xc74  ebp-0xc70     1  undefined                local_c74
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0xc74  ebp-0xc70  3172  CFactPresetDlg[3172]     local_c74
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

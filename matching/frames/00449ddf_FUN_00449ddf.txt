@@ -1,0 +1,41 @@
+function   FUN_00449ddf
+entry      00449ddf   body 106 bytes
+ghidra cc  __stdcall   purge 20   ret imm: 20
+signature  undefined FUN_00449ddf(undefined4 param_1, undefined4 param_2, int param_3, undefined * param_4)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         seh   handler 00449fd8   data 00452890 (scopetable)
+sub esp    0x10 (16)
+saved regs ebx esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x452890 | PUSH 0x449fd8 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x10 | PUSH EBX | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x38   local size 0x28   param size 0x10   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              undefined4                 4  Stack[0x4]:4
+  1  param_2              undefined4                 4  Stack[0x8]:4
+  2  param_3              int                        4  Stack[0xc]:4
+  3  param_4              undefined *                4  Stack[0x10]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x20   ebp-0x1c     4  undefined4               local_20
+   -0x14   ebp-0x10     4  undefined4               local_14
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  undefined4               param_1  (param)
+     0x8    ebp+0xc     4  undefined4               param_2  (param)
+     0xc   ebp+0x10     4  int                      param_3  (param)
+    0x10   ebp+0x14     4  undefined *              param_4  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  undefined4               param_1  (param)
+     0x8    ebp+0xc     4  undefined4               param_2  (param)
+     0xc   ebp+0x10     4  int                      param_3  (param)
+    0x10   ebp+0x14     4  undefined *              param_4  (param)
+   -0x20   ebp-0x1c     4  int                      local_20
+   -0x14   ebp-0x10     4  void *                   local_14
+   -0x10    ebp-0xc     4  undefined *              puStack_10
+    -0xc    ebp-0x8     4  undefined *              puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

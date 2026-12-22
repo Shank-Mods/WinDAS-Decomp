@@ -1,0 +1,67 @@
+function   CEcsBus::ReadRegDirect
+entry      0040ca8e   body 763 bytes
+ghidra cc  __thiscall   purge 16   ret imm: 16
+signature  int ReadRegDirect(CEcsBus * this, int param_1, int param_2, uint * param_3, uint param_4)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x2a8 (680)
+saved regs ebx esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x2a8 | PUSH EBX | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x2c0   local size 0x2b0   param size 0x10   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CEcsBus *                  4  ECX:4 (auto)
+  1  param_1              int                        4  Stack[0x4]:4
+  2  param_2              int                        4  Stack[0x8]:4
+  3  param_3              uint *                     4  Stack[0xc]:4
+  4  param_4              uint                       4  Stack[0x10]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x2ac  ebp-0x2a8     4  undefined4               local_2ac
+  -0x2a8  ebp-0x2a4     1  undefined                local_2a8
+  -0x288  ebp-0x284     1  undefined                local_288
+  -0x1f0  ebp-0x1ec     1  undefined                local_1f0
+  -0x1cc  ebp-0x1c8     4  undefined4               local_1cc
+  -0x1c8  ebp-0x1c4     4  undefined4               local_1c8
+  -0x1c4  ebp-0x1c0     1  undefined                local_1c4
+  -0x1b4  ebp-0x1b0     1  undefined1               local_1b4
+  -0x1b3  ebp-0x1af     4  undefined4               local_1b3
+  -0x1af  ebp-0x1ab     1  undefined1               local_1af
+  -0x1ae  ebp-0x1aa     1  undefined1               local_1ae
+  -0x1ad  ebp-0x1a9     4  undefined4               local_1ad
+  -0x1a8  ebp-0x1a4     4  undefined4               local_1a8
+  -0x1a4  ebp-0x1a0     4  undefined4               local_1a4
+  -0x1a0  ebp-0x19c     4  undefined4               local_1a0
+  -0x19c  ebp-0x198     1  undefined                local_19c
+   -0x9c   ebp-0x98     1  undefined                local_9c
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  int                      param_1  (param)
+     0x8    ebp+0xc     4  int                      param_2  (param)
+     0xc   ebp+0x10     4  uint *                   param_3  (param)
+    0x10   ebp+0x14     4  uint                     param_4  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  int                      param_1  (param)
+     0x8    ebp+0xc     4  int                      param_2  (param)
+     0xc   ebp+0x10     4  uint *                   param_3  (param)
+    0x10   ebp+0x14     4  uint                     param_4  (param)
+  -0x2a8  ebp-0x2a4    32  undefined4[8]            local_2a8
+  -0x288  ebp-0x284   152  undefined4[38]           local_288
+  -0x1f0  ebp-0x1ec    36  undefined4[9]            local_1f0
+  -0x1cc  ebp-0x1c8     4  int                      local_1cc
+  -0x1c8  ebp-0x1c4     4  uint                     local_1c8
+  -0x1c4  ebp-0x1c0    16  undefined4[4]            local_1c4
+  -0x1b4  ebp-0x1b0     1  char                     local_1b4
+  -0x1b3  ebp-0x1af     4  uint                     local_1b3
+  -0x1af  ebp-0x1ab     1  char                     local_1af
+  -0x1ae  ebp-0x1aa     1  char                     local_1ae
+  -0x1ad  ebp-0x1a9     4  undefined4               local_1ad
+  -0x1a8  ebp-0x1a4     4  uint                     local_1a8
+  -0x1a0  ebp-0x19c     4  uint                     local_1a0
+  -0x19c  ebp-0x198   256  undefined1[256]          local_19c
+   -0x9c   ebp-0x98   148  undefined4[37]           local_9c
+    -0x8    ebp-0x4     4  int                      local_8

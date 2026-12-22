@@ -1,0 +1,62 @@
+function   FUN_00419e1b
+entry      00419e1b   body 960 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined4 FUN_00419e1b(CDialog * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044c1d9   data 00454dd0 (FuncInfo)
+sub esp    0x254 (596)
+saved regs esi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44c1d9 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x254 | PUSH ESI
+
+[ghidra stack frame]
+frame size 0x268   local size 0x268   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              CDialog *                  4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x264  ebp-0x260     4  undefined4               local_264
+  -0x260  ebp-0x25c     4  undefined4               local_260
+  -0x25c  ebp-0x258     4  undefined4               local_25c
+  -0x258  ebp-0x254     4  undefined4               local_258
+  -0x254  ebp-0x250     4  undefined4               local_254
+  -0x250  ebp-0x24c     4  undefined4               local_250
+  -0x24c  ebp-0x248     4  undefined4               local_24c
+  -0x248  ebp-0x244     4  undefined4               local_248
+  -0x244  ebp-0x240     4  undefined4               local_244
+  -0x240  ebp-0x23c     4  undefined4               local_240
+  -0x23c  ebp-0x238     4  undefined4               local_23c
+  -0x238  ebp-0x234     4  undefined4               local_238
+  -0x234  ebp-0x230     1  undefined                local_234
+  -0x230  ebp-0x22c     1  undefined                local_230
+  -0x22c  ebp-0x228     1  undefined                local_22c
+  -0x228  ebp-0x224     1  undefined                local_228
+  -0x224  ebp-0x220     1  undefined                local_224
+  -0x220  ebp-0x21c     1  undefined                local_220
+  -0x21c  ebp-0x218     4  undefined4               local_21c
+  -0x218  ebp-0x214     1  undefined                local_218
+  -0x214  ebp-0x210     1  undefined                local_214
+  -0x188  ebp-0x184     4  undefined4               local_188
+  -0x184  ebp-0x180     4  undefined4               local_184
+   -0x18   ebp-0x14     1  undefined                local_18
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x234  ebp-0x230     4  CString[4]               local_234
+  -0x230  ebp-0x22c     4  CString[4]               local_230
+  -0x22c  ebp-0x228     4  CString[4]               local_22c
+  -0x228  ebp-0x224     4  CString[4]               local_228
+  -0x224  ebp-0x220     4  CString[4]               local_224
+  -0x220  ebp-0x21c     4  CString[4]               local_220
+  -0x21c  ebp-0x218     4  CWinApp *                local_21c
+  -0x218  ebp-0x214     4  CString[4]               local_218
+  -0x214  ebp-0x210   140  CFileDialog[140]         local_214
+  -0x188  ebp-0x184     4  undefined4               local_188
+  -0x184  ebp-0x180     4  char *                   local_184
+   -0x18   ebp-0x14     8  undefined4[2]            local_18
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  int                      local_8

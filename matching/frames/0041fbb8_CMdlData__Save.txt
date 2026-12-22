@@ -1,0 +1,35 @@
+function   CMdlData::Save
+entry      0041fbb8   body 1496 bytes
+ghidra cc  __stdcall   purge 4   ret imm: 4
+signature  undefined4 Save(int * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x34 (52)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x34
+
+[ghidra stack frame]
+frame size 0x40   local size 0x3c   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              int *                      4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x38   ebp-0x34     4  undefined4               local_38
+   -0x34   ebp-0x30     4  undefined4               local_34
+   -0x30   ebp-0x2c     4  undefined4               local_30
+   -0x2c   ebp-0x28     1  undefined                local_2c
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x20   ebp-0x1c     1  undefined                local_20
+   -0x18   ebp-0x14     1  undefined                local_18
+     0x4    ebp+0x8     4  int *                    param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  int *                    param_1  (param)
+   -0x30   ebp-0x2c     4  int                      local_30
+   -0x2c   ebp-0x28     8  char[8]                  local_2c
+   -0x24   ebp-0x20     4  int                      local_24
+   -0x20   ebp-0x1c     8  char[8]                  local_20
+   -0x18   ebp-0x14    20  char[20]                 local_18

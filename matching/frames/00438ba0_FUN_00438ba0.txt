@@ -1,0 +1,47 @@
+function   FUN_00438ba0
+entry      00438ba0   body 1705 bytes
+ghidra cc  __cdecl   purge 0   ret imm: 0
+signature  undefined FUN_00438ba0(void * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044d952   data 004569d0 (FuncInfo)
+sub esp    0xa4 (164)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44d952 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0xa4
+
+[ghidra stack frame]
+frame size 0xc4   local size 0xc0   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              void *                     4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0xbc   ebp-0xb8     8  undefined8               local_bc
+   -0xb4   ebp-0xb0     4  undefined4               local_b4
+   -0xb0   ebp-0xac     4  undefined4               local_b0
+   -0xac   ebp-0xa8     4  undefined4               local_ac
+   -0xa8   ebp-0xa4     2  undefined2               local_a8
+   -0xa6   ebp-0xa2     2  undefined2               local_a6
+   -0xa4   ebp-0xa0     2  undefined2               local_a4
+   -0xa2   ebp-0x9e     2  undefined2               local_a2
+   -0xa0   ebp-0x9c     1  undefined                local_a0
+   -0x9c   ebp-0x98     1  undefined                local_9c
+   -0x4c   ebp-0x48     4  undefined4               local_4c
+   -0x48   ebp-0x44     1  undefined                local_48
+   -0x14   ebp-0x10     4  undefined4               local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  void *                   param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  void *                   param_1  (param)
+   -0xa8   ebp-0xa4     8  undefined2[4]            local_a8
+   -0xa0   ebp-0x9c     4  undefined4               local_a0
+   -0x9c   ebp-0x98    80  char[80]                 local_9c
+   -0x4c   ebp-0x48     4  undefined2 *             local_4c
+   -0x48   ebp-0x44    52  undefined1[52]           local_48
+   -0x14   ebp-0x10     4  undefined *              local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

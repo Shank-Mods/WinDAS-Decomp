@@ -1,0 +1,40 @@
+function   FUN_004137c0
+entry      004137c0   body 377 bytes
+ghidra cc  __thiscall   purge 4   ret imm: 4
+signature  undefined FUN_004137c0(void * this, int param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044b816   data 00454530 (FuncInfo)
+sub esp    0x1c (28)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44b816 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x1c
+
+[ghidra stack frame]
+frame size 0x34   local size 0x30   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 void *                     4  ECX:4 (auto)
+  1  param_1              int                        4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x2c   ebp-0x28     4  undefined4               local_2c
+   -0x28   ebp-0x24     4  undefined4               local_28
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x20   ebp-0x1c     1  undefined                local_20
+   -0x1c   ebp-0x18     1  undefined                local_1c
+   -0x18   ebp-0x14     4  undefined4               local_18
+   -0x14   ebp-0x10     1  undefined                local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  int                      param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  int                      param_1  (param)
+   -0x20   ebp-0x1c     4  CString[4]               local_20
+   -0x1c   ebp-0x18     4  CString[4]               local_1c
+   -0x18   ebp-0x14     4  int                      local_18
+   -0x14   ebp-0x10     4  CString[4]               local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  uint                     local_8

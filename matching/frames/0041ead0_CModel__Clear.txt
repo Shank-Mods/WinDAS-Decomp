@@ -1,0 +1,78 @@
+function   CModel::Clear
+entry      0041ead0   body 2607 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined Clear(int param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x96c (2412)
+saved regs esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x96c | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x974   local size 0x974   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              int                        4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x970  ebp-0x96c     4  undefined4               local_970
+  -0x96c  ebp-0x968     4  undefined4               local_96c
+  -0x968  ebp-0x964     4  undefined4               local_968
+  -0x964  ebp-0x960     4  undefined4               local_964
+  -0x258  ebp-0x254     1  undefined                local_258
+  -0x254  ebp-0x250     1  undefined                local_254
+  -0x244  ebp-0x240     4  undefined4               local_244
+  -0x240  ebp-0x23c     4  undefined4               local_240
+  -0x23c  ebp-0x238     4  undefined4               local_23c
+  -0x234  ebp-0x230     2  undefined2               local_234
+  -0x232  ebp-0x22e     2  undefined2               local_232
+  -0x230  ebp-0x22c     2  undefined2               local_230
+  -0x22e  ebp-0x22a     2  undefined2               local_22e
+  -0x22c  ebp-0x228     2  undefined2               local_22c
+  -0x22a  ebp-0x226     2  undefined2               local_22a
+  -0x228  ebp-0x224     2  undefined2               local_228
+  -0x226  ebp-0x222     2  undefined2               local_226
+  -0x224  ebp-0x220     2  undefined2               local_224
+  -0x222  ebp-0x21e     2  undefined2               local_222
+  -0x220  ebp-0x21c     2  undefined2               local_220
+  -0x21e  ebp-0x21a     2  undefined2               local_21e
+  -0x21c  ebp-0x218     1  undefined1               local_21c
+  -0x21b  ebp-0x217     1  undefined1               local_21b
+  -0x21a  ebp-0x216     1  undefined1               local_21a
+  -0x219  ebp-0x215     1  undefined1               local_219
+  -0x218  ebp-0x214     1  undefined                local_218
+  -0x210  ebp-0x20c     2  undefined2               local_210
+  -0x204  ebp-0x200     1  undefined                local_204
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x96c  ebp-0x968     4  int                      local_96c
+  -0x968  ebp-0x964     4  int                      local_968
+  -0x964  ebp-0x960     4  undefined4               local_964
+  -0x960  ebp-0x95c  1800  undefined2[900]          auStack_960
+  -0x258  ebp-0x254     4  char[4]                  local_258
+  -0x254  ebp-0x250    16  char[16]                 local_254
+  -0x244  ebp-0x240     4  undefined4               local_244
+  -0x240  ebp-0x23c     4  undefined4               local_240
+  -0x23c  ebp-0x238     4  undefined4               local_23c
+  -0x234  ebp-0x230     2  undefined2               local_234
+  -0x232  ebp-0x22e     2  undefined2               local_232
+  -0x230  ebp-0x22c     2  undefined2               local_230
+  -0x22e  ebp-0x22a     2  undefined2               local_22e
+  -0x22c  ebp-0x228     2  undefined2               local_22c
+  -0x22a  ebp-0x226     2  undefined2               local_22a
+  -0x228  ebp-0x224     2  undefined2               local_228
+  -0x226  ebp-0x222     2  undefined2               local_226
+  -0x224  ebp-0x220     2  undefined2               local_224
+  -0x222  ebp-0x21e     2  undefined2               local_222
+  -0x220  ebp-0x21c     2  undefined2               local_220
+  -0x21e  ebp-0x21a     2  undefined2               local_21e
+  -0x21c  ebp-0x218     1  undefined1               local_21c
+  -0x21b  ebp-0x217     1  undefined1               local_21b
+  -0x21a  ebp-0x216     1  undefined1               local_21a
+  -0x219  ebp-0x215     1  undefined1               local_219
+  -0x218  ebp-0x214     8  char[8]                  local_218
+  -0x210  ebp-0x20c     2  undefined2               local_210
+  -0x20e  ebp-0x20a    10  undefined1[10]           auStack_20e
+  -0x204  ebp-0x200   512  undefined4[128]          local_204

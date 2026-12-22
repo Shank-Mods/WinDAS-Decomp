@@ -1,0 +1,44 @@
+function   FUN_0043fd3e
+entry      0043fd3e   body 334 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined FUN_0043fd3e(int param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x234 (564)
+saved regs esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x234 | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0x23c   local size 0x23c   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              int                        4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x238  ebp-0x234     4  undefined4               local_238
+  -0x234  ebp-0x230     4  undefined4               local_234
+  -0x230  ebp-0x22c     4  undefined4               local_230
+  -0x22c  ebp-0x228     4  undefined4               local_22c
+  -0x228  ebp-0x224     1  undefined                local_228
+  -0x214  ebp-0x210     1  undefined1               local_214
+  -0x213  ebp-0x20f     1  undefined1               local_213
+  -0x212  ebp-0x20e     2  undefined2               local_212
+  -0x210  ebp-0x20c     2  undefined2               local_210
+  -0x20e  ebp-0x20a     1  undefined1               local_20e
+    -0xc    ebp-0x8     4  undefined4               local_c
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x234  ebp-0x230     4  int                      local_234
+  -0x228  ebp-0x224    20  char[20]                 local_228
+  -0x214  ebp-0x210     1  undefined1               local_214
+  -0x213  ebp-0x20f     1  undefined1               local_213
+  -0x212  ebp-0x20e     2  undefined2               local_212
+  -0x210  ebp-0x20c     2  undefined2               local_210
+  -0x20e  ebp-0x20a     1  undefined1               local_20e
+  -0x20d  ebp-0x209   256  undefined1[256]          auStack_20d
+  -0x10d  ebp-0x109   257  undefined1[257]          auStack_10d
+    -0xc    ebp-0x8     4  undefined4               local_c
+    -0x8    ebp-0x4     4  undefined4               local_8

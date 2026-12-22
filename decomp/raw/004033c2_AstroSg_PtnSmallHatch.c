@@ -1,0 +1,107 @@
+// AstroSg_PtnSmallHatch @ 004033c2  block .text  size 621
+
+/* NAMES.md: AstroSg_PtnSmallHatch  [likely] */
+
+void AstroSg_PtnSmallHatch(void)
+
+{
+  int iVar1;
+  undefined4 local_38;
+  undefined4 local_34;
+  char local_30;
+  undefined4 local_2c;
+  undefined4 local_28;
+  int local_24;
+  undefined1 local_20 [12];
+  undefined *local_14;
+  void *local_10;
+  undefined1 *puStack_c;
+  undefined4 local_8;
+  
+  local_8 = 0xffffffff;
+  puStack_c = &LAB_0044a15a;
+  local_10 = ExceptionList;
+  local_24 = 0;
+  ExceptionList = &local_10;
+  CSgCtrl::CSgCtrl(&local_2c);
+  local_8 = 0;
+  local_14 = CSgCtrl::GetSgPatternState();
+  local_38 = 0x10;
+  local_34 = 0x10;
+  switch(*(undefined4 *)(local_14 + 4)) {
+  case 0:
+    local_20[local_24] = 0x5e;
+    local_24 = local_24 + 1;
+    break;
+  case 1:
+    local_20[local_24] = 0x5f;
+    local_24 = local_24 + 1;
+    break;
+  case 2:
+    local_20[local_24] = 0x60;
+    local_24 = local_24 + 1;
+    break;
+  case 3:
+    local_20[local_24] = 0x5e;
+    local_20[local_24 + 1] = 0x5f;
+    local_20[local_24 + 2] = 0x60;
+    local_24 = local_24 + 3;
+    break;
+  case 4:
+    local_20[local_24] = 0x5e;
+    local_20[local_24 + 1] = 0x60;
+    local_24 = local_24 + 2;
+    break;
+  case 5:
+    local_20[local_24] = 0x5e;
+    local_20[local_24 + 1] = 0x5f;
+    local_24 = local_24 + 2;
+    break;
+  case 6:
+    local_20[local_24] = 0x5f;
+    local_20[local_24 + 1] = 0x60;
+    local_24 = local_24 + 2;
+  }
+  local_20[local_24] = 0x51;
+  local_20[local_24 + 1] = 0x55;
+  iVar1 = local_24 + 2;
+  if (*(int *)(local_14 + 8) == 1) {
+    local_20[local_24 + 2] = 0x62;
+    iVar1 = local_24 + 3;
+  }
+  local_24 = iVar1;
+  local_28 = VG_Open();
+  local_30 = (char)local_28;
+  if (local_30 == '\0') {
+    local_28 = VG_SetPtnCrossHatch(0,&local_38);
+    local_28 = VG_ExeBufRAM();
+    local_30 = (char)local_28;
+    if (local_30 == '\0') {
+      local_28 = VG_SetPtnSignOn(local_20,local_24);
+      local_30 = (char)local_28;
+      if (local_30 == '\0') {
+        VG_Close();
+        local_8 = 0xffffffff;
+        CSgCtrl::~CSgCtrl(&local_2c);
+      }
+      else {
+        AfxMessageBox(s_ASTRO_SG_ERROR_00459344,0,0);
+        local_8 = 0xffffffff;
+        CSgCtrl::~CSgCtrl(&local_2c);
+      }
+    }
+    else {
+      AfxMessageBox(s_ASTRO_SG_ERROR_00459334,0,0);
+      local_8 = 0xffffffff;
+      CSgCtrl::~CSgCtrl(&local_2c);
+    }
+  }
+  else {
+    AfxMessageBox(s_ASTRO_SG_ERROR_00459324,0,0);
+    local_8 = 0xffffffff;
+    CSgCtrl::~CSgCtrl(&local_2c);
+  }
+  ExceptionList = local_10;
+  return;
+}
+

@@ -1,0 +1,55 @@
+# chs: file	stdFile	name	sgWait	timCount	presetRegs(5, hex)	failure0reg(hex)	nItems
+# std: file	busFile	count	block0name	block0n	block0block
+chs	19N3P.chs	19N3P.std	19N3P	5	8	0501,0502,0503,0504,0505	02fc	35
+chs	19VC.chs	19VC.std	19VC	5	8	0900,0901,0902,0903,0904	0db8	33
+chs	AiVt.chs	AiVt.std	AiVt	12	0	1404,1402,1403,1400,1401	0d3a	8
+chs	CR1.chs	CR1.std	CR1	12	8	0900,0901,0902,0903,0904	1001	25
+chs	CRV.chs	CRV.std	CRV	10	8	0900,0901,0902,0903,0904	1001	25
+chs	D1.chs	D1.std	D1	5	8	0400,0401,0402,0403,0404	02a2	38
+chs	D1Q.chs	D1Q.std	D1	5	8	0400,0401,0402,0403,0404	02a2	38
+chs	D98.chs	D98.std	D98	5	8	0500,0501,0502,0503,0504	02a2	36
+chs	D99.chs	D99.std	D99	5	8	0400,0401,0402,0403,0404	02a2	38
+chs	D99O.chs	D99O.std	D99	5	8	0400,0401,0402,0403,0404	02a2	38
+chs	EL1.chs	EL1.std	EL1	12	0	0904,0902,0903,0900,0901	0d3a	13
+chs	F99.chs	F99.std	F99	5	8	0500,0501,0502,0503,0504	02a2	36
+chs	G1.chs	G1.std	G1	23	8	0500,0501,0502,0503,0504	02f1	35
+chs	G1W.chs	G1W.std	G1W	31	8	0500,0501,0502,0503,0504	02f1	35
+chs	LCD.chs	LCD.std	LCD	23	0	0500,0501,0502,0503,0504	02fc	25
+chs	LCDTV.chs	LCDTV.std	LCDTV	12	0	0904,0902,0903,0900,0901	0d3a	17
+chs	M1.chs	M1.std	M1	12	8	0900,0901,0902,0903,0904	1001	33
+chs	M1_Box.chs	M1_Box.std	M1_Box	0	0	0000,0000,0000,0000,0000	0000	6
+chs	N3.chs	N3.std	N3	5	8	0501,0502,0503,0504,0505	02fc	36
+chs	N3C.chs	N3C.std	N3	5	8	0501,0502,0503,0504,0505	02fc	36
+chs	N3P.chs	N3P.std	N3P	5	8	0501,0502,0503,0504,0505	02fc	35
+chs	N3S.chs	N3.std	N3	5	8	0501,0502,0503,0504,0505	02fc	36
+chs	SLM1.chs	SLM1.std	SLM1	12	0	0900,0901,0902,0903,0904	0d01	15
+chs	ST21.chs	ST21.std	ST21	5	0	0500,0501,0502,0503,0504	02fd	26
+chs	V3.chs	V3.std	V3	5	8	0400,0401,0402,0403,0404	02a2	39
+chs	VC.chs	VC.std	VC	5	8	0900,0901,0902,0903,0904	0db8	33
+chs	nt1.chs	nt1.std	nt1	0	8	0000,0000,0000,0000,0000	0000	19
+std	19N3P.std	19N3P.bus	6	REG	255	2
+std	19VC.std	19VC.ec2	5	Fact Free	4	7
+std	AiVt.std	AiVt.ec2	18	Factry_Free	4	7
+std	CR1.std	CR1.ec2	12	Fact Free	4	7
+std	CRV.std	CRV.ec2	12	Fact Free	4	7
+std	D1.std	D1.bus	5	REG	187	2
+std	D1Q.std	D1Q.bus	5	REG	194	2
+std	D98.std	D98.bus	7	REG	253	2
+std	D99.std	D99.bus	5	REG	205	2
+std	D99O.std	D99.bus	5	REG	204	2
+std	EL1.std	EL1.ec2	20	Factry_Free	4	7
+std	F99.std	F99.bus	7	REG	253	2
+std	G1.std	G1.bus	7	REG	254	2
+std	G1W.std	G1W.bus	13	REG	254	2
+std	LCD.std	LCD.bus	3	REG	254	2
+std	LCDTV.std	LCDTV.ec2	18	Factry_Free	4	7
+std	M1.std	M1.ec2	13	Fact Free	4	7
+std	M1_Box.std	M1_Box.ec2	8	Reg_8_1	173	4
+std	N3.std	N3.bus	6	REG	255	2
+std	N3C.std	N3.bus	5	REG	255	2
+std	N3P.std	N3P.bus	6	REG	255	2
+std	SLM1.std	SLM1.ec2	3	Fact Free	4	7
+std	ST21.std	ST21.bus	15	REG	255	2
+std	V3.std	V3.bus	6	REG	212	2
+std	VC.std	VC.ec2	5	Fact Free	4	7
+std	nt1.std	NT1.bus	1	REG	53	2

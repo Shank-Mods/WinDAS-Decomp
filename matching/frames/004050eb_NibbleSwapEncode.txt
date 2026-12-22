@@ -1,0 +1,37 @@
+function   NibbleSwapEncode
+entry      004050eb   body 225 bytes
+ghidra cc  __stdcall   purge 8   ret imm: 8
+signature  undefined NibbleSwapEncode(char * param_1, short param_2)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0x118 (280)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0x118
+
+[ghidra stack frame]
+frame size 0x126   local size 0x120   param size 0x6   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              char *                     4  Stack[0x4]:4
+  1  param_2              short                      2  Stack[0x8]:2
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x11c  ebp-0x118     4  undefined4               local_11c
+  -0x118  ebp-0x114     1  undefined1               local_118
+  -0x114  ebp-0x110     1  undefined1               local_114
+  -0x110  ebp-0x10c     1  undefined1               local_110
+  -0x10c  ebp-0x108     2  undefined2               local_10c
+  -0x108  ebp-0x104     1  undefined                local_108
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  char *                   param_1  (param)
+     0x8    ebp+0xc     2  short                    param_2  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  char *                   param_1  (param)
+     0x8    ebp+0xc     2  short                    param_2  (param)
+  -0x8108  ebp-0x8104  32740  byte[32740]              abStackY_8108
+  -0x10c  ebp-0x108     2  short                    local_10c
+  -0x108  ebp-0x104   256  byte[256]                local_108
+    -0x8    ebp-0x4     4  char *                   local_8

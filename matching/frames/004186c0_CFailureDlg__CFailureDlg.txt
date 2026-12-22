@@ -1,0 +1,54 @@
+function   CFailureDlg::CFailureDlg
+entry      004186c0   body 522 bytes
+ghidra cc  __thiscall   purge 4   ret imm: 4
+signature  CDialog * CFailureDlg(CFailureDlg * this, CWnd * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044beef   data 00454a68 (FuncInfo)
+sub esp    0x4c (76)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44beef | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x4c
+
+[ghidra stack frame]
+frame size 0x64   local size 0x60   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CFailureDlg *              4  ECX:4 (auto)
+  1  param_1              CWnd *                     4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x5c   ebp-0x58     4  undefined4               local_5c
+   -0x58   ebp-0x54     4  undefined4               local_58
+   -0x54   ebp-0x50     4  undefined4               local_54
+   -0x50   ebp-0x4c     4  undefined4               local_50
+   -0x4c   ebp-0x48     4  undefined4               local_4c
+   -0x48   ebp-0x44     4  undefined4               local_48
+   -0x44   ebp-0x40     4  undefined4               local_44
+   -0x40   ebp-0x3c     4  undefined4               local_40
+   -0x3c   ebp-0x38     4  undefined4               local_3c
+   -0x38   ebp-0x34     4  undefined4               local_38
+   -0x34   ebp-0x30     4  undefined4               local_34
+   -0x30   ebp-0x2c     4  undefined4               local_30
+   -0x2c   ebp-0x28     4  undefined4               local_2c
+   -0x28   ebp-0x24     4  undefined4               local_28
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x20   ebp-0x1c     4  undefined4               local_20
+   -0x1c   ebp-0x18     4  undefined4               local_1c
+   -0x18   ebp-0x14     4  undefined4               local_18
+   -0x14   ebp-0x10     4  undefined4               local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  CWnd *                   param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  CWnd *                   param_1  (param)
+   -0x5c   ebp-0x58     4  undefined4               local_5c
+   -0x58   ebp-0x54     4  undefined4               local_58
+   -0x54   ebp-0x50     4  undefined4               local_54
+   -0x50   ebp-0x4c     4  undefined4               local_50
+   -0x4c   ebp-0x48     4  undefined4               local_4c
+   -0x48   ebp-0x44     4  undefined4               local_48
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

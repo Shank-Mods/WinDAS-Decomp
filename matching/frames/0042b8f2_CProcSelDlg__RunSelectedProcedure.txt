@@ -1,0 +1,211 @@
+function   CProcSelDlg::RunSelectedProcedure
+entry      0042b8f2   body 6309 bytes
+ghidra cc  __stdcall   purge 0   ret imm: 0
+signature  undefined RunSelectedProcedure(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044d35a   data 00456200 (FuncInfo)
+sub esp    0x8750 (34640)   via __alloca_probe
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44d35a | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | MOV EAX,0x8750 | CALL 0x00449db0
+
+[ghidra stack frame]
+frame size 0x8764   local size 0x8764   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x8760  ebp-0x875c     4  undefined4               local_8760
+  -0x875c  ebp-0x8758     4  undefined4               local_875c
+  -0x8758  ebp-0x8754     4  undefined4               local_8758
+  -0x8754  ebp-0x8750     4  undefined4               local_8754
+  -0x8750  ebp-0x874c     4  undefined4               local_8750
+  -0x874c  ebp-0x8748     4  undefined4               local_874c
+  -0x8748  ebp-0x8744     4  undefined4               local_8748
+  -0x8744  ebp-0x8740     4  undefined4               local_8744
+  -0x8740  ebp-0x873c     4  undefined4               local_8740
+  -0x873c  ebp-0x8738     4  undefined4               local_873c
+  -0x8738  ebp-0x8734     4  undefined4               local_8738
+  -0x8734  ebp-0x8730     4  undefined4               local_8734
+  -0x8730  ebp-0x872c     4  undefined4               local_8730
+  -0x872c  ebp-0x8728     4  undefined4               local_872c
+  -0x8728  ebp-0x8724     4  undefined4               local_8728
+  -0x8724  ebp-0x8720     4  undefined4               local_8724
+  -0x8720  ebp-0x871c     4  undefined4               local_8720
+  -0x871c  ebp-0x8718     4  undefined4               local_871c
+  -0x8718  ebp-0x8714     4  undefined4               local_8718
+  -0x8714  ebp-0x8710     4  undefined4               local_8714
+  -0x8710  ebp-0x870c     4  undefined4               local_8710
+  -0x870c  ebp-0x8708     4  undefined4               local_870c
+  -0x8708  ebp-0x8704     4  undefined4               local_8708
+  -0x8704  ebp-0x8700     4  undefined4               local_8704
+  -0x8700  ebp-0x86fc     4  undefined4               local_8700
+  -0x86fc  ebp-0x86f8     4  undefined4               local_86fc
+  -0x86f8  ebp-0x86f4     4  undefined4               local_86f8
+  -0x86f4  ebp-0x86f0     4  undefined4               local_86f4
+  -0x86f0  ebp-0x86ec     4  undefined4               local_86f0
+  -0x86ec  ebp-0x86e8     4  undefined4               local_86ec
+  -0x86e8  ebp-0x86e4     4  undefined4               local_86e8
+  -0x86e4  ebp-0x86e0     4  undefined4               local_86e4
+  -0x86e0  ebp-0x86dc     4  undefined4               local_86e0
+  -0x86dc  ebp-0x86d8     4  undefined4               local_86dc
+  -0x86d8  ebp-0x86d4     4  undefined4               local_86d8
+  -0x86d4  ebp-0x86d0     4  undefined4               local_86d4
+  -0x86d0  ebp-0x86cc     4  undefined4               local_86d0
+  -0x86cc  ebp-0x86c8     4  undefined4               local_86cc
+  -0x86c8  ebp-0x86c4     4  undefined4               local_86c8
+  -0x86c4  ebp-0x86c0     4  undefined4               local_86c4
+  -0x86c0  ebp-0x86bc     4  undefined4               local_86c0
+  -0x86bc  ebp-0x86b8     4  undefined4               local_86bc
+  -0x86b8  ebp-0x86b4     4  undefined4               local_86b8
+  -0x86b4  ebp-0x86b0     4  undefined4               local_86b4
+  -0x86b0  ebp-0x86ac     4  undefined4               local_86b0
+  -0x86ac  ebp-0x86a8     4  undefined4               local_86ac
+  -0x86a8  ebp-0x86a4     4  undefined4               local_86a8
+  -0x86a4  ebp-0x86a0     4  undefined4               local_86a4
+  -0x86a0  ebp-0x869c     4  undefined4               local_86a0
+  -0x869c  ebp-0x8698     4  undefined4               local_869c
+  -0x8698  ebp-0x8694     4  undefined4               local_8698
+  -0x8694  ebp-0x8690     4  undefined4               local_8694
+  -0x8690  ebp-0x868c     4  undefined4               local_8690
+  -0x868c  ebp-0x8688     4  undefined4               local_868c
+  -0x8688  ebp-0x8684     4  undefined4               local_8688
+  -0x8684  ebp-0x8680     4  undefined4               local_8684
+  -0x8680  ebp-0x867c     4  undefined4               local_8680
+  -0x867c  ebp-0x8678     4  undefined4               local_867c
+  -0x8678  ebp-0x8674     4  undefined4               local_8678
+  -0x8674  ebp-0x8670     4  undefined4               local_8674
+  -0x8670  ebp-0x866c     4  undefined4               local_8670
+  -0x866c  ebp-0x8668     4  undefined4               local_866c
+  -0x8668  ebp-0x8664     4  undefined4               local_8668
+  -0x8664  ebp-0x8660     4  undefined4               local_8664
+  -0x8660  ebp-0x865c     4  undefined4               local_8660
+  -0x865c  ebp-0x8658     4  undefined4               local_865c
+  -0x8658  ebp-0x8654     4  undefined4               local_8658
+  -0x8654  ebp-0x8650     4  undefined4               local_8654
+  -0x8650  ebp-0x864c     4  undefined4               local_8650
+  -0x864c  ebp-0x8648     4  undefined4               local_864c
+  -0x8648  ebp-0x8644     4  undefined4               local_8648
+  -0x8644  ebp-0x8640     4  undefined4               local_8644
+  -0x8640  ebp-0x863c     4  undefined4               local_8640
+  -0x863c  ebp-0x8638     4  undefined4               local_863c
+  -0x8638  ebp-0x8634     4  undefined4               local_8638
+  -0x8634  ebp-0x8630     4  undefined4               local_8634
+  -0x8630  ebp-0x862c     1  undefined                local_8630
+  -0x862c  ebp-0x8628     1  undefined                local_862c
+  -0x8628  ebp-0x8624     4  undefined4               local_8628
+  -0x8624  ebp-0x8620     1  undefined                local_8624
+  -0x8620  ebp-0x861c     1  undefined                local_8620
+  -0x861c  ebp-0x8618     1  undefined                local_861c
+  -0x8618  ebp-0x8614     1  undefined                local_8618
+  -0x8614  ebp-0x8610     1  undefined                local_8614
+  -0x8610  ebp-0x860c     4  undefined4               local_8610
+  -0x860c  ebp-0x8608     1  undefined                local_860c
+  -0x8608  ebp-0x8604     1  undefined                local_8608
+  -0x8604  ebp-0x8600     1  undefined                local_8604
+  -0x8600  ebp-0x85fc     1  undefined                local_8600
+  -0x85fc  ebp-0x85f8     1  undefined                local_85fc
+  -0x85f8  ebp-0x85f4     1  undefined                local_85f8
+  -0x85f4  ebp-0x85f0     1  undefined                local_85f4
+  -0x85f0  ebp-0x85ec     1  undefined                local_85f0
+  -0x85ec  ebp-0x85e8     4  undefined4               local_85ec
+  -0x85e8  ebp-0x85e4     1  undefined                local_85e8
+  -0x85e4  ebp-0x85e0     1  undefined                local_85e4
+  -0x85e0  ebp-0x85dc     1  undefined                local_85e0
+  -0x85dc  ebp-0x85d8     1  undefined                local_85dc
+  -0x85d8  ebp-0x85d4     1  undefined                local_85d8
+  -0x85d4  ebp-0x85d0     4  undefined4               local_85d4
+  -0x85d0  ebp-0x85cc     1  undefined                local_85d0
+  -0x85cc  ebp-0x85c8     1  undefined                local_85cc
+  -0x85c8  ebp-0x85c4     1  undefined                local_85c8
+  -0x85c4  ebp-0x85c0     1  undefined                local_85c4
+  -0x85c0  ebp-0x85bc     1  undefined                local_85c0
+  -0x85bc  ebp-0x85b8     1  undefined                local_85bc
+  -0x85b8  ebp-0x85b4     1  undefined                local_85b8
+  -0x85b4  ebp-0x85b0     1  undefined                local_85b4
+  -0x85b0  ebp-0x85ac     1  undefined                local_85b0
+  -0x85ac  ebp-0x85a8     1  undefined                local_85ac
+  -0x85a8  ebp-0x85a4     1  undefined                local_85a8
+  -0x85a4  ebp-0x85a0     1  undefined                local_85a4
+  -0x85a0  ebp-0x859c     1  undefined                local_85a0
+  -0x859c  ebp-0x8598     1  undefined                local_859c
+  -0x8598  ebp-0x8594     1  undefined                local_8598
+  -0x8594  ebp-0x8590     1  undefined                local_8594
+  -0x8590  ebp-0x858c     1  undefined                local_8590
+  -0x858c  ebp-0x8588     2  undefined2               local_858c
+  -0x8588  ebp-0x8584     2  undefined2               local_8588
+  -0x8584  ebp-0x8580     1  undefined                local_8584
+  -0x8574  ebp-0x8570     1  undefined                local_8574
+  -0x8570  ebp-0x856c     4  undefined4               local_8570
+  -0x856c  ebp-0x8568     4  undefined4               local_856c
+  -0x8568  ebp-0x8564     1  undefined                local_8568
+  -0x8564  ebp-0x8560     1  undefined                local_8564
+  -0x855c  ebp-0x8558     4  undefined4               local_855c
+  -0x8558  ebp-0x8554     1  undefined                local_8558
+   -0xa8   ebp-0xa4     1  undefined                local_a8
+   -0x9c   ebp-0x98     1  undefined                local_9c
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+  -0x8630  ebp-0x862c     4  CString[4]               local_8630
+  -0x862c  ebp-0x8628     4  CString[4]               local_862c
+  -0x8628  ebp-0x8624     4  uint                     local_8628
+  -0x8624  ebp-0x8620     4  CString[4]               local_8624
+  -0x8620  ebp-0x861c     4  CString[4]               local_8620
+  -0x861c  ebp-0x8618     4  CString[4]               local_861c
+  -0x8618  ebp-0x8614     4  CString[4]               local_8618
+  -0x8614  ebp-0x8610     4  CString[4]               local_8614
+  -0x8610  ebp-0x860c     4  uint                     local_8610
+  -0x860c  ebp-0x8608     4  CString[4]               local_860c
+  -0x8608  ebp-0x8604     4  CString[4]               local_8608
+  -0x8604  ebp-0x8600     4  CString[4]               local_8604
+  -0x8600  ebp-0x85fc     4  CString[4]               local_8600
+  -0x85fc  ebp-0x85f8     4  CString[4]               local_85fc
+  -0x85f8  ebp-0x85f4     4  CString[4]               local_85f8
+  -0x85f4  ebp-0x85f0     4  CString[4]               local_85f4
+  -0x85f0  ebp-0x85ec     4  CString[4]               local_85f0
+  -0x85ec  ebp-0x85e8     4  uint                     local_85ec
+  -0x85e8  ebp-0x85e4     4  CString[4]               local_85e8
+  -0x85e4  ebp-0x85e0     4  CString[4]               local_85e4
+  -0x85e0  ebp-0x85dc     4  CString[4]               local_85e0
+  -0x85dc  ebp-0x85d8     4  CString[4]               local_85dc
+  -0x85d8  ebp-0x85d4     4  CString[4]               local_85d8
+  -0x85d4  ebp-0x85d0     4  uint                     local_85d4
+  -0x85d0  ebp-0x85cc     4  CString[4]               local_85d0
+  -0x85cc  ebp-0x85c8     4  CString[4]               local_85cc
+  -0x85c8  ebp-0x85c4     4  CString[4]               local_85c8
+  -0x85c4  ebp-0x85c0     4  CString[4]               local_85c4
+  -0x85c0  ebp-0x85bc     4  CString[4]               local_85c0
+  -0x85bc  ebp-0x85b8     4  CString[4]               local_85bc
+  -0x85b8  ebp-0x85b4     4  CString[4]               local_85b8
+  -0x85b4  ebp-0x85b0     4  CString[4]               local_85b4
+  -0x85b0  ebp-0x85ac     4  CString[4]               local_85b0
+  -0x85ac  ebp-0x85a8     4  CString[4]               local_85ac
+  -0x85a8  ebp-0x85a4     4  CString[4]               local_85a8
+  -0x85a4  ebp-0x85a0     4  CString[4]               local_85a4
+  -0x85a0  ebp-0x859c     4  CString[4]               local_85a0
+  -0x859c  ebp-0x8598     4  CString[4]               local_859c
+  -0x8598  ebp-0x8594     4  CString[4]               local_8598
+  -0x8594  ebp-0x8590     4  CString[4]               local_8594
+  -0x8590  ebp-0x858c     4  CString[4]               local_8590
+  -0x858c  ebp-0x8588     2  short                    local_858c
+  -0x8588  ebp-0x8584     2  short                    local_8588
+  -0x8584  ebp-0x8580    16  CFile[16]                local_8584
+  -0x8574  ebp-0x8570     4  CString[4]               local_8574
+  -0x8570  ebp-0x856c     4  int                      local_8570
+  -0x856c  ebp-0x8568     4  int                      local_856c
+  -0x8568  ebp-0x8564     4  CString[4]               local_8568
+  -0x8564  ebp-0x8560     8  undefined4[2]            local_8564
+  -0x855c  ebp-0x8558     4  CString *                local_855c
+  -0x8558  ebp-0x8554  33968  CStepDlg[33968]          local_8558
+   -0xa8   ebp-0xa4    12  undefined1[12]           local_a8
+   -0x9c   ebp-0x98   108  CString[108]             local_9c
+   -0x30   ebp-0x2c     4  undefined4               uStackY_30
+   -0x24   ebp-0x20     4  uint                     uVar8
+   -0x20   ebp-0x1c     4  uchar *                  puVar9
+   -0x10    ebp-0xc     4  undefined4               local_10
+   -0x10    ebp-0xc     1  undefined1               uVar10
+    -0xd    ebp-0x9     9  undefined1[9]            auStack_d

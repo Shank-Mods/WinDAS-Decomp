@@ -1,0 +1,23 @@
+function   FUN_00409823
+entry      00409823   body 51 bytes
+ghidra cc  __stdcall   purge 0   ret imm: 0
+signature  undefined FUN_00409823(void)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0xc (12)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0xc
+
+[ghidra stack frame]
+frame size 0x14   local size 0x14   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0xc    ebp-0x8     4  undefined4               local_c
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)

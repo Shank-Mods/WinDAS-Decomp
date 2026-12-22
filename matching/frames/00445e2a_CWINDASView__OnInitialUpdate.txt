@@ -1,0 +1,61 @@
+function   CWINDASView::OnInitialUpdate
+entry      00445e2a   body 727 bytes
+ghidra cc  __fastcall   purge 0   ret imm: 0
+signature  undefined OnInitialUpdate(CFormView * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044e50b   data 00457750 (FuncInfo)
+sub esp    0x50 (80)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44e50b | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x50
+
+[ghidra stack frame]
+frame size 0x64   local size 0x64   param size 0x0   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  param_1              CFormView *                4  ECX:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0x60   ebp-0x5c     4  undefined4               local_60
+   -0x5c   ebp-0x58     4  undefined4               local_5c
+   -0x58   ebp-0x54     2  undefined2               local_58
+   -0x54   ebp-0x50     2  undefined2               local_54
+   -0x50   ebp-0x4c     2  undefined2               local_50
+   -0x4c   ebp-0x48     4  undefined4               local_4c
+   -0x48   ebp-0x44     2  undefined2               local_48
+   -0x44   ebp-0x40     4  undefined4               local_44
+   -0x40   ebp-0x3c     4  undefined4               local_40
+   -0x3c   ebp-0x38     4  undefined4               local_3c
+   -0x38   ebp-0x34     2  undefined2               local_38
+   -0x34   ebp-0x30     2  undefined2               local_34
+   -0x30   ebp-0x2c     4  undefined4               local_30
+   -0x2c   ebp-0x28     1  undefined                local_2c
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x20   ebp-0x1c     2  undefined2               local_20
+   -0x1c   ebp-0x18     4  undefined4               local_1c
+   -0x18   ebp-0x14     1  undefined                local_18
+   -0x14   ebp-0x10     2  undefined2               local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+   -0x68   ebp-0x64     4  int                      iVar11
+   -0x68   ebp-0x64     4  int                      iVar10
+   -0x64   ebp-0x60     4  undefined4               uVar12
+   -0x48   ebp-0x44     2  short                    local_48
+   -0x44   ebp-0x40     4  uint                     local_44
+   -0x40   ebp-0x3c     4  undefined4               local_40
+   -0x3c   ebp-0x38     4  int                      local_3c
+   -0x38   ebp-0x34     2  short                    local_38
+   -0x34   ebp-0x30     2  short                    local_34
+   -0x30   ebp-0x2c     4  int                      local_30
+   -0x2c   ebp-0x28     8  CGlobals[8]              local_2c
+   -0x24   ebp-0x20     4  undefined4               local_24
+   -0x20   ebp-0x1c     2  short                    local_20
+   -0x1c   ebp-0x18     4  undefined4               local_1c
+   -0x18   ebp-0x14     4  CString[4]               local_18
+   -0x14   ebp-0x10     2  short                    local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  undefined4               local_8

@@ -1,0 +1,24 @@
+// SetFileName @ 0040bd93  block .text  size 94
+
+/* NAMES.md: CEcsMonitor::SetFileName  [guess] */
+
+void __thiscall CEcsMonitor::SetFileName(int param_1,CString param_2)
+
+{
+  CString aCStack_1d [13];
+  void *local_10;
+  undefined1 *puStack_c;
+  undefined4 local_8;
+  
+  puStack_c = &LAB_0044acff;
+  local_10 = ExceptionList;
+  local_8 = 0;
+  ExceptionList = &local_10;
+  CString::CString(aCStack_1d + -3,&param_2);
+  CEcsBus::SetFileName(param_1,SUB41(param_1,0));
+  local_8 = 0xffffffff;
+  CString::~CString(&param_2);
+  ExceptionList = local_10;
+  return;
+}
+

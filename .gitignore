@@ -1,0 +1,26 @@
+# Sony proprietary input: never commit
+original/
+# Ghidra project database (regenerated)
+ghidra/project/
+*.rep/
+*.gpr
+*.lock*
+__pycache__/
+ghidra/headless.log
+build/
+# Regenerable matching targets (derived from the original exe)
+matching/targets/
+matching/original.res
+matching/src/obj/
+stubs/build32/
+stubs/build64/
+*.obj
+*.exe
+*.pch
+*.idb
+*.pdb
+*.ilk
+# Generated from the user's own windas.exe by tools/make_rc.py (Sony resources: never commit)
+src/ui/windas.rc
+src/ui/res/*.ico
+src/ui/res/*.bmp

@@ -1,0 +1,64 @@
+function   FUN_00415560
+entry      00415560   body 130 bytes
+ghidra cc  __thiscall   purge 56   ret imm: 56
+signature  undefined FUN_00415560(void * this, int param_1, int param_2, int param_3, int param_4, int param_5, uint param_6, uint param_7, uint param_8, uint param_9, uint param_10, uint param_11, uint param_12, uint param_13, LPCSTR param_14)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    -   push ecx x1 (4-byte local slots)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH ECX
+
+[ghidra stack frame]
+frame size 0x44   local size 0xc   param size 0x38   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 void *                     4  ECX:4 (auto)
+  1  param_1              int                        4  Stack[0x4]:4
+  2  param_2              int                        4  Stack[0x8]:4
+  3  param_3              int                        4  Stack[0xc]:4
+  4  param_4              int                        4  Stack[0x10]:4
+  5  param_5              int                        4  Stack[0x14]:4
+  6  param_6              uint                       4  Stack[0x18]:4
+  7  param_7              uint                       4  Stack[0x1c]:4
+  8  param_8              uint                       4  Stack[0x20]:4
+  9  param_9              uint                       4  Stack[0x24]:4
+  10  param_10             uint                       4  Stack[0x28]:4
+  11  param_11             uint                       4  Stack[0x2c]:4
+  12  param_12             uint                       4  Stack[0x30]:4
+  13  param_13             uint                       4  Stack[0x34]:4
+  14  param_14             LPCSTR                     4  Stack[0x38]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  int                      param_1  (param)
+     0x8    ebp+0xc     4  int                      param_2  (param)
+     0xc   ebp+0x10     4  int                      param_3  (param)
+    0x10   ebp+0x14     4  int                      param_4  (param)
+    0x14   ebp+0x18     4  int                      param_5  (param)
+    0x18   ebp+0x1c     4  uint                     param_6  (param)
+    0x1c   ebp+0x20     4  uint                     param_7  (param)
+    0x20   ebp+0x24     4  uint                     param_8  (param)
+    0x24   ebp+0x28     4  uint                     param_9  (param)
+    0x28   ebp+0x2c     4  uint                     param_10  (param)
+    0x2c   ebp+0x30     4  uint                     param_11  (param)
+    0x30   ebp+0x34     4  uint                     param_12  (param)
+    0x34   ebp+0x38     4  uint                     param_13  (param)
+    0x38   ebp+0x3c     4  LPCSTR                   param_14  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  int                      param_1  (param)
+     0x8    ebp+0xc     4  int                      param_2  (param)
+     0xc   ebp+0x10     4  int                      param_3  (param)
+    0x10   ebp+0x14     4  int                      param_4  (param)
+    0x14   ebp+0x18     4  int                      param_5  (param)
+    0x18   ebp+0x1c     4  uint                     param_6  (param)
+    0x1c   ebp+0x20     4  uint                     param_7  (param)
+    0x20   ebp+0x24     4  uint                     param_8  (param)
+    0x24   ebp+0x28     4  uint                     param_9  (param)
+    0x28   ebp+0x2c     4  uint                     param_10  (param)
+    0x2c   ebp+0x30     4  uint                     param_11  (param)
+    0x30   ebp+0x34     4  uint                     param_12  (param)
+    0x34   ebp+0x38     4  uint                     param_13  (param)
+    0x38   ebp+0x3c     4  LPCSTR                   param_14  (param)

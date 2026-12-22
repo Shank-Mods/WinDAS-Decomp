@@ -1,0 +1,69 @@
+function   CAboutDlg::PreTranslateMessage
+entry      0044459e   body 1579 bytes
+ghidra cc  __thiscall   purge 4   ret imm: 4
+signature  int PreTranslateMessage(CAboutDlg * this, tagMSG * param_1)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         cxx   handler 0044e268   data 00457478 (FuncInfo)
+sub esp    0x1a8 (424)
+saved regs -  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | PUSH -0x1 | PUSH 0x44e268 | MOV EAX,FS:[0x0] | PUSH EAX | MOV dword ptr FS:[0x0],ESP | SUB ESP,0x1a8
+
+[ghidra stack frame]
+frame size 0x1c0   local size 0x1bc   param size 0x4   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CAboutDlg *                4  ECX:4 (auto)
+  1  param_1              tagMSG *                   4  Stack[0x4]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+  -0x1b8  ebp-0x1b4     4  undefined4               local_1b8
+  -0x1b4  ebp-0x1b0     4  undefined4               local_1b4
+  -0x1b0  ebp-0x1ac     4  undefined4               local_1b0
+  -0x1ac  ebp-0x1a8     4  undefined4               local_1ac
+  -0x1a8  ebp-0x1a4     4  undefined4               local_1a8
+  -0x1a4  ebp-0x1a0     1  undefined                local_1a4
+  -0x19c  ebp-0x198     4  undefined4               local_19c
+  -0x198  ebp-0x194     4  undefined4               local_198
+  -0x194  ebp-0x190     4  undefined4               local_194
+  -0x190  ebp-0x18c     4  undefined4               local_190
+  -0x18c  ebp-0x188     4  undefined4               local_18c
+  -0x188  ebp-0x184     1  undefined                local_188
+  -0x128  ebp-0x124     2  undefined2               local_128
+   -0xe4   ebp-0xe0     4  undefined4               local_e4
+   -0xe0   ebp-0xdc     4  undefined4               local_e0
+   -0xdc   ebp-0xd8     4  undefined4               local_dc
+   -0xd8   ebp-0xd4     4  undefined4               local_d8
+   -0xd4   ebp-0xd0     4  undefined4               local_d4
+   -0xd0   ebp-0xcc     4  undefined4               local_d0
+   -0xcc   ebp-0xc8     4  undefined4               local_cc
+   -0xc8   ebp-0xc4     4  undefined4               local_c8
+   -0xc4   ebp-0xc0     4  undefined4               local_c4
+   -0xc0   ebp-0xbc     1  undefined                local_c0
+   -0xbc   ebp-0xb8     4  undefined4               local_bc
+   -0xb8   ebp-0xb4     1  undefined                local_b8
+   -0x58   ebp-0x54     4  undefined4               local_58
+   -0x14   ebp-0x10     4  undefined4               local_14
+   -0x10    ebp-0xc     4  undefined4               local_10
+    -0x8    ebp-0x4     4  undefined4               local_8
+     0x4    ebp+0x8     4  tagMSG *                 param_1  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  tagMSG *                 param_1  (param)
+  -0x1a4  ebp-0x1a0     8  undefined4[2]            local_1a4
+  -0x19c  ebp-0x198     4  uint                     local_19c
+  -0x198  ebp-0x194    16  tagRECT                  local_198
+  -0x188  ebp-0x184    96  CPasswordDlg[96]         local_188
+  -0x128  ebp-0x124     2  short                    local_128
+   -0xe4   ebp-0xe0     4  int                      local_e4
+   -0xe0   ebp-0xdc    16  tagRECT                  local_e0
+   -0xd0   ebp-0xcc    16  tagRECT                  local_d0
+   -0xc0   ebp-0xbc     4  CString[4]               local_c0
+   -0xbc   ebp-0xb8     4  uint                     local_bc
+   -0xb8   ebp-0xb4    96  CEtiDlg[96]              local_b8
+   -0x58   ebp-0x54     4  float                    local_58
+   -0x14   ebp-0x10     4  float                    local_14
+   -0x10    ebp-0xc     4  void *                   local_10
+    -0xc    ebp-0x8     4  undefined1 *             puStack_c
+    -0x8    ebp-0x4     4  int                      local_8

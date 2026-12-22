@@ -1,0 +1,55 @@
+function   CEcsDevice::ReadRegDirectH
+entry      0040bc39   body 321 bytes
+ghidra cc  __thiscall   purge 12   ret imm: 12
+signature  int ReadRegDirectH(CEcsDevice * this, uint param_1, uint * param_2, uint param_3)
+
+[prologue]  (from the instructions at the entry point)
+frame kind ebp
+eh         none
+sub esp    0xbc (188)
+saved regs esi edi  (push order)
+prologue   PUSH EBP | MOV EBP,ESP | SUB ESP,0xbc | PUSH ESI | PUSH EDI
+
+[ghidra stack frame]
+frame size 0xd0   local size 0xc4   param size 0xc   param offset 4   return addr offset 0
+
+[parameters]  ordinal  name  type  size  storage
+  0  this                 CEcsDevice *               4  ECX:4 (auto)
+  1  param_1              uint                       4  Stack[0x4]:4
+  2  param_2              uint *                     4  Stack[0x8]:4
+  3  param_3              uint                       4  Stack[0xc]:4
+
+[stack variables]  ghidra_off  ebp_off  size  type  name   (listing stack frame, exact instruction offsets)
+   -0xc0   ebp-0xbc     4  undefined4               local_c0
+   -0xbc   ebp-0xb8     1  undefined                local_bc
+   -0x9c   ebp-0x98     1  undefined                local_9c
+   -0x7c   ebp-0x78     1  undefined                local_7c
+   -0x58   ebp-0x54     4  undefined4               local_58
+   -0x54   ebp-0x50     4  undefined4               local_54
+   -0x50   ebp-0x4c     1  undefined                local_50
+   -0x37   ebp-0x33     1  undefined1               local_37
+   -0x2c   ebp-0x28     4  undefined4               local_2c
+   -0x28   ebp-0x24     4  undefined4               local_28
+   -0x24   ebp-0x20     1  undefined                local_24
+   -0x14   ebp-0x10     4  undefined4               local_14
+    -0xe    ebp-0xa     1  undefined1               local_e
+     0x4    ebp+0x8     4  uint                     param_1  (param)
+     0x8    ebp+0xc     4  uint *                   param_2  (param)
+     0xc   ebp+0x10     4  uint                     param_3  (param)
+
+[decompiler stack symbols]  ghidra_off  ebp_off  size  type  name   (decompiler's view: merged/typed, may differ)
+     0x4    ebp+0x8     4  uint                     param_1  (param)
+     0x8    ebp+0xc     4  uint *                   param_2  (param)
+     0xc   ebp+0x10     4  uint                     param_3  (param)
+   -0xbc   ebp-0xb8    32  undefined4[8]            local_bc
+   -0x9c   ebp-0x98    32  undefined4[8]            local_9c
+   -0x7c   ebp-0x78    36  undefined4[9]            local_7c
+   -0x58   ebp-0x54     4  int                      local_58
+   -0x54   ebp-0x50     4  int                      local_54
+   -0x50   ebp-0x4c    24  undefined4[6]            local_50
+   -0x37   ebp-0x33     1  char                     local_37
+   -0x2c   ebp-0x28     4  int                      local_2c
+   -0x28   ebp-0x24     4  int                      local_28
+   -0x24   ebp-0x20    16  undefined4[4]            local_24
+   -0x14   ebp-0x10     4  int                      local_14
+    -0xe    ebp-0xa     1  char                     local_e
