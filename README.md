@@ -29,3 +29,5 @@ The portable rebuild leaves out the dongle check. It has only been tested agains
 ## Building
 
 You can read all of the source without WinDAS. To build it, you need your own copy: see **[BUILDING.md](BUILDING.md)**.
+
+License is permissive. I didn't write the original code, and AI did the decompilation, so I feel no ownership or credit. Go do cool stuff with it. Please don't use it to make the scene worse or self enrichment.
