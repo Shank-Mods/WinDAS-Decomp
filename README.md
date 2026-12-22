@@ -2,9 +2,9 @@
 
 An unofficial, readable C++ reconstruction of Sony **WinDAS** (2002), the Windows service tool for adjusting Sony CRT monitors and Sony-chassis rebadges over a serial link. Decompilation was performed using AI.
 
-Sony's program, data files, dialogs and icons are not included: the build takes what it needs from your own copy.
+Sony's program, data files, dialogs and icons are not included: you will need to provide a copy of WinDAS for it to pull assets from.
 
-## What is here
+## Included
 
 | Folder | Contents |
 |---|---|
@@ -16,7 +16,7 @@ Sony's program, data files, dialogs and icons are not included: the build takes 
 
 ## Status
 
-With the owner's exe present, `matching/src` links to a `windas.exe` with the same SHA-256 as the original
+With the proper exe is present, `matching/src` links to a `windas.exe` with the same SHA-256 as the original
 (`ed95aef64492e49ef7e24b596041217bc27cc4da8e1bfbad01fbbc4a562655e9`).
 
 The build takes four things from that exe instead of from source: the Aladdin HASP dongle library, the dongle passwords,
