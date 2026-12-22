@@ -24,7 +24,7 @@ the resources, and the link date. Comments and most names are reconstructions. G
 
 The portable rebuild leaves out the dongle check. It has only been tested against a simulated monitor.
 
-**Warning:** writing wrong values can leave a monitor badly misadjusted. Back up its settings first. Use at your own risk.
+**Warning:** writing wrong values can leave a monitor badly misadjusted. Back up its settings first. No warranty, liability, etc. Use at your own risk, don't be stupid. 
 
 ## Building
 
