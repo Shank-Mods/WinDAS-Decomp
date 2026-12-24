@@ -12,7 +12,7 @@ Dump of the 25 CR1 models: `docs/dump_cr1_mdl.txt`.
 - **Every CR1 model (all 27 DB rows, all 25 CR1 .mdl files) is type 2 = ECS2.** **sure** (read straight from the
   data, and the code path from field to `EcsSetType` is traced). No model in the DB uses 3 (IIC).
 - **CPD-G520 = 3549.mdl** (also CPD-G520P). CPD-G520(J) = 3549J. CPD-G420 = 3540. **sure** (names are in the DB).
-- The DB has **no row named HP P1130, P1110 or P275**. The DB row named "P1130" (9328.mdl) is listed under
+- The DB has **no row named HP P1130, P1110 or P275**, but its HP row **"P4819" = 9358.mdl is the HP P1130** (section 4). The DB row named "P1130" (9328.mdl) is listed under
   customer **DELL**. The only CR1 row with customer **HP** is **"P4819" = 9358.mdl**. See the product table.
 - All 184 `data/*.mdl` files parse with **0 leftover bytes and 0 warnings**.
 
@@ -163,7 +163,7 @@ procedures and the `352*264` size, 21" models use `cr1_*` and `388*291`.
 | 3568 | CPD-G420S | SONY | 3540 | 19" | cr1_19fin_gb | | sure |
 | 3550 / 3550J | GDM-F420 / (J) | SONY | 3540 | 19" | cr1_19fin_fb | Sony GDM-F420 | sure |
 | 9328 | **P1130** | **DELL** | 9331 | 21" | cr1_fin_dell | Dell P1130 per the DB | sure (DB) |
-| 9358 | **P4819** | **HP** | 9331 | 21" | cr1_fin_dell | the only HP CR1 row. UNSURE: from memory (not from these files), I believe "P4819A" was HP's product number for the HP P1130. If so, this is the owner's HP P1130 | guess |
+| 9358 | **P4819** | **HP** | 9331 | 21" | cr1_fin_dell | **HP P1130**. P4819A is HP's product number for it ([crtdatabase](https://crtdatabase.com/crts/hp/hp-p1130-p4819), HP's P4819A manual). Its EDID id is `HWP12D3` | sure |
 | 9331 / 9331S | 6652-U3N / -U3S | IBM | 9331 | 21" | cr1_fin_ibm | IBM P260-class (6652 is an IBM machine type) | likely |
 | 9332 / 9332S | 6652-T3N / -T3S | IBM | 9331 | 21" | cr1_fin_ibm | IBM variant | likely |
 | 9342 | 21T3 | FSC | 9331 | 21" | cr1_fin_dell | Fujitsu-Siemens | sure (DB) |
@@ -251,8 +251,6 @@ starts use ECS2 without opening the dialog.
 | DAT_0046065c / DAT_00460658 | `g_strModelName` / `g_strModelFile` | sure | PREV_KV / PREV_file |
 
 ## Open questions
-- Is HP "P4819" really the HP P1130? (Memory says HP product number P4819A = P1130. Nothing in the files confirms it.)
-  The owner can check the label on the back of the monitor for the model number.
 - HP P1110 and P275: which chassis are they? They aren't in this DB.
 - The exact meaning of the MPU_MODE grid rows and columns, the SPECIAL tables, and timing bytes 0x38..0x45.
 - How the .std/.bus file names come out of the .chs file (another task covers .chs/.bus/.std).

@@ -24,6 +24,12 @@ There are two builds. **Most people want the portable one.**
 4. Make the folder `original\windas` inside the repo and copy the contents of your WinDAS program folder into it, so that
    `original\windas\windas.exe` exists. If you have an untouched backup named `windas.exe.bak`, copy that too: it is used first.
 
+   Or let this do it. It takes your WinDAS folder, or a zip that contains one, and checks every file against known hashes:
+
+   ```powershell
+   python -I tools\import_original.py C:\path	o\your\windas
+   ```
+
 The build only reads these files. Git ignores them, so they are never uploaded.
 
 Run every command below from the repo folder, in PowerShell.
@@ -85,6 +91,8 @@ These parts come from your `windas.exe` instead of from source: the HASP dongle 
 | `NOT identical` | Usually a different compiler version. `python -I matching\tools\exe_diff.py` shows where. |
 | `Visual Studio with the C++ MFC component was not found` | Add the MFC component in the Visual Studio Installer. |
 | `No module named pefile` | Run the `pip install` command in step 1. |
+
+To check all your files: `python -I tools\import_original.py --check`
 
 To check your exe's version:
 
