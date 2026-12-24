@@ -27,7 +27,7 @@ There are two builds. **Most people want the portable one.**
    Or let this do it. It takes your WinDAS folder, or a zip that contains one, and checks every file against known hashes:
 
    ```powershell
-   python -I tools\import_original.py C:\path	o\your\windas
+   python -I tools\import_original.py C:\path\to\your\windas
    ```
 
 The build only reads these files. Git ignores them, so they are never uploaded.

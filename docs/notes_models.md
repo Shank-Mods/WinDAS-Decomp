@@ -163,7 +163,7 @@ procedures and the `352*264` size, 21" models use `cr1_*` and `388*291`.
 | 3568 | CPD-G420S | SONY | 3540 | 19" | cr1_19fin_gb | | sure |
 | 3550 / 3550J | GDM-F420 / (J) | SONY | 3540 | 19" | cr1_19fin_fb | Sony GDM-F420 | sure |
 | 9328 | **P1130** | **DELL** | 9331 | 21" | cr1_fin_dell | Dell P1130 per the DB | sure (DB) |
-| 9358 | **P4819** | **HP** | 9331 | 21" | cr1_fin_dell | **HP P1130**. P4819A is HP's product number for it ([crtdatabase](https://crtdatabase.com/crts/hp/hp-p1130-p4819), HP's P4819A manual). Its EDID id is `HWP12D3` | sure |
+| 9358 | **P4819** | **HP** | 9331 | 21" | cr1_fin_dell | **HP P1130**. P4819A is HP's product number for it ([crtdatabase](https://crtdatabase.com/crts/hp/hp-p1130-p4819), HP's P4819A manual). UNSURE: its EDID id is said to be `HWP12D3` (not found in these files) | sure |
 | 9331 / 9331S | 6652-U3N / -U3S | IBM | 9331 | 21" | cr1_fin_ibm | IBM P260-class (6652 is an IBM machine type) | likely |
 | 9332 / 9332S | 6652-T3N / -T3S | IBM | 9331 | 21" | cr1_fin_ibm | IBM variant | likely |
 | 9342 | 21T3 | FSC | 9331 | 21" | cr1_fin_dell | Fujitsu-Siemens | sure (DB) |
