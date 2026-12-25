@@ -368,21 +368,23 @@ void CStepDlg::Sleep(int ms) { ::Sleep(ms < 0 ? 0 : (DWORD)ms); }
 void CStepDlg::BeginWaitCursor() { CCmdTarget::BeginWaitCursor(); }
 void CStepDlg::EndWaitCursor() { CCmdTarget::EndWaitCursor(); }
 
+// The runner numbers the buttons and jump labels 0..4 (ProcedureUI.h); only SetFocus and OnStepButton
+// count from 1.
 void CStepDlg::ShowButton(int slot, const std::string& label) {
-    if (slot < 1 || slot > 5) return;
-    m_btn[slot - 1]->SetWindowText(label.c_str());
-    m_btn[slot - 1]->ShowWindow(SW_SHOW);
+    if (slot < 0 || slot >= 5) return;
+    m_btn[slot]->SetWindowText(label.c_str());
+    m_btn[slot]->ShowWindow(SW_SHOW);
 }
 void CStepDlg::HideButton(int slot) {
-    if (slot >= 1 && slot <= 5) m_btn[slot - 1]->ShowWindow(SW_HIDE);
+    if (slot >= 0 && slot < 5) m_btn[slot]->ShowWindow(SW_HIDE);
 }
 void CStepDlg::ShowDebugLabel(int slot, const std::string& text) {
-    if (slot < 1 || slot > 5) return;
-    m_jump[slot - 1]->SetWindowText(text.c_str());
-    m_jump[slot - 1]->ShowWindow(SW_SHOW);
+    if (slot < 0 || slot >= 5) return;
+    m_jump[slot]->SetWindowText(text.c_str());
+    m_jump[slot]->ShowWindow(SW_SHOW);
 }
 void CStepDlg::HideDebugLabel(int slot) {
-    if (slot >= 1 && slot <= 5) m_jump[slot - 1]->ShowWindow(SW_HIDE);
+    if (slot >= 0 && slot < 5) m_jump[slot]->ShowWindow(SW_HIDE);
 }
 
 void CStepDlg::ShowSlider(int i, const std::string& name, int minPos, int maxPos, int pos,
